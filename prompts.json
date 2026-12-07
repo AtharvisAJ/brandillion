@@ -2061,26 +2061,26 @@
   "q": "Name an Indian airline (past or present)",
   "a": [
    [
-    "IndiGo|indigo airlines",
-    "Air India|tata airlines",
-    "SpiceJet|spice jet"
+    "IndiGo|indigo airlines|indigo airline|6e",
+    "Air India|tata airlines|air india airlines",
+    "SpiceJet|spice jet|spice jet airlines|spicejet airline"
    ],
    [
-    "Vistara",
-    "Jet Airways|jet",
-    "Kingfisher Airlines|kingfisher",
-    "Akasa Air|akasa",
+    "Vistara|vistaara|tata sia",
+    "Jet Airways|jet|jet airway",
+    "Kingfisher Airlines|kingfisher|kingfisher airline|kingfisher air",
+    "Akasa Air|akasa|aakasa|akasa airlines|akasa airline",
     "Air India Express"
    ],
    [
     "Go First|goair|go air|gofirst",
     "AirAsia India|airasia|air asia india|aix connect",
-    "Indian Airlines",
+    "Indian Airlines|indian airline",
     "Alliance Air",
-    "Air Deccan|deccan|simplifly deccan"
+    "Air Deccan|deccan|simplifly deccan|deccan air|deccan airlines|air decan"
    ],
    [
-    "Air Sahara|sahara airlines",
+    "Air Sahara|sahara airlines|sahara air|sahara airways",
     "Star Air|ghodawat star air",
     "Vayudoot",
     "Pawan Hans",
@@ -2092,26 +2092,32 @@
     "TruJet|turbo megha"
    ],
    [
-    "East-West Airlines|east west airlines",
+    "East-West Airlines|east west airlines|east west",
     "ModiLuft|modi luft",
     "Damania Airways|damania",
-    "Air Costa",
+    "Air Costa|costa air",
     "MDLR Airlines|mdlr",
     "Jet Konnect|jetkonnect",
     "Zoom Air|zexus",
-    "Air Odisha",
-    "Air Pegasus",
+    "Air Odisha|odisha air",
+    "Air Pegasus|pegasus air",
     "IndiaOne Air|india one air"
    ],
    [
     "NEPC Airlines|skyline nepc",
     "Archana Airways",
     "Jagson Airlines|jagson",
-    "Air Mantra",
-    "Air Carnival",
+    "Air Mantra|mantra air",
+    "Air Carnival|carnival air",
     "Deccan Airways",
     "Blue Dart Aviation",
-    "Quikjet|quikjet cargo"
+    "Quikjet|quikjet cargo",
+    "Indian National Airways",
+    "Himalayan Aviation",
+    "Bharat Airways",
+    "Kalinga Airlines|kalinga air",
+    "Gujarat Airways",
+    "Ventura AirConnect|ventura air connect"
    ]
   ],
   "traps": {
