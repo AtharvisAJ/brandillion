@@ -831,7 +831,7 @@
    ],
    [
     "Moët & Chandon|moet|moet and chandon|moet chandon",
-    "Hennessy",
+    "Hennessy|hennessey",
     "Sephora",
     "Tiffany & Co.|tiffany|tiffany and co"
    ],
@@ -874,7 +874,8 @@
     "Cloudy Bay",
     "Maison Francis Kurkdjian|mfk|francis kurkdjian",
     "Les Echos",
-    "Le Parisien"
+    "Le Parisien",
+    "Patou|jean patou"
    ],
    [
     "Moynat",
@@ -914,7 +915,10 @@
     "Volcan de mi Tierra|volcan",
     "Investir",
     "Connaissance des Arts",
-    "Jardin d'Acclimatation|le jardin d'acclimatation"
+    "Jardin d'Acclimatation|le jardin d'acclimatation",
+    "Starboard Cruise Services|starboard",
+    "Cha Ling",
+    "Clos19"
    ]
   ],
   "traps": {
@@ -923,7 +927,16 @@
    "hermes": "Hermès famously fought off an LVMH takeover.",
    "prada": "Prada is independent.",
    "rolex": "Rolex is owned by a foundation.",
-   "kering": "Kering is LVMH's rival."
+   "kering": "Kering is LVMH's rival.",
+   "off-white": "LVMH sold Off-White in 2024.",
+   "saint laurent": "That's Kering.",
+   "ysl": "That's Kering.",
+   "balenciaga": "That's Kering.",
+   "bottega veneta": "That's Kering.",
+   "cartier": "That's Richemont.",
+   "armani": "Armani is independent.",
+   "etro": "Etro belongs to L Catterton, an LVMH-linked fund, not LVMH.",
+   "birkenstock": "Birkenstock belongs to L Catterton, not LVMH."
   }
  },
  {
