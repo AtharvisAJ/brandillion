@@ -2034,5 +2034,76 @@
    "hersheys": "That's Hershey's own.",
    "rasna": "Rasna is independent."
   }
+ },
+ {
+  "id": "airline",
+  "q": "Name an Indian airline (past or present)",
+  "a": [
+   [
+    "IndiGo|indigo airlines",
+    "Air India|tata airlines",
+    "SpiceJet|spice jet"
+   ],
+   [
+    "Vistara",
+    "Jet Airways|jet",
+    "Kingfisher Airlines|kingfisher",
+    "Akasa Air|akasa",
+    "Air India Express"
+   ],
+   [
+    "Go First|goair|go air|gofirst",
+    "AirAsia India|airasia|air asia india|aix connect",
+    "Indian Airlines",
+    "Alliance Air",
+    "Air Deccan|deccan|simplifly deccan"
+   ],
+   [
+    "Air Sahara|sahara airlines",
+    "Star Air|ghodawat star air",
+    "Vayudoot",
+    "Pawan Hans",
+    "Kingfisher Red",
+    "JetLite|jet lite",
+    "Paramount Airways|paramount",
+    "Fly91|fly 91",
+    "FlyBig|fly big|big charter",
+    "TruJet|turbo megha"
+   ],
+   [
+    "East-West Airlines|east west airlines",
+    "ModiLuft|modi luft",
+    "Damania Airways|damania",
+    "Air Costa",
+    "MDLR Airlines|mdlr",
+    "Jet Konnect|jetkonnect",
+    "Zoom Air|zexus",
+    "Air Odisha",
+    "Air Pegasus",
+    "IndiaOne Air|india one air"
+   ],
+   [
+    "NEPC Airlines|skyline nepc",
+    "Archana Airways",
+    "Jagson Airlines|jagson",
+    "Air Mantra",
+    "Air Carnival",
+    "Deccan Airways",
+    "Blue Dart Aviation",
+    "Quikjet|quikjet cargo"
+   ]
+  ],
+  "traps": {
+   "emirates": "Emirati, not Indian.",
+   "qatar airways": "Qatari, not Indian.",
+   "singapore airlines": "Singaporean. It did co-own Vistara though.",
+   "etihad": "Emirati. It once owned a stake in Jet Airways.",
+   "lufthansa": "German, not Indian.",
+   "british airways": "British, not Indian.",
+   "air arabia": "Emirati, not Indian.",
+   "indian railways": "Trains, not planes.",
+   "shankh air": "Approved, but not flying when we stocked this shelf.",
+   "al hind air": "Approved, but not flying when we stocked this shelf."
+  }
  }
 ]
