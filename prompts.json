@@ -964,7 +964,8 @@
     "JioFiber|jio fiber|jio airfiber|airfiber",
     "Independence",
     "Jio-bp|jio bp",
-    "JioSaavn|jio saavn|saavn"
+    "JioSaavn|jio saavn|saavn",
+    "Shein|shein india"
    ],
    [
     "Urban Ladder",
@@ -978,7 +979,13 @@
     "Ajio Luxe",
     "Reliance Jewels",
     "Viacom18|viacom 18",
-    "Colors|colors tv"
+    "Colors|colors tv",
+    "Superdry",
+    "Pret A Manger|pret",
+    "7-Eleven|7 eleven|seven eleven",
+    "Kelvinator",
+    "Smart Point|reliance smart point",
+    "Moneycontrol"
    ],
    [
     "Raskik",
@@ -994,7 +1001,18 @@
     "Freshpik|fresh pik",
     "Centro",
     "Jio Financial|jio finance|jio financial services",
-    "John Players"
+    "John Players",
+    "Brylcreem",
+    "Toni & Guy|toni and guy",
+    "Reconnect",
+    "Wyzr",
+    "Dozo",
+    "HomeGuard|home guard",
+    "JioPhone|jio phone|jio bharat",
+    "JioBook|jio book",
+    "Firstpost",
+    "Fynd",
+    "Addverb"
    ],
    [
     "Ravalgaon",
@@ -1004,13 +1022,24 @@
     "Get Real",
     "Spinner",
     "Sun Crush",
-    "Elephant House"
+    "Elephant House",
+    "Badedas",
+    "Matey",
+    "Udhaiyam",
+    "Manna|manna foods",
+    "Naturedge",
+    "Campa Energy"
    ]
   ],
   "traps": {
    "reliance capital": "That was the younger brother's empire.",
    "reliance power": "Anil Ambani's group, a different Reliance.",
-   "dunzo": "Reliance only held a stake in Dunzo."
+   "dunzo": "Reliance only held a stake in Dunzo.",
+   "reliance mutual fund": "That's Nippon India Mutual Fund now, not RIL.",
+   "big bazaar": "Future Group's. Reliance took over many stores, not the brand.",
+   "flipkart": "Walmart owns Flipkart.",
+   "airtel": "Rival. Airtel is Bharti.",
+   "blinkit": "That's Eternal, Zomato's parent."
   }
  },
  {
