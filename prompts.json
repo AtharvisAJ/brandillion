@@ -3665,5 +3665,68 @@
    "teachers": "That's a whisky.",
    "feni": "That's the drink. Name a brand like Cazulo."
   }
+ },
+ {
+  "id": "wine",
+  "q": "Name a wine or champagne brand sold in India",
+  "a": [
+   [
+    "Sula|sula wines|sula vineyards",
+    "Moët & Chandon|moet|moet and chandon|moet chandon"
+   ],
+   [
+    "Grover Zampa|grover|zampa|grover vineyards",
+    "Fratelli|fratelli wines|fratelli sette",
+    "Jacob's Creek|jacobs creek",
+    "Big Banyan",
+    "Dom Pérignon|dom perignon",
+    "Chandon|chandon india|chandon brut"
+   ],
+   [
+    "York|york winery",
+    "Four Seasons|four seasons wines",
+    "Reveilo",
+    "KRSMA|krsma estates",
+    "Charosa",
+    "Vallonne",
+    "Nine Hills",
+    "Yellow Tail|yellowtail",
+    "Veuve Clicquot|veuve",
+    "Rasa|rasa wine|sula rasa",
+    "Dindori|dindori reserve",
+    "Satori|satori wine"
+   ],
+   [
+    "Soma|soma vine village",
+    "Château d'Ori|chateau dori|chateau d'ori",
+    "Myra|myra vineyards",
+    "La Réserve|la reserve|grover la reserve",
+    "Madera|madera wine",
+    "Casillero del Diablo",
+    "Penfolds",
+    "Barefoot",
+    "Torres",
+    "Mumm|g h mumm",
+    "Taittinger",
+    "Bollinger",
+    "Krug",
+    "Ruinart",
+    "Laurent-Perrier|laurent perrier",
+    "Piper-Heidsieck|piper heidsieck"
+   ],
+   [
+    "Sula Brut|sula sparkling",
+    "Zinzi",
+    "Good Drop|good drop wine"
+   ],
+   []
+  ],
+  "traps": {
+   "old monk": "That's a rum.",
+   "kingfisher": "That's a beer.",
+   "port wine": "That's a style, not a brand.",
+   "champagne": "That's the region and style. Name a house like Moët.",
+   "sangria": "That's a drink, not a brand."
+  }
  }
 ]
