@@ -1729,5 +1729,75 @@
    "asian paints": "A paint rival, not Pidilite.",
    "sika": "Swiss rival, not Pidilite."
   }
+ },
+ {
+  "id": "dabur",
+  "q": "Name a brand owned by Dabur",
+  "a": [
+   [
+    "Dabur Red|red|dabur red paste",
+    "Real|real juice|real fruit power",
+    "Vatika|dabur vatika",
+    "Hajmola|hajmola candy"
+   ],
+   [
+    "Dabur Chyawanprash|chyawanprash",
+    "Pudin Hara|pudinhara",
+    "Dabur Honey|honey",
+    "Babool|dabur babool",
+    "Meswak|dabur meswak",
+    "Odonil",
+    "Odomos",
+    "Dabur Amla|amla hair oil"
+   ],
+   [
+    "Lal Dant Manjan|dabur lal dant manjan",
+    "Glucose-D|dabur glucose d",
+    "Real Activ|activ",
+    "Fem|fem bleach",
+    "Gulabari|dabur gulabari",
+    "Sanifresh",
+    "Promise|promise toothpaste",
+    "Honitus|dabur honitus",
+    "Badshah|badshah masala"
+   ],
+   [
+    "Odopic",
+    "Dabur Lal Tail|lal tail",
+    "Dabur Shilajit|shilajit gold",
+    "Ratnaprash|dabur ratnaprash",
+    "Anmol|anmol hair oil",
+    "Hommade",
+    "Oxylife|dabur oxylife",
+    "Dabur Herb'l|dabur herbal|herbl",
+    "Sesa|sesa care",
+    "Dabur Vita"
+   ],
+   [
+    "Janma Ghunti|dabur janma ghunti",
+    "Dabur Vedic Tea|vedic tea",
+    "Nature Care|dabur nature care",
+    "Hingoli|dabur hingoli",
+    "Dermoviva"
+   ],
+   [
+    "Hobby|hobby hair",
+    "ORS|organic root stimulator",
+    "Namaste Laboratories|namaste"
+   ]
+  ],
+  "traps": {
+   "patanjali": "A rival, not Dabur.",
+   "himalaya": "Himalaya Wellness is independent.",
+   "baidyanath": "Independent, from Kolkata.",
+   "zandu": "That's Emami.",
+   "kesh king": "That's Emami.",
+   "navratna": "That's Emami.",
+   "mortein": "That's Reckitt.",
+   "good knight": "That's Godrej.",
+   "all out": "That's SC Johnson.",
+   "tropicana": "That's PepsiCo.",
+   "paper boat": "That's Hector Beverages."
+  }
  }
 ]
