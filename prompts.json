@@ -3440,13 +3440,13 @@
   "a": [
    [
     "Royal Stag|royal stagg|rs|seagram's royal stag",
-    "McDowell's|mcdowells|mc dowells|mcdowell|mcdowells no 1|mcdowell's no.1|mcdowells platinum",
+    "McDowell's|mcdowells|mc dowells|mcdowell|mcdowells no 1|mcdowell's no.1|mcdowells platinum|mcdowell no 1",
     "Officer's Choice|officers choice|officer choice|oc|officers choice blue",
-    "Imperial Blue|ib|imperial blue whisky",
-    "Blenders Pride|blender's pride|blenders|blenders pride reserve"
+    "Imperial Blue|ib|imperial blue whisky|imperial",
+    "Blenders Pride|blender's pride|blenders|blenders pride reserve|blender pride|bp"
    ],
    [
-    "Johnnie Walker|johnny walker|jonnie walker|black label|red label|blue label|double black|gold label",
+    "Johnnie Walker|johnny walker|jonnie walker|black label|red label|blue label|double black|gold label|jw|red label whisky",
     "Signature|signature premier",
     "Royal Challenge|rc",
     "100 Pipers|hundred pipers|seagram's 100 pipers",
@@ -3539,10 +3539,17 @@
     "Old Parr",
     "Royal Salute",
     "Crown Royal",
-    "Canadian Club"
+    "Canadian Club",
+    "Gilbey's Green Label|gilbeys green label",
+    "Buffalo Trace",
+    "Bulleit"
    ],
    [
-    "Kavalan"
+    "Kavalan",
+    "Glenwalk",
+    "Gianchand",
+    "Auchentoshan",
+    "Glenkinchie"
    ]
   ],
   "traps": {
