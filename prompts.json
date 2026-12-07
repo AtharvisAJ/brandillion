@@ -4,36 +4,37 @@
   "q": "Name a brand owned by Hindustan Unilever",
   "a": [
    [
-    "Surf Excel|surf",
-    "Dove",
-    "Lux",
-    "Lifebuoy"
+    "Surf Excel|surf|surf excel matic|surf excel easy wash",
+    "Dove|dove men care|baby dove",
+    "Lux|lux soap",
+    "Lifebuoy|lifebuoy soap|lifeboy"
    ],
    [
     "Lakmé|lakme",
-    "Pond's|ponds",
+    "Pond's|ponds|pond",
     "Brooke Bond Red Label|red label",
     "Knorr",
-    "Kissan",
     "Rin",
     "Wheel|active wheel",
     "Closeup|close up|close-up",
-    "Vim",
     "Sunsilk",
     "Clinic Plus|clinic",
     "Glow & Lovely|glow and lovely",
-    "Pears",
-    "Horlicks"
+    "Horlicks|mother's horlicks|junior horlicks"
    ],
    [
     "Pepsodent",
-    "Bru",
+    "Bru|bru gold|bru instant",
     "Vaseline",
     "Axe",
     "Brooke Bond",
     "Boost",
     "Taj Mahal|brooke bond taj mahal|taj mahal tea",
-    "Lipton"
+    "Lipton",
+    "Clear|clear shampoo|clinic all clear",
+    "Kissan|kissan jam|kissan ketchup",
+    "Pears",
+    "Vim"
    ],
    [
     "Liril",
@@ -45,7 +46,9 @@
     "Glow & Handsome|glow and handsome",
     "Taaza|brooke bond taaza",
     "3 Roses|brooke bond 3 roses|three roses",
-    "Simple"
+    "Simple",
+    "Maltova",
+    "Lakmé Salon|lakme salon"
    ],
    [
     "Breeze",
@@ -58,7 +61,9 @@
     "Lever Ayush|ayush",
     "Love Beauty and Planet|love beauty & planet",
     "ELLE 18|elle18",
-    "Moti"
+    "Moti",
+    "St. Ives|st ives|saint ives",
+    "Viva|viva health drink"
    ],
    [
     "Dermalogica",
@@ -72,8 +77,25 @@
    "colgate": "That's Colgate-Palmolive, HUL's rival.",
    "dettol": "Reckitt, not HUL.",
    "patanjali": "Very much not HUL.",
-   "kwality walls": "HUL's ice cream business was demerged in 2025.",
-   "pureit": "HUL sold Pureit in 2024."
+   "kwality walls": "HUL's ice cream became Kwality Wall's (India) in Dec 2025.",
+   "pureit": "HUL sold Pureit in 2024.",
+   "magnum": "Magnum went with the ice cream demerger in 2025.",
+   "cornetto": "Cornetto went with the ice cream demerger in 2025.",
+   "feast": "Feast went with the ice cream demerger in 2025.",
+   "annapurna": "HUL sold Annapurna atta and salt in 2020.",
+   "captain cook": "HUL sold Captain Cook in 2020.",
+   "modern bread": "HUL sold Modern Bread back in 2016.",
+   "wellbeing nutrition": "HUL sold its stake in 2026.",
+   "head and shoulders": "That's P&G.",
+   "pantene": "That's P&G.",
+   "tide": "That's P&G.",
+   "ariel": "That's P&G.",
+   "nivea": "That's Beiersdorf.",
+   "santoor": "That's Wipro Consumer Care.",
+   "ghari": "That's RSPL, not HUL.",
+   "garnier": "That's L'Oréal.",
+   "medimix": "That's Cholayil.",
+   "lux cozi": "That's Lux Industries, an innerwear firm."
   }
  },
  {
