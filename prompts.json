@@ -4133,5 +4133,77 @@
    "exide": "Batteries, not an appliance.",
    "asian paints": "Paint, not electronics."
   }
+ },
+ {
+  "id": "telecom",
+  "q": "Name a mobile network, broadband or DTH provider in India (past or present)",
+  "a": [
+   [
+    "Jio|reliance jio|jio fiber|jiofiber|jio airfiber",
+    "Airtel|bharti airtel|airtel xstream|airtel fiber",
+    "Vi|vodafone idea",
+    "BSNL"
+   ],
+   [
+    "Vodafone",
+    "Idea|idea cellular",
+    "Tata Play|tata sky",
+    "Dish TV|dishtv",
+    "Hutch|hutchison",
+    "Aircel",
+    "MTNL",
+    "Tata Docomo|docomo",
+    "Uninor|telenor",
+    "Reliance Communications|rcom|reliance mobile"
+   ],
+   [
+    "Sun Direct",
+    "Airtel Digital TV|airtel dth",
+    "d2h|videocon d2h",
+    "DD Free Dish|dd freedish|free dish",
+    "Tata Indicom|indicom",
+    "MTS|mts india",
+    "Hathway",
+    "ACT Fibernet|act|atria convergence",
+    "Excitel",
+    "Tikona",
+    "Den|den networks",
+    "Big TV|reliance big tv"
+   ],
+   [
+    "Loop Mobile",
+    "Virgin Mobile India|virgin mobile",
+    "Spice Telecom",
+    "BPL Mobile",
+    "You Broadband|you",
+    "GTPL|gtpl hathway",
+    "Siti Cable|siti",
+    "Asianet|asianet broadband",
+    "RailWire|railwire",
+    "Spectranet",
+    "Sify",
+    "VSNL",
+    "Dishnet|dishnet dsl",
+    "Videocon Telecom"
+   ],
+   [
+    "Alliance Broadband",
+    "Connect|quadrant|hfcl connect",
+    "Orange|orange mobile",
+    "Escotel",
+    "Max Touch|hutchison max",
+    "RPG Cellular",
+    "Skycell",
+    "S Tel",
+    "Etisalat DB"
+   ],
+   []
+  ],
+  "traps": {
+   "samsung": "A phone maker, not a network.",
+   "paytm": "A payments app, not a network.",
+   "hotstar": "A streaming app, not a provider.",
+   "netflix": "A streaming app, not a provider."
+  }
  }
 ]
