@@ -7517,5 +7517,107 @@
    "truecaller": "Swedish, though India is its biggest market.",
    "tiktok": "Chinese, and banned in India since 2020."
   }
+ },
+ {
+  "id": "vehicles",
+  "q": "Name a truck, bus, tractor, three-wheeler or construction machine brand sold in India (past or present)",
+  "a": [
+   [
+    "Tata Motors|tata trucks|tata",
+    "Ashok Leyland|leyland",
+    "Mahindra|mahindra tractors|mahindra trucks"
+   ],
+   [
+    "Eicher|eicher motors|eicher tractors",
+    "BharatBenz|bharat benz",
+    "Volvo|volvo buses|volvo trucks",
+    "Sonalika",
+    "Swaraj",
+    "Escorts|escorts kubota|farmtrac|powertrac",
+    "John Deere",
+    "New Holland",
+    "Massey Ferguson|tafe",
+    "Bajaj RE|bajaj auto rickshaw",
+    "Piaggio|ape|piaggio ape",
+    "Force Motors|force"
+   ],
+   [
+    "SML Isuzu|swaraj mazda|sml",
+    "Scania",
+    "MAN|man trucks",
+    "AMW|asia motor works",
+    "Kubota",
+    "Preet|preet tractors",
+    "Captain|captain tractors",
+    "Indo Farm",
+    "HMT|hmt tractors",
+    "VST|vst tillers|vst shakti",
+    "Standard|standard tractors",
+    "Action Construction Equipment|ace cranes",
+    "Solis|solis yanmar",
+    "Same Deutz-Fahr|same deutz fahr|sdf",
+    "Atul|atul auto|atul shakti",
+    "TVS King|tvs king",
+    "Mahindra Alfa|alfa",
+    "Mahindra Treo|treo",
+    "Euler|euler motors"
+   ],
+   [
+    "Kinetic Green|kinetic safar",
+    "Lohia|lohia auto",
+    "Montra|montra electric",
+    "Omega Seiki|omega seiki mobility",
+    "Olectra|olectra greentech",
+    "PMI Electro|pmi",
+    "JBM|jbm electric",
+    "Switch|switch mobility",
+    "Eka|eka mobility",
+    "Tata Ace|ace|chhota hathi",
+    "Tata 407|407",
+    "Mahindra Bolero Pickup|bolero pickup",
+    "Mahindra Jeeto|jeeto",
+    "Ashok Leyland Dost|dost",
+    "Ashok Leyland Viking|viking",
+    "Tata Magic|magic",
+    "Tempo|tempo traveller|bajaj tempo",
+    "Matador|tempo matador",
+    "Trax|force trax"
+   ],
+   [
+    "Mahindra Navistar|navistar",
+    "DICV|daimler india",
+    "Kirloskar|kirloskar tractors|kirloskar oil engines",
+    "Greaves|greaves cotton|greaves electric|ampere",
+    "Bajaj Maxima|maxima",
+    "Vikram|scooters india vikram|vikram tempo",
+    "Caterpillar|cat",
+    "JCB",
+    "L&T|larsen and toubro|l and t",
+    "BEML",
+    "Tata Hitachi|tata hitachi",
+    "Komatsu",
+    "Hyundai Construction|hyundai ce",
+    "SANY",
+    "Schwing Stetter",
+    "Eicher Skyline|skyline"
+   ],
+   [
+    "Tata Starbus|starbus",
+    "Tata Marcopolo|marcopolo",
+    "Ashok Leyland Comet|comet",
+    "Ashok Leyland Stallion|stallion",
+    "Tata Prima|prima",
+    "Tata Signa|signa",
+    "Tata LPT|lpt",
+    "Tata Ultra|ultra",
+    "Tata Yodha|yodha",
+    "Tata Intra|intra"
+   ]
+  ],
+  "traps": {
+   "maruti": "Cars. Try the car aisle.",
+   "hero": "Two-wheelers. Try the bike aisle.",
+   "ola": "Ride app. Its scooters count in the bike aisle."
+  }
  }
 ]
