@@ -5986,5 +5986,87 @@
    "gold": "Name the brand, not the metal.",
    "hallmark": "A purity mark, not a brand."
   }
+ },
+ {
+  "id": "insurance",
+  "q": "Name an insurance company in India (past or present)",
+  "a": [
+   [
+    "LIC|life insurance corporation|life insurance corporation of india",
+    "HDFC Life",
+    "ICICI Prudential|icici pru"
+   ],
+   [
+    "HDFC ERGO|hdfc ergo general",
+    "ICICI Lombard",
+    "SBI Life",
+    "Max Life|axis max life",
+    "Bajaj Allianz|bajaj general|bajaj life",
+    "Tata AIA",
+    "Star Health|star health insurance",
+    "Reliance General|reliance nippon life|reliance life",
+    "Kotak Life|kotak general|zurich kotak",
+    "Aditya Birla Sun Life|absli|aditya birla health",
+    "New India Assurance|new india",
+    "United India Insurance|united india",
+    "Oriental Insurance|oriental",
+    "National Insurance",
+    "GIC Re|gic|general insurance corporation",
+    "Digit|go digit|digit insurance",
+    "Acko"
+   ],
+   [
+    "SBI General",
+    "Tata AIG",
+    "PNB MetLife|metlife",
+    "Canara HSBC Life|canara hsbc",
+    "IndiaFirst Life|indiafirst",
+    "Bharti AXA|bharti axa life",
+    "Exide Life",
+    "Aviva|aviva life",
+    "Future Generali|generali",
+    "Edelweiss Tokio|edelweiss life",
+    "Shriram Life|shriram general|shriram insurance",
+    "Aegon Life|bandhan life",
+    "Sahara Life",
+    "Pramerica|pramerica life|dhfl pramerica",
+    "Ageas Federal|ageas federal life",
+    "Star Union Dai-ichi|sud life",
+    "Care Health|religare health",
+    "Niva Bupa|max bupa",
+    "ManipalCigna|cigna ttk|manipal cigna",
+    "Royal Sundaram",
+    "Cholamandalam MS|chola ms",
+    "Universal Sompo",
+    "Liberty General|liberty",
+    "Magma HDI|magma|magma general",
+    "Raheja QBE|navi general",
+    "IFFCO Tokio",
+    "Agriculture Insurance Company|aic",
+    "ECGC|export credit guarantee",
+    "Kshema",
+    "Galaxy Health",
+    "Zurich",
+    "Allianz",
+    "AIG",
+    "Prudential",
+    "Sun Life",
+    "Tokio Marine",
+    "Bupa",
+    "Credit Access Life|creditaccess life",
+    "Postal Life Insurance|pli"
+   ],
+   [
+    "Zuno|edelweiss general"
+   ],
+   [],
+   []
+  ],
+  "traps": {
+   "policybazaar": "A comparison site, not an insurer.",
+   "policy bazaar": "A comparison site, not an insurer.",
+   "coverfox": "A broker, not an insurer.",
+   "ditto": "An advisory, not an insurer."
+  }
  }
 ]
