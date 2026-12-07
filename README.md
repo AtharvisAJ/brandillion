@@ -1,15 +1,16 @@
 # One in a Brandillion
 
-Teaser game for **Brandholics** by Brainvista, GIM. Players get 7 random prompts (from 16), 25 seconds each, and score more for rarer correct brands.
+Teaser game for **Brandholics** by Brainvista, GIM. Players get 7 random prompts (from 33), 25 seconds each, and score more for rarer correct brands.
 
 ## What's inside
 
 | File | What it does |
 |---|---|
 | `index.html` | The game (no build step) |
-| `prompts.json` | 16 prompts, ~700 brands, each with a starting rarity tier (0 = obvious, 5 = One in a Brandillion), plus "trap" answers with one-line comebacks |
+| `prompts.json` | 33 prompts, ~2,200 brands, each with a starting rarity tier (0 = obvious, 5 = One in a Brandillion), plus "trap" answers with one-line comebacks |
 | `api/answer.js` | Serverless function that counts every valid answer so rarity comes from real players |
 | `vercel.json` | Clean URLs and caching |
+| `scripts/validate.js` | Data checks. Run `node scripts/validate.js` before committing changes to `prompts.json` |
 
 ## Deploy to Vercel (about 5 minutes)
 
