@@ -4845,5 +4845,65 @@
    "amazon": "A shop, not a clothing brand.",
    "gucci": "A luxury house. Ask the luxury aisle."
   }
+ },
+ {
+  "id": "snacks",
+  "q": "Name a chips, namkeen or packaged snack brand sold in India",
+  "a": [
+   [
+    "Lay's|lays",
+    "Kurkure",
+    "Haldiram's|haldirams|haldiram"
+   ],
+   [
+    "Bingo",
+    "Uncle Chipps|uncle chips",
+    "Balaji|balaji wafers",
+    "Bikaji",
+    "Cheetos",
+    "Doritos",
+    "Too Yumm|too yum",
+    "Act II|act 2",
+    "Parle Wafers|parle chips"
+   ],
+   [
+    "Bikano",
+    "Prabhuji",
+    "Chheda's|chhedas",
+    "Yellow Diamond",
+    "Mad Angles",
+    "Tedhe Medhe",
+    "Lehar|lehar namkeen",
+    "Crax",
+    "Chitale|chitale bandhu",
+    "Gopal|gopal namkeen|gopal snacks",
+    "Pran",
+    "Wai Wai",
+    "Open Secret",
+    "Too Yumm Karare|karare",
+    "Beyond Snack",
+    "Farmley"
+   ],
+   [
+    "Bhujialalji",
+    "Jabsons",
+    "Bikanervala|bikaner wala|bikanervala foods",
+    "Cornitos",
+    "Mr. Makhana|mr makhana",
+    "Hippo|hippo snacks",
+    "The Whole Truth|whole truth",
+    "Yoga Bar|yogabar",
+    "RiteBite|rite bite",
+    "4700BC",
+    "Tong Garden",
+    "Tagz"
+   ],
+   [
+    "Max Protein",
+    "Balaji Crunchex|crunchex"
+   ],
+   []
+  ],
+  "traps": {}
  }
 ]
