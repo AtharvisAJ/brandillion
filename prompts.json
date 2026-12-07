@@ -1366,7 +1366,12 @@
     "IBM",
     "Jaguar",
     "Sony SAB|sab tv",
-    "Amazon MX Player|mx player"
+    "Amazon MX Player|mx player",
+    "Mondelez|mondelez india",
+    "Xiaomi",
+    "Force Motors",
+    "Air India Express",
+    "Go First"
    ],
    [
     "Nintendo",
@@ -1398,12 +1403,27 @@
     "Skoda",
     "Bing",
     "Zee5",
-    "Jio-bp|jio bp"
+    "Jio-bp|jio bp",
+    "HCLTech|hcl tech",
+    "Haleon",
+    "Axis Max Life|axis max life insurance",
+    "Care Health|care health insurance",
+    "Niva Bupa",
+    "Indus Towers",
+    "AM/NS India|am ns india|arcelormittal nippon steel",
+    "JetLite|jet lite",
+    "Kingfisher Red"
    ],
    [
     "Wipro",
     "Mazda",
-    "Tata Consumer Products|tata consumer"
+    "Tata Consumer Products|tata consumer",
+    "ManipalCigna|manipal cigna",
+    "Bandhan Life",
+    "Zuno|zuno general insurance",
+    "Navi General|navi general insurance",
+    "Nuvoco|nuvoco vistas",
+    "WW|ww international"
    ]
   ],
   "traps": {
@@ -1444,7 +1464,27 @@
    "brads drink": "Old name. It's Pepsi now.",
    "catholic syrian bank": "Old name. It's CSB Bank now.",
    "curefit": "Old name. It's cult.fit now.",
-   "lakme limited": "Old name. That company is Trent now."
+   "lakme limited": "Old name. That company is Trent now.",
+   "cadbury india": "Old name. It's Mondelez India now.",
+   "mi": "Old name in India. It's Xiaomi now.",
+   "bajaj tempo": "Old name. It's Force Motors now.",
+   "airasia india": "Old name. Merged into Air India Express.",
+   "go air": "Old name. It's Go First now.",
+   "hcl technologies": "Old name. It's HCLTech now.",
+   "gsk consumer healthcare": "Old name. It's Haleon now.",
+   "max life": "Old name. It's Axis Max Life now.",
+   "religare health": "Old name. It's Care Health now.",
+   "max bupa": "Old name. It's Niva Bupa now.",
+   "bharti infratel": "Old name. It's Indus Towers now.",
+   "essar steel": "Old name. It's AM/NS India now.",
+   "air sahara": "Old name. It became JetLite.",
+   "air deccan": "Old name. It became Kingfisher Red.",
+   "cigna ttk": "Old name. It's ManipalCigna now.",
+   "aegon life": "Old name. It's Bandhan Life now.",
+   "edelweiss general": "Old name. It's Zuno now.",
+   "raheja qbe": "Old name. It's Navi General now.",
+   "lafarge india": "Old name. It's Nuvoco now.",
+   "weight watchers": "Old name. It's WW now."
   }
  },
  {
