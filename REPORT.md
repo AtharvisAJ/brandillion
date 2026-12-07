@@ -1,4 +1,4 @@
-| tvchannel | new | 5 / 24 / 41 / 58 / 18 / 17 | 163 | 7 || snacks | new | 3 / 9 / 15 / 19 / 7 / 1 | 54 | 2 |# REPORT: prompts.json expansion
+# REPORT: prompts.json expansion
 
 Date: 7 Dec 2026. Scope: expand the 16 existing prompts, add new prompts, add `scripts/validate.js`. No changes to `index.html`, `api/answer.js`, scoring, tiers, `MIN_LIVE` or design.
 
@@ -70,10 +70,10 @@ Question: "Name a brand that has shut down or is no longer sold in India".
 | defunct | new | 4 / 24 / 78 / 123 / 132 / 27 | 388 | 17 |
 | electronics | new | 3 / 13 / 34 / 43 / 28 / 6 | 127 | 5 |
 | telecom | new | 4 / 7 / 10 / 15 / 15 / 2 | 53 | 4 |
-| tvchannel | new | 5 / 24 / 41 / 58 / 15 / 14 | 157 | 7 |
+| tvchannel | new | 5 / 24 / 41 / 58 / 18 / 17 | 163 | 7 |
 | newspaper | new | 4 / 21 / 50 / 51 / 42 / 0 | 168 | 7 |
 | apparel | new | 3 / 21 / 59 / 94 / 45 / 11 | 233 | 4 |
-| snacks | new | 3 / 9 / 16 / 18 / 9 / 1 | 56 | 2 |
+| snacks | new | 3 / 9 / 15 / 19 / 7 / 1 | 54 | 2 |
 | chocolate | new | 3 / 19 / 21 / 32 / 4 / 7 | 86 | 6 |
 | teacoffee | new | 3 / 13 / 29 / 26 / 17 / 3 | 91 | 5 |
 | footwear | new | 3 / 18 / 27 / 47 / 2 / 0 | 97 | 2 |
