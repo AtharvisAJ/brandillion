@@ -2924,5 +2924,79 @@
    "amul kool": "A milk drink, not ice cream.",
    "keventers": "Milkshakes, not ice cream."
   }
+ },
+ {
+  "id": "softdrink",
+  "q": "Name a fizzy soft drink brand sold in India (past or present)",
+  "a": [
+   [
+    "Coca-Cola|coke|coca cola",
+    "Pepsi",
+    "Thums Up|thumsup",
+    "Sprite"
+   ],
+   [
+    "Limca",
+    "Fanta",
+    "Mountain Dew|dew",
+    "7UP|7 up|seven up",
+    "Mirinda",
+    "Campa Cola|campa"
+   ],
+   [
+    "Gold Spot|goldspot",
+    "Appy Fizz|appy",
+    "Red Bull|redbull",
+    "Sting",
+    "Diet Coke",
+    "Coke Zero|coca cola zero"
+   ],
+   [
+    "Sosyo",
+    "Duke's|dukes",
+    "Bovonto|kalimark",
+    "Kinley Soda|kinley",
+    "Schweppes",
+    "Monster|monster energy",
+    "Charged|thums up charged",
+    "Lahori|lahori zeera",
+    "Pepsi Black",
+    "Diet Pepsi",
+    "Rimzim"
+   ],
+   [
+    "Citra",
+    "Evervess|lehar evervess",
+    "Bisleri Soda|bisleri club soda",
+    "Spinner|spinner energy",
+    "Hell Energy|hell",
+    "Mountain Dew Ice|dew ice",
+    "Fanta Apple Delite|apple delite",
+    "Bisleri Pop",
+    "Bisleri Limonata|limonata",
+    "Bisleri Spyci Jeera|spyci jeera",
+    "Bisleri Rev"
+   ],
+   [
+    "Double Seven|77|double 7",
+    "Pallonji's|pallonjis",
+    "Big Cola|bigg cola",
+    "Pepsi Atom",
+    "Kingfisher Soda",
+    "Nimbooz Masala Soda|nimbooz soda"
+   ]
+  ],
+  "traps": {
+   "frooti": "Still, not fizzy.",
+   "maaza": "Still, not fizzy.",
+   "real": "Juice, not fizzy.",
+   "tropicana": "Juice, not fizzy.",
+   "paper boat": "Still, not fizzy.",
+   "slice": "A mango drink, not fizzy.",
+   "rasna": "A drink mix, not fizzy.",
+   "tang": "A drink mix, not fizzy.",
+   "bisleri": "Bisleri water is still. Try Bisleri Pop.",
+   "glucon d": "Glucose powder, not a soft drink."
+  }
  }
 ]
