@@ -8194,5 +8194,72 @@
    "flipkart": "A shop, not a toy brand.",
    "firstcry": "A shop, not a toy brand."
   }
+ },
+ {
+  "id": "eyewear",
+  "q": "Name an eyewear or lens brand sold in India",
+  "a": [
+   [
+    "Ray-Ban|rayban|ray ban",
+    "Lenskart",
+    "Titan Eye Plus|titan eyeplus|titan eye+"
+   ],
+   [
+    "Oakley",
+    "Vincent Chase",
+    "John Jacobs",
+    "Fastrack|fastrack sunglasses",
+    "Bausch & Lomb|bausch and lomb|b and l",
+    "Essilor",
+    "Zeiss|carl zeiss",
+    "Specsmakers",
+    "GKB|gkb opticals",
+    "Lawrence & Mayo|lawrence and mayo",
+    "Acuvue",
+    "Hoya"
+   ],
+   [
+    "Idee",
+    "Maui Jim",
+    "Persol",
+    "Carrera",
+    "Police|police sunglasses",
+    "Vogue Eyewear|vogue",
+    "Polaroid|polaroid sunglasses"
+   ],
+   [
+    "Coolwinks",
+    "Himalaya Optical|himalaya opticals",
+    "Dayal Opticals|dayal",
+    "Vision Express|vision express india",
+    "Titan Glares|glares",
+    "Hooper|hooper kids",
+    "Owndays",
+    "Arcadio",
+    "Elitty",
+    "Royal Son",
+    "Intellilens"
+   ],
+   [
+    "Peter Jones|peter jones eyewear",
+    "Freshlook|fresh look",
+    "Aqualens",
+    "Coopervision|cooper vision",
+    "Alcon",
+    "Silhouette",
+    "Lindberg",
+    "Rodenstock"
+   ],
+   [
+    "Nikon Lenses|nikon lenses",
+    "Kodak Lens|kodak lens",
+    "Crizal",
+    "Varilux"
+   ]
+  ],
+  "traps": {
+   "titan": "Name the eyewear brand, like Titan Eye Plus.",
+   "luxottica": "A company. Name the brand, like Ray-Ban."
+  }
  }
 ]
