@@ -1677,7 +1677,7 @@
   "q": "Name a brand owned by Pidilite",
   "a": [
    [
-    "Fevicol"
+    "Fevicol|fevicol sh|fevicol marine"
    ],
    [
     "Fevikwik|feviquick|feviquik|fevi kwik",
@@ -1709,7 +1709,8 @@
     "Brite-O|brite o",
     "Acron",
     "Fevibond",
-    "Zorrik 88|zorrik"
+    "Zorrik 88|zorrik",
+    "Nina|nina waterproofing"
    ],
    [
     "DDL Premium Distemper|ddl",
@@ -1718,7 +1719,15 @@
    ]
   ],
   "traps": {
-   "anabond": "Not a Pidilite brand."
+   "anabond": "Not a Pidilite brand.",
+   "loctite": "That's Henkel.",
+   "3m": "3M is American, not Pidilite.",
+   "elmers": "That's Newell Brands.",
+   "camlin": "That's Kokuyo Camlin.",
+   "bostik": "That's Arkema.",
+   "uhu": "That's Bolton Group.",
+   "asian paints": "A paint rival, not Pidilite.",
+   "sika": "Swiss rival, not Pidilite."
   }
  }
 ]
