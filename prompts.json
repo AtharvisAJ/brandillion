@@ -1855,5 +1855,66 @@
    "keo karpin": "That's Dey's Medical.",
    "gold winner": "That's Kaleesuwari."
   }
+ },
+ {
+  "id": "godrej",
+  "q": "Name a brand owned by Godrej Consumer Products",
+  "a": [
+   [
+    "Good Knight|goodknight|good night",
+    "Hit|godrej hit",
+    "Cinthol"
+   ],
+   [
+    "Godrej No.1|godrej no 1|godrej number 1|no 1 soap",
+    "Godrej Expert|expert hair colour|godrej expert rich creme",
+    "Godrej aer|aer|godrej air",
+    "Ezee|godrej ezee"
+   ],
+   [
+    "Godrej Protekt|protekt",
+    "Park Avenue",
+    "KamaSutra|kama sutra|kamasutra condoms",
+    "Godrej Magic|magic handwash"
+   ],
+   [
+    "Godrej Professional",
+    "Muuchstac",
+    "Genteel|godrej genteel",
+    "Nupur|godrej nupur",
+    "Darling|bio darling"
+   ],
+   [
+    "Godrej Fab|fab",
+    "Strength of Nature",
+    "Stella|stella air freshener",
+    "Mitu",
+    "NYU|nyu hair colour"
+   ],
+   [
+    "TCB|tcb naturals",
+    "Profectiv",
+    "Mega Growth",
+    "Pamela Grant",
+    "Issue|issue hair colour",
+    "Ilicit",
+    "Tura"
+   ]
+  ],
+  "traps": {
+   "godrej interio": "That's Godrej & Boyce, a different Godrej company.",
+   "godrej properties": "A different Godrej company.",
+   "godrej locks": "That's Godrej & Boyce.",
+   "real good yummiez": "That's Godrej Agrovet's.",
+   "godrej jersey": "That's Godrej Agrovet's dairy.",
+   "natures basket": "Spencer's bought Nature's Basket in 2019.",
+   "mortein": "That's Reckitt.",
+   "all out": "That's SC Johnson.",
+   "baygon": "That's SC Johnson.",
+   "odonil": "That's Dabur.",
+   "durex": "That's Reckitt.",
+   "manforce": "That's Mankind Pharma.",
+   "raymond": "Raymond kept its textiles. GCPL bought Park Avenue and KamaSutra."
+  }
  }
 ]
