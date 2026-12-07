@@ -6754,5 +6754,92 @@
    "ketchup": "Name the brand, not the sauce.",
    "amul": "Dairy. Try the dairy aisle."
   }
+ },
+ {
+  "id": "dairy",
+  "q": "Name a milk, butter, cheese, curd or dairy brand sold in India",
+  "a": [
+   [
+    "Amul",
+    "Mother Dairy",
+    "Nestle|nestle a+"
+   ],
+   [
+    "Britannia|britannia cheese",
+    "Nandini",
+    "Aavin",
+    "Milma",
+    "Verka",
+    "Saras",
+    "Gokul",
+    "Govardhan|gowardhan",
+    "Heritage|heritage foods",
+    "Akshayakalpa",
+    "Country Delight",
+    "Epigamia",
+    "Go|go cheese",
+    "Parag|parag milk foods",
+    "Vijaya|vijaya dairy",
+    "Sudha|sudha dairy",
+    "Aarey"
+   ],
+   [
+    "Warana",
+    "Chitale|chitale dairy",
+    "Mahanand",
+    "Katraj",
+    "Prabhat|prabhat dairy",
+    "Hatsun",
+    "Arokya",
+    "Dodla|dodla dairy",
+    "Jersey|jersey milk|creamline",
+    "Tirumala|tirumala milk",
+    "Milky Mist",
+    "Ananda|ananda dairy"
+   ],
+   [
+    "Paras|paras dairy",
+    "Gyan|gyan dairy",
+    "Namaste India|namaste india dairy",
+    "Sanchi",
+    "Banas|banas dairy",
+    "Sumul",
+    "Gopaljee|gopaljee dairy",
+    "Param|param dairy",
+    "DMS|delhi milk scheme",
+    "Vita|vita dairy",
+    "Omfed",
+    "Purabi",
+    "Nilgiris|nilgiris dairy",
+    "Kwality|kwality dairy",
+    "Yakult",
+    "Amul Kool|kool"
+   ],
+   [
+    "Amul Masti|masti dahi",
+    "Amul Taaza|taaza",
+    "Sid's Farm|sids farm",
+    "Pride of Cows|pride of cows",
+    "Provilac",
+    "GRB|grb ghee",
+    "Aashirvaad Svasti|svasti ghee",
+    "Nutralite",
+    "President|president cheese",
+    "Flanders Dairy|flanders",
+    "Dlecta|dlecta cheese"
+   ],
+   [
+    "La Fromagerie",
+    "Kodai Cheese|kodai",
+    "Nestle Milkmaid|milkmaid",
+    "Everyday|nestle everyday",
+    "Amul Mithaimate|mithaimate",
+    "Sagar|sagar ghee"
+   ]
+  ],
+  "traps": {
+   "cadbury": "Chocolate, not dairy.",
+   "horlicks": "A malt drink. Not a dairy brand."
+  }
  }
 ]
