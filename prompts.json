@@ -2392,7 +2392,6 @@
     "Sony|xperia",
     "BlackBerry|blackberry",
     "LG",
-    "HTC",
     "Lenovo",
     "Asus",
     "Jio|jiophone|jio bharat"
@@ -2407,7 +2406,8 @@
     "Alcatel",
     "Lyf",
     "HMD",
-    "CMF|cmf by nothing"
+    "CMF|cmf by nothing",
+    "HTC"
    ],
    [
     "Siemens",
