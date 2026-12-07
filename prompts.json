@@ -4896,14 +4896,32 @@
     "RiteBite|rite bite",
     "4700BC",
     "Tong Garden",
-    "Tagz"
+    "Tagz",
+    "Lay's Maxx|lays maxx",
+    "Parle Fulltoss|fulltoss|full toss",
+    "Ching's Secret|chings secret|chings",
+    "Sunfeast Pasta Treat|pasta treat",
+    "Kurkure Playz|playz",
+    "Kurkure Puffcorn|puffcorn"
    ],
    [
     "Max Protein",
-    "Balaji Crunchex|crunchex"
+    "Balaji Crunchex|crunchex",
+    "Sumeru",
+    "Pretzels|pretzel",
+    "Diamond Rings|diamond",
+    "Kurkure Solid Masti|solid masti",
+    "Sweet Karam Coffee|skc",
+    "A2B|adyar ananda bhavan",
+    "Grand Sweets"
    ],
-   []
+   [
+    "Bombay Sweet Shop"
+   ]
   ],
-  "traps": {}
+  "traps": {
+   "maggi": "Noodles, not a snack brand.",
+   "parle g": "A biscuit. Try the biscuit aisle."
+  }
  }
 ]
