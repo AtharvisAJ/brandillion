@@ -1973,5 +1973,66 @@
    "glow and handsome": "That's HUL's men's cream.",
    "emami cement": "Sold to Nuvoco in 2020."
   }
+ },
+ {
+  "id": "mondelez",
+  "q": "Name a brand Mondelez sells in India",
+  "a": [
+   [
+    "Cadbury|cadburys",
+    "Dairy Milk|cadbury dairy milk|cdm",
+    "5 Star|five star|cadbury 5 star",
+    "Oreo"
+   ],
+   [
+    "Bournvita|cadbury bournvita",
+    "Gems|cadbury gems",
+    "Perk|cadbury perk",
+    "Silk|dairy milk silk|cadbury silk|silk bubbly",
+    "Celebrations|cadbury celebrations"
+   ],
+   [
+    "Fuse|cadbury fuse",
+    "Tang",
+    "Halls",
+    "Éclairs|eclairs|cadbury eclairs|choclairs|choclairs gold",
+    "Bournville|cadbury bournville"
+   ],
+   [
+    "Temptations|cadbury temptations",
+    "Shots|cadbury shots",
+    "Lickables|cadbury lickables",
+    "Chocobakes|cadbury chocobakes",
+    "Fruit & Nut|fruit and nut",
+    "Toblerone",
+    "Crackle|dairy milk crackle"
+   ],
+   [
+    "Roast Almond|cadbury roast almond",
+    "Bubbaloo",
+    "Bournvita Biscuits",
+    "Crispello|cadbury crispello",
+    "Cadbury Drinking Chocolate|drinking chocolate"
+   ],
+   [
+    "Cadbury Cocoa Powder|cocoa powder",
+    "Nutties|cadbury nutties"
+   ]
+  ],
+  "traps": {
+   "kitkat": "That's Nestlé.",
+   "munch": "That's Nestlé.",
+   "milkybar": "That's Nestlé.",
+   "ferrero rocher": "That's Ferrero.",
+   "amul": "That's GCMMF, the dairy co-op.",
+   "snickers": "That's Mars.",
+   "galaxy": "That's Mars.",
+   "horlicks": "That's HUL.",
+   "complan": "That's Zydus Wellness.",
+   "hide and seek": "That's Parle.",
+   "dark fantasy": "That's ITC.",
+   "hersheys": "That's Hershey's own.",
+   "rasna": "Rasna is independent."
+  }
  }
 ]
