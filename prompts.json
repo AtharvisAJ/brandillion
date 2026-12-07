@@ -2998,5 +2998,66 @@
    "bisleri": "Bisleri water is still. Try Bisleri Pop.",
    "glucon d": "Glucose powder, not a soft drink."
   }
+ },
+ {
+  "id": "tyres",
+  "q": "Name a tyre brand sold in India (past or present)",
+  "a": [
+   [
+    "MRF",
+    "Apollo|apollo tyres",
+    "CEAT|ceat tyres"
+   ],
+   [
+    "JK Tyre|jk|jk tyres",
+    "Bridgestone",
+    "Michelin",
+    "Goodyear|good year",
+    "TVS Eurogrip|tvs tyres|eurogrip",
+    "Yokohama",
+    "Continental"
+   ],
+   [
+    "Pirelli",
+    "Dunlop",
+    "Birla Tyres|birla",
+    "Metro Tyres|metro"
+   ],
+   [
+    "Vredestein",
+    "Hankook",
+    "Kumho",
+    "Firestone",
+    "BFGoodrich|bf goodrich",
+    "Maxxis",
+    "Vikrant|vikrant tyres",
+    "BKT|balkrishna",
+    "GT Radial|giti"
+   ],
+   [
+    "Falcon Tyres|falcon",
+    "Ralco",
+    "Toyo",
+    "Kenda",
+    "Modi Tyres|modi rubber",
+    "Premier Tyres"
+   ],
+   [
+    "Zeetex",
+    "Linglong",
+    "Nexen",
+    "Falken",
+    "Ascenso",
+    "Tolins"
+   ]
+  ],
+  "traps": {
+   "bosch": "Auto parts, not tyres.",
+   "exide": "Batteries, not tyres.",
+   "amaron": "Batteries, not tyres.",
+   "castrol": "Lubricants, not tyres.",
+   "servo": "Indian Oil's lubricant, not tyres.",
+   "mrf pace": "That's MRF's ad tagline brand. Just say MRF."
+  }
  }
 ]
