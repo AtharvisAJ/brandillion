@@ -2925,12 +2925,13 @@
    [
     "Pabrai's|pabrais",
     "Sudha",
-    "Vijaya|vijaya dairy",
-    "Noto",
-    "Brooklyn Creamery",
-    "Minus 30|minus30"
+    "Vijaya|vijaya dairy"
    ],
-   []
+   [
+    "Brooklyn Creamery",
+    "Minus 30|minus30",
+    "Noto"
+   ]
   ],
   "traps": {
    "kulfi": "A dessert, not a brand.",
