@@ -1230,26 +1230,28 @@
   "q": "Name a toothpaste brand sold in India",
   "a": [
    [
-    "Colgate"
+    "Colgate|colgate maxfresh|colgate strong teeth|colgate visible white|colgate vedshakti|colgate total"
    ],
    [
-    "Pepsodent",
+    "Pepsodent|pepsodent germicheck",
     "Closeup|close up|close-up",
     "Sensodyne",
     "Dabur Red|red"
    ],
    [
     "Patanjali|dant kanti|patanjali dant kanti",
-    "Meswak",
-    "Babool",
-    "Himalaya",
+    "Meswak|dabur meswak",
+    "Babool|dabur babool",
+    "Himalaya|himalaya complete care",
     "Vicco|vicco vajradanti"
    ],
    [
     "Oral-B|oral b",
     "Perfora",
     "Anchor",
-    "Promise"
+    "Promise",
+    "Dabur Herb'l|dabur herbal|herbl",
+    "Lever Ayush|ayush"
    ],
    [
     "Cibaca",
@@ -1258,15 +1260,24 @@
     "Parodontax",
     "Bentodent",
     "Glister",
-    "Sensodent"
+    "Sensodent",
+    "Senquel|senquel f",
+    "Emoform|emoform r"
    ],
    [
     "Binaca",
     "Neem",
-    "Thermoseal"
+    "Thermoseal",
+    "Chicco|chicco toothpaste"
    ]
   ],
-  "traps": {}
+  "traps": {
+   "lifebuoy": "Soap, not toothpaste.",
+   "listerine": "Mouthwash, not toothpaste.",
+   "lal dant manjan": "That's tooth powder, not paste.",
+   "monkey brand": "Black tooth powder, not paste.",
+   "dettol": "Antiseptic and soap, not toothpaste."
+  }
  },
  {
   "id": "renamed",
