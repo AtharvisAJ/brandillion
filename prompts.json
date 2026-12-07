@@ -2289,8 +2289,8 @@
   "q": "Name a car brand sold in India (past or present)",
   "a": [
    [
-    "Maruti Suzuki|maruti|suzuki",
-    "Hyundai",
+    "Maruti Suzuki|maruti|suzuki|maruthi|maruti udyog",
+    "Hyundai|hundai|hyundia|hyundai motors",
     "Tata|tata motors",
     "Mahindra"
    ],
@@ -2300,11 +2300,11 @@
     "Kia",
     "MG|mg motor|morris garages",
     "Skoda",
-    "Volkswagen|vw",
+    "Volkswagen|vw|volkswagon",
     "Renault",
     "Nissan",
     "Ford",
-    "Mercedes-Benz|mercedes|benz",
+    "Mercedes-Benz|mercedes|benz|merc",
     "BMW",
     "Audi"
    ],
@@ -2314,21 +2314,21 @@
     "Volvo",
     "Jaguar",
     "Land Rover|range rover",
-    "Porsche",
+    "Porsche|porshe|porsch",
     "Tesla",
     "BYD",
-    "Chevrolet|chevy",
+    "Chevrolet|chevy|chevrolet india",
     "Fiat"
    ],
    [
-    "Hindustan Motors|hm",
-    "Premier|premier automobiles",
-    "Lamborghini",
+    "Hindustan Motors|hm|hindustan",
+    "Premier|premier automobiles|pal",
+    "Lamborghini|lambo|lamborgini",
     "Ferrari",
-    "Rolls-Royce|rolls royce",
+    "Rolls-Royce|rolls royce|rolls",
     "Bentley",
     "Datsun",
-    "Mitsubishi",
+    "Mitsubishi|mitsubushi",
     "Opel",
     "Daewoo",
     "VinFast",
@@ -2344,13 +2344,19 @@
     "Peugeot",
     "Ssangyong",
     "Reva|mahindra reva",
-    "Lotus"
+    "Lotus",
+    "Mercedes-Maybach|maybach",
+    "DC Design|dc avanti|dc",
+    "Mahindra Renault|mahindra and renault"
    ],
    [
     "San Motors|san storm",
     "Standard|standard motor products|standard herald",
     "Sipani",
-    "ICML|international cars and motors"
+    "ICML|international cars and motors",
+    "Pravaig",
+    "Vayve|vayve mobility|vayve eva",
+    "Strom Motors|strom"
    ]
   ],
   "traps": {
