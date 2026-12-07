@@ -2958,21 +2958,21 @@
   "q": "Name a fizzy soft drink brand sold in India (past or present)",
   "a": [
    [
-    "Coca-Cola|coke|coca cola",
-    "Pepsi",
-    "Thums Up|thumsup",
-    "Sprite"
+    "Coca-Cola|coke|coca cola|coka cola",
+    "Pepsi|pepsi cola|lehar pepsi",
+    "Thums Up|thumsup|thumbs up|thums|thumps up",
+    "Sprite|sprit"
    ],
    [
-    "Limca",
-    "Fanta",
-    "Mountain Dew|dew",
-    "7UP|7 up|seven up",
-    "Mirinda",
-    "Campa Cola|campa"
+    "Limca|limka",
+    "Fanta|phanta",
+    "Mountain Dew|dew|mountain due",
+    "7UP|7 up|seven up|lehar 7up",
+    "Mirinda|miranda|merinda",
+    "Campa Cola|campa|kampa cola|campa orange"
    ],
    [
-    "Gold Spot|goldspot",
+    "Gold Spot|goldspot|goldspot orange",
     "Appy Fizz|appy",
     "Red Bull|redbull",
     "Sting",
@@ -2980,9 +2980,9 @@
     "Coke Zero|coca cola zero"
    ],
    [
-    "Sosyo",
-    "Duke's|dukes",
-    "Bovonto|kalimark",
+    "Sosyo|sosiyo|sosyo hajoori",
+    "Duke's|dukes|dukes lemonade",
+    "Bovonto|kalimark|bovanto|kalimark bovonto",
     "Kinley Soda|kinley",
     "Schweppes",
     "Monster|monster energy",
@@ -2990,7 +2990,7 @@
     "Lahori|lahori zeera",
     "Pepsi Black",
     "Diet Pepsi",
-    "Rimzim"
+    "Rimzim|rimjhim"
    ],
    [
     "Citra",
