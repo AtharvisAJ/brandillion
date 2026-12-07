@@ -4151,9 +4151,6 @@
     "Dish TV|dishtv",
     "Hutch|hutchison",
     "Aircel",
-    "MTNL",
-    "Tata Docomo|docomo",
-    "Uninor|telenor",
     "Reliance Communications|rcom|reliance mobile"
    ],
    [
@@ -4163,12 +4160,10 @@
     "DD Free Dish|dd freedish|free dish",
     "Tata Indicom|indicom",
     "MTS|mts india",
-    "Hathway",
     "ACT Fibernet|act|atria convergence",
-    "Excitel",
-    "Tikona",
-    "Den|den networks",
-    "Big TV|reliance big tv"
+    "Tata Docomo|docomo",
+    "Uninor|telenor",
+    "MTNL"
    ],
    [
     "Loop Mobile",
@@ -4182,9 +4177,10 @@
     "RailWire|railwire",
     "Spectranet",
     "Sify",
-    "VSNL",
-    "Dishnet|dishnet dsl",
-    "Videocon Telecom"
+    "Hathway",
+    "Excitel",
+    "Tikona",
+    "Den|den networks"
    ],
    [
     "Alliance Broadband",
@@ -4194,10 +4190,19 @@
     "Max Touch|hutchison max",
     "RPG Cellular",
     "Skycell",
-    "S Tel",
-    "Etisalat DB"
+    "Big TV|reliance big tv",
+    "Videocon Telecom",
+    "Dishnet|dishnet dsl",
+    "VSNL",
+    "Ortel|ortel communications",
+    "Kerala Vision|keralavision",
+    "Fastway|fastway transmissions",
+    "Netplus|netplus broadband"
    ],
-   []
+   [
+    "Etisalat DB",
+    "S Tel"
+   ]
   ],
   "traps": {
    "samsung": "A phone maker, not a network.",
