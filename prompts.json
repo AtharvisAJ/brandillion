@@ -1614,7 +1614,7 @@
   "a": [
    [
     "Pepsi",
-    "Lay's|lays",
+    "Lay's|lays|lays chips|lays mini stix",
     "Kurkure",
     "Mountain Dew|dew"
    ],
@@ -1628,24 +1628,26 @@
     "Sting"
    ],
    [
-    "Cheetos",
-    "Quaker",
+    "Cheetos|cheetos ocean safari",
+    "Quaker|quaker oats",
     "Aquafina",
-    "Gatorade",
-    "Diet Pepsi",
-    "Nimbooz|7up nimbooz",
-    "Pepsi Black"
+    "Gatorade"
    ],
    [
     "Lehar",
     "Red Rock Deli",
     "Adrenaline Rush",
     "Duke's|dukes|dukes lemonade",
-    "Evervess|lehar evervess"
+    "Evervess|lehar evervess",
+    "Kurkure Puffcorn|puffcorn",
+    "Diet Pepsi",
+    "Pepsi Black",
+    "Nimbooz|7up nimbooz"
    ],
    [
     "Lipton Ice Tea|lipton iced tea",
-    "Tropicana Twister"
+    "Tropicana Twister",
+    "Mountain Dew Ice|dew ice"
    ],
    [
     "Mangola",
@@ -1658,7 +1660,16 @@
    "thums up": "That's Coca-Cola.",
    "campa": "That's Reliance.",
    "bingo": "That's ITC.",
-   "frooti": "That's Parle Agro."
+   "frooti": "That's Parle Agro.",
+   "maaza": "That's Coca-Cola.",
+   "limca": "That's Coca-Cola.",
+   "sprite": "That's Coca-Cola.",
+   "fanta": "That's Coca-Cola.",
+   "haldirams": "Independent. A home-grown snack giant.",
+   "balaji": "Balaji Wafers is an independent Gujarat brand.",
+   "pringles": "That's Kellanova, not PepsiCo.",
+   "bisleri": "Bisleri is independent.",
+   "real": "That's Dabur."
   }
  },
  {
