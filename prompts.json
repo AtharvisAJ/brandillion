@@ -2857,5 +2857,72 @@
    "pringles": "Crisps, not biscuits.",
    "parle agro": "That's Frooti's maker. Biscuits are Parle Products."
   }
+ },
+ {
+  "id": "icecream",
+  "q": "Name an ice cream brand sold in India",
+  "a": [
+   [
+    "Amul|amul ice cream",
+    "Kwality Wall's|kwality walls|kwality|walls",
+    "Baskin Robbins|baskin-robbins|baskin"
+   ],
+   [
+    "Vadilal",
+    "Havmor",
+    "Mother Dairy",
+    "Naturals|natural ice cream|naturals ice cream",
+    "Cornetto",
+    "Magnum",
+    "Häagen-Dazs|haagen dazs|haagen-dazs",
+    "Arun|arun ice creams|hatsun"
+   ],
+   [
+    "Creambell|cream bell",
+    "Hangyo",
+    "Dinshaw's|dinshaws",
+    "Giani's|gianis|giani di hatti",
+    "Cream Stone|creamstone",
+    "Ibaco",
+    "Hocco",
+    "Apsara|apsara ice creams"
+   ],
+   [
+    "Nandini|nandini ice cream",
+    "Corner House",
+    "Gelato Italiano",
+    "Huber & Holly|huber and holly",
+    "Hokey Pokey",
+    "Polar Bear",
+    "Top N Town|top and town",
+    "K Rustom|k rustom and co|rustom",
+    "Joy|joy ice cream",
+    "Rollick",
+    "Dairy Day",
+    "NIC|nic natural ice cream",
+    "Go Zero|gozero",
+    "Cold Stone Creamery|cold stone",
+    "Feast",
+    "Milma",
+    "Aavin",
+    "Verka"
+   ],
+   [
+    "Pabrai's|pabrais",
+    "Sudha",
+    "Vijaya|vijaya dairy",
+    "Noto",
+    "Brooklyn Creamery",
+    "Minus 30|minus30"
+   ],
+   []
+  ],
+  "traps": {
+   "kulfi": "A dessert, not a brand.",
+   "gelato": "A style, not a brand.",
+   "frozen dessert": "That's the category, not a brand.",
+   "amul kool": "A milk drink, not ice cream.",
+   "keventers": "Milkshakes, not ice cream."
+  }
  }
 ]
