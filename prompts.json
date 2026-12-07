@@ -1538,12 +1538,12 @@
   "q": "Name a brand Nestlé sells in India",
   "a": [
    [
-    "Maggi",
-    "KitKat|kit kat",
+    "Maggi|maggi noodles|maggi ketchup",
+    "KitKat|kit kat|nestle kitkat",
     "Nescafé|nescafe"
    ],
    [
-    "Munch",
+    "Munch|nestle munch",
     "Milkybar|milky bar",
     "Cerelac",
     "Milkmaid",
@@ -1558,7 +1558,8 @@
     "NAN|nan pro",
     "Sunrise|nescafe sunrise",
     "Koko Krunch",
-    "Ceregrow"
+    "Ceregrow",
+    "Nescafé Gold|nescafe gold"
    ],
    [
     "Milo",
@@ -1568,28 +1569,43 @@
     "Eclairs|nestle eclairs",
     "Nesquik",
     "Nestum",
-    "Nestlé Slim|slim"
+    "Nestlé Slim|slim",
+    "Maggi Pazzta|pazzta",
+    "Nestlé Dahi|nestle dahi",
+    "Purina Supercoat|supercoat"
    ],
    [
     "Purina",
     "Perrier",
     "S.Pellegrino|san pellegrino|pellegrino",
     "Nespresso",
-    "Lactogrow"
+    "Lactogrow",
+    "Maggi Cuppa Mania|cuppa mania",
+    "Maggi Hot Heads|hot heads",
+    "PreNAN|pre nan",
+    "Nangrow|nestle nangrow"
    ],
    [
     "Resource|nestle resource",
     "Peptamen",
     "Nutren",
     "Fox's|foxs",
-    "Quality Street"
+    "Quality Street",
+    "Maggi Nutri-licious|nutrilicious"
    ]
   ],
   "traps": {
    "horlicks": "Horlicks is HUL in India.",
    "boost": "Boost is HUL in India.",
    "cadbury": "That's Mondelez.",
-   "dairy milk": "That's Cadbury, owned by Mondelez."
+   "dairy milk": "That's Cadbury, owned by Mondelez.",
+   "amul": "That's GCMMF, the dairy co-op.",
+   "bournvita": "That's Cadbury, owned by Mondelez.",
+   "5 star": "That's Cadbury, owned by Mondelez.",
+   "yippee": "That's ITC.",
+   "top ramen": "That's Indo Nissin.",
+   "bru": "That's HUL.",
+   "complan": "That's Zydus Wellness."
   }
  },
  {
