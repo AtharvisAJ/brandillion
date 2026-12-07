@@ -1445,15 +1445,15 @@
   "q": "Name a brand owned by ITC",
   "a": [
    [
-    "Aashirvaad",
-    "Sunfeast",
+    "Aashirvaad|ashirvad|aashirvaad atta",
+    "Sunfeast|sunfeast biscuits",
     "Bingo!|bingo"
    ],
    [
     "Yippee!|yippee",
     "Classmate",
     "Dark Fantasy|sunfeast dark fantasy",
-    "Savlon",
+    "Savlon|savlon hexa",
     "Fiama|fiama di wills",
     "ITC Hotels|itc hotel"
    ],
@@ -1464,7 +1464,11 @@
     "B Natural",
     "Candyman",
     "mint-o|mint o|minto",
-    "Kitchens of India"
+    "Kitchens of India",
+    "Sunfeast Mom's Magic|moms magic|mom's magic",
+    "Bingo Mad Angles|mad angles",
+    "Bingo Tedhe Medhe|tedhe medhe",
+    "Bristol"
    ],
    [
     "Aim|aim matches",
@@ -1476,7 +1480,12 @@
     "Gold Flake",
     "Classic|classic cigarettes",
     "Wills|wills navy cut",
-    "Yoga Bar|yogabar"
+    "Yoga Bar|yogabar",
+    "Sunfeast Bounce|bounce",
+    "Sunfeast Farmlite|farmlite",
+    "India Kings",
+    "Aashirvaad Svasti|svasti",
+    "ITC Infotech"
    ],
    [
     "EDW Essenza|essenza|essenza di wills",
@@ -1493,7 +1502,14 @@
     "Yumitos",
     "Wills Lifestyle",
     "Insignia",
-    "24 Mantra|24 mantra organic"
+    "24 Mantra|24 mantra organic",
+    "Sunfeast Snacky|snacky",
+    "Sunfeast All Rounder|all rounder",
+    "Sunfeast Wonderz|wonderz",
+    "Flake",
+    "Scissors",
+    "Capstan",
+    "ITC e-Choupal|e choupal|echoupal"
    ],
    [
     "Nimeasy",
@@ -1506,7 +1522,15 @@
    "john players": "ITC sold John Players to Reliance in 2019.",
    "saffola": "That's Marico.",
    "maggi": "That's Nestlé.",
-   "lays": "That's PepsiCo."
+   "lays": "That's PepsiCo.",
+   "hide and seek": "That's Parle.",
+   "good day": "That's Britannia.",
+   "marie gold": "That's Britannia.",
+   "uncle chipps": "That's PepsiCo.",
+   "marlboro": "Godfrey Phillips sells Marlboro in India.",
+   "four square": "That's Godfrey Phillips.",
+   "charminar": "That's VST Industries.",
+   "fortune": "That's AWL Agri Business. ITC has Aashirvaad."
   }
  },
  {
