@@ -1,4 +1,4 @@
-# REPORT: prompts.json expansion
+| tvchannel | new | 5 / 24 / 41 / 58 / 18 / 17 | 163 | 7 || snacks | new | 3 / 9 / 15 / 19 / 7 / 1 | 54 | 2 |# REPORT: prompts.json expansion
 
 Date: 7 Dec 2026. Scope: expand the 16 existing prompts, add new prompts, add `scripts/validate.js`. No changes to `index.html`, `api/answer.js`, scoring, tiers, `MIN_LIVE` or design.
 
@@ -15,9 +15,10 @@ Date: 7 Dec 2026. Scope: expand the 16 existing prompts, add new prompts, add `s
 
 Request: add defunct brands (like Air Deccan), fix spellings so typed answers match, roughly triple the brand count, add cigarette brands and all sin goods.
 
-- **33 → 72 prompts, 2,231 → 6,619 brands (+197%).** `node scripts/validate.js`: 0 errors, 0 warnings.
+- **33 → 72 prompts, 2,231 → 6,623 brands (+197%).** `node scripts/validate.js`: 0 errors, 0 warnings.
 - **39 new prompts.** Sin goods: tobacco, whisky, beer, spirits, wine. Defunct: defunct. Open categories: electronics, telecom, tvchannel, newspaper, apparel, snacks, chocolate, teacoffee, footwear, restaurant, retail, pharma, hotel, jewellery, insurance, carmodel, bikemodel, packagedfood, dairy, beauty, personalcare, homecare, juice, app, vehicles, cement, sports, courier, stationery, luggage, toys, eyewear, furniture.
-- **Existing prompts expanded:** airline, softdrink, cars, phones, bikes, biscuit, icecream, renamed.
+- **Existing prompts expanded:** airline, softdrink, cars, phones, bikes, biscuit, icecream, renamed. tvchannel also got the closed channels from defunct (Animax, Disney XD, 9XO, Zee Trendz, ETC Bollywood, Sahara Samay) after a test game showed "animax" missing.
+- **Removed before deploy:** "Pretzels" (a food, not a brand) and "Diamond Rings" (unconfirmed) from snacks. Both were added in this round and never pushed, so no Redis key uses them. The validator flagged the removal against HEAD, as designed, and passes again after the commit.
 - **Spelling and word order.** Added aliases for common misspellings and swaps. Air Deccan now takes "deccan air", "air decan" and "simplifly deccan". Others: thumbs up, miranda, limka, maruthi, hundai, volkswagon, lambo, xiomi, one plus, royal enfeild, crackjack, johnny walker, smirnof, moet. "Air X" airlines also accept "X Air". The game already forgives 1 typo at 5 to 9 letters and 2 at 10 or more, so these aliases cover bigger misspellings and word-order swaps.
 - **No display name or prompt id was renamed or removed** (the validator checks against git HEAD). Tier moves only change starting rarity.
 - **Tiers.** Lists were written most-famous first. For flat lists, a script kept the top 30% in tier 2 and spread the rest to tiers 3, 4 and 5 (30, 25 and 15%). Any prompt where tiers 3 to 5 held under half had its tier 2 tail moved to tier 3. These are starting guesses. Live data takes over at 40 answers.
