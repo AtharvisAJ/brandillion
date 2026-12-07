@@ -1049,12 +1049,12 @@
    [
     "Hero|hero motocorp",
     "Honda",
-    "Bajaj",
+    "Bajaj|bajaj auto",
     "TVS"
    ],
    [
-    "Royal Enfield|enfield|re|enfield india|royal enfield bullet",
-    "Yamaha",
+    "Royal Enfield|enfield|re|enfield india|royal enfield bullet|royal enfeild",
+    "Yamaha|yamaha motors|yamha",
     "Suzuki",
     "KTM",
     "Ola|ola electric",
@@ -1063,8 +1063,8 @@
    [
     "Jawa|ideal jawa",
     "Yezdi",
-    "Harley-Davidson|harley|harley davidson",
-    "Kawasaki",
+    "Harley-Davidson|harley|harley davidson|hd",
+    "Kawasaki|kawasaki india",
     "Triumph",
     "Vespa",
     "Chetak|bajaj chetak",
@@ -1114,7 +1114,8 @@
     "Kove",
     "Hop Electric|hop",
     "Raptee|raptee hv",
-    "iVOOMi|ivoomi"
+    "iVOOMi|ivoomi",
+    "Kinetic Motor|kinetic engineering|kinetic zing"
    ],
    [
     "MV Agusta",
