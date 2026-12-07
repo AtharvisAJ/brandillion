@@ -1805,11 +1805,11 @@
   "q": "Name a brand owned by Marico",
   "a": [
    [
-    "Parachute|parachute advansed|parachute advanced",
-    "Saffola|saffola oats|saffola masala oats|saffola gold|saffola honey"
+    "Parachute",
+    "Saffola|saffola gold|saffola oil"
    ],
    [
-    "Nihar|nihar naturals|nihar shanti amla|shanti amla",
+    "Nihar|nihar naturals",
     "Set Wet|setwet",
     "Livon|livon serum",
     "Hair & Care|hair and care"
@@ -1818,28 +1818,34 @@
     "Beardo",
     "Mediker",
     "Revive",
-    "Coco Soul|cocosoul"
+    "Coco Soul|cocosoul",
+    "Parachute Advansed|parachute advansed|parachute advanced",
+    "Saffola Oats|saffola masala oats|masala oats"
    ],
    [
     "True Elements",
     "Plix",
     "Just Herbs",
     "4700BC|4700 bc",
-    "Saffola Oodles|oodles"
+    "Saffola Oodles|oodles",
+    "Nihar Shanti Amla|shanti amla|nihar shanti badam amla",
+    "Saffola Honey"
    ],
    [
     "Pure Sense|puresense",
     "Studio X|studiox",
     "Silk-n-Shine|silk n shine",
     "Cosmix",
-    "X-Men|xmen"
+    "X-Men|xmen",
+    "Saffola FITTIFY|fittify"
    ],
    [
     "Code 10|code10",
     "Fiancée|fiancee",
     "Isoplus",
     "Ingram's|ingrams",
-    "Caivil"
+    "Caivil",
+    "Black Chic"
    ]
   ],
   "traps": {
