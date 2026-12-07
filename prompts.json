@@ -2836,14 +2836,14 @@
   "a": [
    [
     "Parle-G|parle g|parle glucose|parle",
-    "Good Day|goodday",
+    "Good Day|goodday|good dey",
     "Marie Gold|marie",
     "Oreo"
    ],
    [
-    "Hide & Seek|hide and seek",
+    "Hide & Seek|hide and seek|hide n seek",
     "Monaco",
-    "Krackjack|krack jack",
+    "Krackjack|krack jack|crackjack",
     "Bourbon",
     "Dark Fantasy",
     "50-50|fifty fifty",
@@ -2889,10 +2889,12 @@
     "Snacky|sunfeast snacky",
     "All Rounder|sunfeast all rounder",
     "Dukes Waffy|dukes",
-    "Loacker"
+    "Loacker",
+    "Cookie Man|cookieman"
    ],
    [
-    "Butter Bite|priyagold butter bite"
+    "Butter Bite|priyagold butter bite",
+    "Kayani Bakery|kayani|shrewsbury biscuits"
    ]
   ],
   "traps": {
