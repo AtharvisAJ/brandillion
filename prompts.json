@@ -3940,7 +3940,8 @@
     "Oriental Bank of Commerce|obc",
     "Google Talk|gtalk",
     "Windows Phone",
-    "BlackBerry Messenger|bbm"
+    "BlackBerry Messenger|bbm",
+    "BlackBerry|blackberry phones"
    ],
    [
     "MTS|mts india",
@@ -4063,7 +4064,9 @@
     "AXN|axn india",
     "Neo Sports|neo cricket",
     "Ten Sports",
-    "Sahara One"
+    "Sahara One",
+    "HMT Watches|hmt watch|hmt",
+    "Paytm Payments Bank|paytm bank"
    ],
    [
     "EC TV|ectv",
@@ -4185,7 +4188,19 @@
     "Indrajal Comics|indrajal",
     "Le Sancy",
     "Camay",
-    "Afghan Snow"
+    "Afghan Snow",
+    "Hindustan Photo Films|indu film|indu",
+    "Binny Mills|binny|binnys",
+    "LeEco|le eco|letv",
+    "YU|yu televentures|yu yureka",
+    "Xolo",
+    "Yahoo Groups",
+    "Way2SMS|way 2 sms",
+    "160by2|160 by 2",
+    "Nimbuzz",
+    "Ruby Tuesday",
+    "Johnny Rockets",
+    "Samovar Cafe|samovar"
    ],
    [
     "S Tel",
@@ -4209,7 +4224,12 @@
     "Zee Trendz",
     "ETC Bollywood|etc channel",
     "Science Today",
-    "The Independent|independent mumbai"
+    "The Independent|independent mumbai",
+    "Obi Worldphone|obi",
+    "Google Buzz",
+    "Fullonsms|full on sms",
+    "Wayside Inn",
+    "Sahara Q Shop|q shop"
    ]
   ],
   "traps": {
