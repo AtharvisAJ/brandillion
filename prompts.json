@@ -3486,5 +3486,74 @@
    "hennessy": "That's a cognac.",
    "diageo": "That's the company. Try McDowell's or Johnnie Walker."
   }
+ },
+ {
+  "id": "beer",
+  "q": "Name a beer brand sold in India (past or present)",
+  "a": [
+   [
+    "Kingfisher|kingfisher premium|kingfisher strong|kingfisher ultra|kf|king fisher",
+    "Budweiser|bud|budweiser magnum",
+    "Heineken|heiniken|heineken silver"
+   ],
+   [
+    "Tuborg|tuborg strong",
+    "Carlsberg|carlsberg elephant|carlsberg smooth",
+    "Bira 91|bira|bira white|bira blonde|bira boom",
+    "Hoegaarden|hoegarden|hoegaarden white",
+    "Corona|corona extra",
+    "Haywards 5000|haywards|haywards 5000 strong",
+    "Knock Out|knockout",
+    "Godfather|god father|godfather super 8"
+   ],
+   [
+    "Foster's|fosters",
+    "Simba|simba wit|simba stout",
+    "Kalyani Black Label|kalyani|black label beer",
+    "Royal Challenge Premium Lager|royal challenge beer|rc beer",
+    "Stella Artois|stella",
+    "Thunderbolt|thunder bolt",
+    "Guinness",
+    "Kings|kings beer|kings goa",
+    "White Owl",
+    "Amstel|amstel grand"
+   ],
+   [
+    "Haywards 2000",
+    "London Pilsner",
+    "Bullet|bullet super strong",
+    "Black Fort",
+    "Indus Pride",
+    "Golden Eagle",
+    "Lion|lion beer",
+    "Kotsberg",
+    "Hunter|hunter beer",
+    "Arlem",
+    "Michelob Ultra|michelob",
+    "Leffe",
+    "Erdinger",
+    "Paulaner",
+    "Peroni",
+    "White Rhino",
+    "Kati Patang",
+    "Medusa|medusa beer",
+    "Geist"
+   ],
+   [
+    "Effingut",
+    "Gateway Brewing|gateway",
+    "Toit",
+    "Witlinger"
+   ],
+   []
+  ],
+  "traps": {
+   "old monk": "That's a rum.",
+   "royal stag": "That's a whisky.",
+   "breezer": "Bacardi Breezer is a flavoured rum drink, not a beer.",
+   "strongbow": "A cider, not a beer.",
+   "ab inbev": "That's the company. Try Budweiser.",
+   "united breweries": "That's the company. Try Kingfisher."
+  }
  }
 ]
