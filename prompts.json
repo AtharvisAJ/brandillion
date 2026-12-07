@@ -7119,5 +7119,78 @@
   "traps": {
    "colgate": "Toothpaste. Try the toothpaste aisle."
   }
+ },
+ {
+  "id": "homecare",
+  "q": "Name a detergent, cleaner or household care brand sold in India (past or present)",
+  "a": [
+   [
+    "Surf Excel|surf|surf excel matic",
+    "Tide",
+    "Ariel"
+   ],
+   [
+    "Rin",
+    "Wheel",
+    "Nirma",
+    "Ghadi",
+    "Vim",
+    "Harpic",
+    "Lizol",
+    "Colin",
+    "Good Knight|goodknight",
+    "All Out|allout",
+    "Mortein",
+    "Hit",
+    "Odonil",
+    "Comfort",
+    "Ujala",
+    "Pril",
+    "Exo",
+    "Dettol|dettol liquid"
+   ],
+   [
+    "Henko",
+    "Sunlight",
+    "Fena",
+    "Mr. White|mr white",
+    "Ezee"
+   ],
+   [
+    "Genteel",
+    "Det|det detergent",
+    "Hipolin|hipolin detergent",
+    "Sasa|sasa detergent",
+    "Vanish",
+    "Robin Blue|robin liquid blue|robin",
+    "Revive|revive starch",
+    "Domex",
+    "Sanifresh",
+    "Cif",
+    "Mr. Muscle|mr muscle",
+    "Finish",
+    "Scotch-Brite|scotch brite"
+   ],
+   [
+    "Gala|gala mops",
+    "Maxo",
+    "Baygon",
+    "Laxman Rekha|laxman rekha chalk",
+    "Tortoise|tortoise coil",
+    "Odomos",
+    "Ambipur|ambi pur",
+    "Godrej Aer|aer"
+   ],
+   [
+    "Air Wick",
+    "Cherry Blossom|cherry blossom shoe polish",
+    "Kiwi|kiwi shoe polish",
+    "Origami|origami tissues",
+    "Selpak"
+   ]
+  ],
+  "traps": {
+   "lux": "A soap. Try personal care."
+  }
  }
 ]
