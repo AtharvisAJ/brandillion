@@ -439,7 +439,15 @@
     "Tata AIG",
     "Tata CLiQ|tata cliq",
     "Tata Sampann",
-    "Tata Chemicals"
+    "Tata Chemicals",
+    "Nano|tata nano",
+    "Nexon|tata nexon",
+    "Safari|tata safari",
+    "Tata Ace|chhota hathi",
+    "Sonata|titan sonata",
+    "Tata Tea Premium",
+    "Tata Sumo|sumo",
+    "Indica|tata indica"
    ],
    [
     "Himalayan|himalayan water",
@@ -458,7 +466,23 @@
     "Tata Copper+|copper plus|tata copper plus",
     "Tata Soulfull|soulfull",
     "Organic India",
-    "Air India Express"
+    "Air India Express",
+    "Harrier|tata harrier",
+    "Punch|tata punch",
+    "Tiago|tata tiago",
+    "Altroz|tata altroz",
+    "Tata Tea Agni|agni",
+    "Tata Tea Gold",
+    "Tata Tiscon|tiscon",
+    "Tata Shaktee|shaktee",
+    "Tata Technologies",
+    "Tata Swach|swach",
+    "Tata.ev|tata ev",
+    "Voltas Beko|beko",
+    "Sierra|tata sierra",
+    "Curvv|tata curvv",
+    "Raga|titan raga",
+    "Gateway|the gateway hotel"
    ],
    [
     "Rallis",
@@ -476,7 +500,21 @@
     "Tata Advanced Systems",
     "Tata Electronics",
     "Tata Mutual Fund",
-    "Tata Hitachi"
+    "Tata Hitachi",
+    "Tata Tea Chakra Gold|chakra gold",
+    "Tata Coffee Grand|coffee grand",
+    "Tata Realty",
+    "Tata Indigo",
+    "Tata Winger",
+    "Tata Magic",
+    "Tata Intra",
+    "Tata Agrico|agrico",
+    "Edge|titan edge",
+    "Helios|helios watch store",
+    "Tata Cummins",
+    "Tata International",
+    "Tata Autocomp",
+    "Tata Power EZ Charge|ez charge"
    ],
    [
     "Teapigs",
@@ -487,13 +525,36 @@
     "Sonnets|sonnets by tata coffee",
     "ama Stays|ama stays and trails",
     "Tata Fruski|fruski",
-    "Tata Raasa|raasa"
+    "Tata Raasa|raasa",
+    "Xylys",
+    "Nebula|titan nebula",
+    "Misbu",
+    "Samoh",
+    "Utsa",
+    "Burnt Toast",
+    "Booker|booker wholesale",
+    "Taj SATS|tajsats",
+    "The Chambers",
+    "Avinya|tata avinya",
+    "Tata Prima",
+    "Tata Yodha",
+    "Tata Wiron|wiron",
+    "Tata Structura|structura",
+    "Tata Steel Aashiyana|aashiyana",
+    "Nelco",
+    "Tata Nexarc|nexarc"
    ]
   ],
   "traps": {
    "lakme": "Tata sold Lakmé to HUL in 1998. That money became Westside.",
    "vistara": "Vistara merged into Air India in 2024.",
-   "bisleri": "Tata's deal for Bisleri fell through in 2023."
+   "bisleri": "Tata's deal for Bisleri fell through in 2023.",
+   "zara": "Zara India is run by Inditex. Trent holds only a minority stake.",
+   "tata docomo": "Tata's mobile business went to Airtel in 2019.",
+   "indigo": "IndiGo airline is InterGlobe. Tata had the Indigo car.",
+   "airasia india": "Merged into Air India Express in 2024.",
+   "infosys": "That's Narayana Murthy's company, not Tata.",
+   "big bazaar": "That was Future Group. Tata has Star Bazaar."
   }
  },
  {
