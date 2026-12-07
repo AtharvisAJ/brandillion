@@ -3360,7 +3360,7 @@
     "Wills Navy Cut|navy cut|wills|navycut",
     "Four Square|4 square|foursquare",
     "Red & White|red and white",
-    "Bristol",
+    "Bristol|bristol cigarette",
     "Vimal|vimal pan masala|vimal elaichi|bimal",
     "Pan Bahar|paan bahar",
     "Kamla Pasand|kamla pasand pan masala|kamala pasand",
@@ -3370,7 +3370,7 @@
    ],
    [
     "India Kings",
-    "Capstan",
+    "Capstan|capston",
     "Scissors",
     "Cavanders",
     "Insignia",
@@ -3406,7 +3406,8 @@
     "Dilbagh|dilbagh pan masala",
     "Rajshree|rajshree pan masala|rajshri",
     "Tiranga|tiranga gutkha",
-    "Kuber|kuber khaini"
+    "Kuber|kuber khaini",
+    "Berkeley"
    ],
    [
     "Cohiba",
