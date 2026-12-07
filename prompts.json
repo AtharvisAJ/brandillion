@@ -1053,7 +1053,7 @@
     "TVS"
    ],
    [
-    "Royal Enfield|enfield|re",
+    "Royal Enfield|enfield|re|enfield india|royal enfield bullet",
     "Yamaha",
     "Suzuki",
     "KTM",
@@ -1061,7 +1061,7 @@
     "Ather"
    ],
    [
-    "Jawa",
+    "Jawa|ideal jawa",
     "Yezdi",
     "Harley-Davidson|harley|harley davidson",
     "Kawasaki",
@@ -1083,7 +1083,10 @@
     "Simple Energy|simple one",
     "Hero Electric",
     "Ampere",
-    "Kinetic Honda|kinetic"
+    "Kinetic Honda|kinetic",
+    "Mahindra|mahindra two wheelers",
+    "Piaggio",
+    "Escorts"
    ],
    [
     "Keeway",
@@ -1103,7 +1106,15 @@
     "Hyosung",
     "Kabira|kabira mobility",
     "Oben|oben rorr",
-    "Odysse"
+    "Odysse",
+    "TVS Suzuki|ind suzuki",
+    "Hero Puch",
+    "Hero Majestic",
+    "Vijai Super|vijay super|scooters india",
+    "Kove",
+    "Hop Electric|hop",
+    "Raptee|raptee hv",
+    "iVOOMi|ivoomi"
    ],
    [
     "MV Agusta",
@@ -1118,11 +1129,27 @@
     "Quantum Energy",
     "LML",
     "Rajdoot",
-    "Lambretta"
+    "Lambretta",
+    "Benling",
+    "Techo Electra",
+    "Gemopai",
+    "BattRE|battre",
+    "Lohia|lohia auto"
    ]
   ],
   "traps": {
-   "hero honda": "Hero and Honda split in 2011."
+   "hero honda": "Hero and Honda split in 2011.",
+   "splendor": "That's a Hero model. We need the brand.",
+   "pulsar": "That's a Bajaj model. We need the brand.",
+   "activa": "That's a Honda model. We need the brand.",
+   "bullet": "That's a Royal Enfield model. We need the brand.",
+   "rx100": "That's a Yamaha model. We need the brand.",
+   "apache": "That's a TVS model. We need the brand.",
+   "jupiter": "That's a TVS model. We need the brand.",
+   "scooty": "That's a TVS model. We need the brand.",
+   "luna": "That's a Kinetic moped. Kinetic counts.",
+   "iqube": "That's a TVS model. We need the brand.",
+   "maruti": "Cars, not two-wheelers."
   }
  },
  {
