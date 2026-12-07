@@ -2914,7 +2914,7 @@
    [
     "Amul|amul ice cream",
     "Kwality Wall's|kwality walls|kwality|walls",
-    "Baskin Robbins|baskin-robbins|baskin"
+    "Baskin Robbins|baskin-robbins|baskin|baskin robins"
    ],
    [
     "Vadilal",
@@ -2923,7 +2923,7 @@
     "Naturals|natural ice cream|naturals ice cream",
     "Cornetto",
     "Magnum",
-    "Häagen-Dazs|haagen dazs|haagen-dazs",
+    "Häagen-Dazs|haagen dazs|haagen-dazs|hagen daz",
     "Arun|arun ice creams|hatsun"
    ],
    [
@@ -2964,7 +2964,8 @@
    [
     "Brooklyn Creamery",
     "Minus 30|minus30",
-    "Noto"
+    "Noto",
+    "Get-a-Way|getaway|get a way"
    ]
   ],
   "traps": {
