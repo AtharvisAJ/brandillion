@@ -564,24 +564,27 @@
    [
     "Coca-Cola|coca cola|coke",
     "Thums Up|thumsup",
-    "Sprite",
+    "Sprite|sprite zero",
     "Fanta"
    ],
    [
     "Limca",
     "Maaza",
-    "Minute Maid"
+    "Minute Maid|minute maid pulpy orange|pulpy orange"
    ],
    [
-    "Kinley|kinley soda",
+    "Kinley|kinley soda|kinley water|kinley club soda",
     "Diet Coke",
     "Coke Zero|coca cola zero|coca-cola zero sugar",
-    "Charged|charged by thums up|thums up charged"
+    "Charged|charged by thums up|thums up charged",
+    "Monster|monster energy"
    ],
    [
     "Schweppes",
     "Smartwater|smart water",
-    "Limca Sportz"
+    "Limca Sportz",
+    "Minute Maid Nimbu Fresh|nimbu fresh",
+    "Thums Up XForce|xforce|thums up x force"
    ],
    [
     "Costa Coffee|costa",
@@ -589,13 +592,16 @@
     "Rimzim",
     "Dasani",
     "Bonaqua",
-    "Honest Tea|honest"
+    "Honest Tea|honest",
+    "Fanta Apple Delite|apple delite"
    ],
    [
     "Gold Spot|goldspot",
     "Citra",
     "Vio",
-    "Fuze Tea|fuze"
+    "Fuze Tea|fuze",
+    "Minute Maid Vitingo|vitingo",
+    "Sunfill"
    ]
   ],
   "traps": {
@@ -607,7 +613,15 @@
    "sting": "That's PepsiCo.",
    "bisleri": "Parle refused to sell Bisleri to Coke.",
    "frooti": "That's Parle Agro.",
-   "campa": "That's Reliance's cola."
+   "campa": "That's Reliance's cola.",
+   "tropicana": "That's PepsiCo.",
+   "aquafina": "That's PepsiCo.",
+   "real": "That's Dabur.",
+   "paper boat": "That's Hector Beverages.",
+   "appy fizz": "That's Parle Agro.",
+   "red bull": "Red Bull is Austrian and independent.",
+   "bovonto": "That's Kalimark, from Tamil Nadu.",
+   "lahori": "Lahori is an independent Punjab brand."
   }
  },
  {
