@@ -2382,9 +2382,9 @@
    [
     "Samsung",
     "Apple|iphone",
-    "Xiaomi|mi",
+    "Xiaomi|mi|xiomi|xaomi|shaomi",
     "Vivo",
-    "OnePlus|one plus"
+    "OnePlus|one plus|1plus"
    ],
    [
     "Oppo",
@@ -2393,7 +2393,7 @@
     "Redmi",
     "Poco",
     "Motorola|moto",
-    "iQOO|iqoo",
+    "iQOO|iqoo|ikoo",
     "Google Pixel|pixel|google",
     "Nothing|nothing phone"
    ],
@@ -2408,7 +2408,7 @@
     "Honor",
     "Huawei",
     "Sony|xperia",
-    "BlackBerry|blackberry",
+    "BlackBerry|blackberry|bb",
     "LG",
     "Lenovo",
     "Asus",
@@ -2425,7 +2425,8 @@
     "Lyf",
     "HMD",
     "CMF|cmf by nothing",
-    "HTC"
+    "HTC",
+    "Microsoft Lumia|lumia|nokia lumia|microsoft mobile"
    ],
    [
     "Siemens",
@@ -2440,7 +2441,11 @@
     "iBall",
     "Ai+|ai plus|aiplus",
     "Vertu",
-    "Acer"
+    "Acer",
+    "Haier|haier mobile",
+    "InFocus|in focus",
+    "Nexus|google nexus",
+    "Palm"
    ],
    [
     "Zen Mobile|zen",
@@ -2448,7 +2453,15 @@
     "Fly|fly mobile",
     "Onida",
     "Swipe",
-    "Obi Worldphone|obi"
+    "Obi Worldphone|obi",
+    "Smartron|tronx",
+    "Lemon Mobiles|lemon",
+    "Wickedleak|wicked leak",
+    "10.or|tenor|10or",
+    "Comio",
+    "Ziox",
+    "Jivi",
+    "Kechaoda"
    ]
   ],
   "traps": {
