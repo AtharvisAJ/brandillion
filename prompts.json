@@ -3314,13 +3314,13 @@
     "Tulsi|tulsi mix|tulsi zarda",
     "Baba|baba zarda|baba 120|baba 160",
     "Telephone Bidi|telephone beedi",
-    "Davidoff",
+    "Davidoff"
+   ],
+   [
     "Esse",
     "Hans|hans chhap",
     "Chaini Khaini|chaini",
-    "Miraj|miraj tobacco|miraaj"
-   ],
-   [
+    "Miraj|miraj tobacco|miraaj",
     "Flake",
     "American Club",
     "Stellar",
@@ -3693,10 +3693,10 @@
     "Yellow Tail|yellowtail",
     "Veuve Clicquot|veuve",
     "Rasa|rasa wine|sula rasa",
-    "Dindori|dindori reserve",
-    "Satori|satori wine"
+    "Dindori|dindori reserve"
    ],
    [
+    "Satori|satori wine",
     "Soma|soma vine village",
     "Château d'Ori|chateau dori|chateau d'ori",
     "Myra|myra vineyards",
@@ -4975,7 +4975,9 @@
     "Chupa Chups",
     "Hajmola Candy|hajmola",
     "Pan Pasand",
-    "Coffy Bite|coffee bite",
+    "Coffy Bite|coffee bite"
+   ],
+   [
     "Kaccha Mango Bite|kacha mango bite",
     "Candyman",
     "Lacto King|lacto",
@@ -4984,9 +4986,7 @@
     "Morde",
     "Nutella",
     "Ferrero Raffaello|raffaello",
-    "Mars Maltesers|maltesers"
-   ],
-   [
+    "Mars Maltesers|maltesers",
     "Guylian",
     "Ritter Sport",
     "Milka",
@@ -5089,14 +5089,14 @@
     "Brooke Bond|brooke bond tea",
     "Chakra Gold|chakra",
     "Kanan Devan",
-    "AVT|avt tea|avt premium",
+    "AVT|avt tea|avt premium"
+   ],
+   [
     "Duncans Double Diamond|double diamond",
     "Gemini Tea|gemini",
     "Costa Coffee|costa",
     "Tim Hortons",
-    "Barista"
-   ],
-   [
+    "Barista",
     "Araku|araku coffee",
     "Kapi Kottai",
     "Subko",
@@ -5208,7 +5208,9 @@
     "Carlton London",
     "Tresmode",
     "Neeman's|neemans",
-    "Bacca Bucci",
+    "Bacca Bucci"
+   ],
+   [
     "Comet|comet shoes",
     "Fausto",
     "Ruosh",
@@ -5233,9 +5235,7 @@
     "Hoka",
     "Mizuno",
     "Yonex",
-    "Nivia"
-   ],
-   [
+    "Nivia",
     "Bata Weinbrenner|weinbrenner",
     "Marie Claire",
     "Hitz",
@@ -5340,7 +5340,9 @@
     "Naturals|naturals ice cream",
     "Cream Stone",
     "Corner House",
-    "Hokey Pokey",
+    "Hokey Pokey"
+   ],
+   [
     "Giani's|gianis",
     "Moti Mahal|moti mahal delux",
     "Pind Balluchi",
@@ -5381,7 +5383,9 @@
     "Pizza Corner",
     "US Pizza",
     "Nirula's|nirulas",
-    "Wimpy",
+    "Wimpy"
+   ],
+   [
     "Hotel Empire|empire restaurant",
     "Meghana Foods|meghana",
     "Nagarjuna",
@@ -5415,7 +5419,9 @@
     "Kesar Da Dhaba",
     "Bharawan Da Dhaba",
     "Haveli|haveli dhaba",
-    "Amrik Sukhdev",
+    "Amrik Sukhdev"
+   ],
+   [
     "Gulati",
     "Bukhara",
     "Dum Pukht",
@@ -5437,10 +5443,7 @@
     "Bedekar",
     "Shiv Sagar",
     "Status Restaurant|status"
-   ],
-   [],
-   [],
-   []
+   ]
   ],
   "traps": {
    "zomato": "A delivery app, not a restaurant.",
@@ -5528,7 +5531,9 @@
     "The Mobile Store",
     "Pai International|pai",
     "Girias",
-    "Viveks",
+    "Viveks"
+   ],
+   [
     "Vasanth & Co|vasanth and co",
     "Ezone",
     "Great Eastern|great eastern home",
@@ -5554,9 +5559,7 @@
     "Kalamandir",
     "Big Basket|bigbasket|bb daily|bbnow",
     "Smart Point|reliance smart point",
-    "JioMart|jio mart"
-   ],
-   [
+    "JioMart|jio mart",
     "Le Marche",
     "Modern Bazaar",
     "Namdhari's Fresh|namdharis",
@@ -5672,7 +5675,9 @@
     "AstraZeneca",
     "Johnson & Johnson|j and j|jnj",
     "Bayer",
-    "Merck|msd",
+    "Merck|msd"
+   ],
+   [
     "Roche",
     "Boehringer Ingelheim|boehringer",
     "Novo Nordisk",
@@ -5701,7 +5706,9 @@
     "Cadila Pharmaceuticals|cadila pharma",
     "Medley|medley pharma",
     "Hetero",
-    "MSN Labs|msn laboratories|msn",
+    "MSN Labs|msn laboratories|msn"
+   ],
+   [
     "Shilpa Medicare|shilpa",
     "Bharat Serums|bharat serums and vaccines|bsv",
     "Wallace|wallace pharma",
@@ -5725,7 +5732,9 @@
     "B. Braun|b braun",
     "USV|usv pharma",
     "Dr. Morepen|morepen",
-    "Concord Biotech",
+    "Concord Biotech"
+   ],
+   [
     "Sai Life Sciences|sai life",
     "Syngene",
     "Jubilant|jubilant pharmova",
@@ -5741,10 +5750,7 @@
     "Venus Remedies",
     "Bliss GVS|bliss gvs",
     "Medicamen|medicamen biotech"
-   ],
-   [],
-   [],
-   []
+   ]
   ],
   "traps": {
    "apollo": "A hospital and pharmacy chain, not a drug maker.",
@@ -5811,7 +5817,9 @@
     "Raffles",
     "Shangri-La|shangri la",
     "SeleQtions|taj seleqtions",
-    "Gateway|the gateway hotel|gateway hotels",
+    "Gateway|the gateway hotel|gateway hotels"
+   ],
+   [
     "The Park|park hotels|the park hotels",
     "Zone by The Park|zone",
     "Sarovar|sarovar hotels|sarovar portico|sarovar premiere",
@@ -5836,7 +5844,9 @@
     "RAAS|raas hotels",
     "SUJÁN|sujan",
     "Evolve Back|orange county",
-    "CGH Earth|cgh",
+    "CGH Earth|cgh"
+   ],
+   [
     "Ananda|ananda in the himalayas",
     "Amanbagh|aman",
     "Six Senses|six senses vana",
@@ -5857,7 +5867,9 @@
     "MTDC",
     "RTDC",
     "Fariyas",
-    "Sun-n-Sand|sun n sand",
+    "Sun-n-Sand|sun n sand"
+   ],
+   [
     "Kenilworth|kenilworth hotels",
     "Hotel Marine Plaza|marine plaza",
     "Jaypee|jaypee hotels",
@@ -5869,10 +5881,7 @@
     "Citrus|citrus hotels",
     "Kamat|kamat hotels|vits hotels",
     "Orchid|the orchid"
-   ],
-   [],
-   [],
-   []
+   ]
   ],
   "traps": {
    "airbnb": "A booking platform, not a hotel brand.",
@@ -5926,7 +5935,9 @@
     "D'damas|ddamas",
     "Gili",
     "Sangini",
-    "Orra",
+    "Orra"
+   ],
+   [
     "Forevermark|de beers forevermark",
     "De Beers",
     "Hazoorilal",
@@ -5947,7 +5958,9 @@
     "Palmonas",
     "Salty",
     "Isharya",
-    "Outhouse",
+    "Outhouse"
+   ],
+   [
     "Sukkhi",
     "Rubans",
     "Priyaasi",
@@ -5965,7 +5978,9 @@
     "Manubhai Jewellers|manubhai",
     "Mehrasons|mehrasons jewellers",
     "Ganjam",
-    "C Krishniah Chetty|krishniah chetty|ckc",
+    "C Krishniah Chetty|krishniah chetty|ckc"
+   ],
+   [
     "Surana|surana jewellers",
     "Birdhichand Ghanshyamdas|birdhichand",
     "Gem Palace",
@@ -5976,10 +5991,7 @@
     "Popley|popley and sons|popley group",
     "Gehna|gehna jewellers",
     "Aisshpra|aisshpra gems and jewels"
-   ],
-   [],
-   [],
-   []
+   ]
   ],
   "traps": {
    "titan": "Titan owns Tanishq. Name the jewellery brand.",
@@ -6025,9 +6037,12 @@
     "Exide Life",
     "Aviva|aviva life",
     "Future Generali|generali",
-    "Edelweiss Tokio|edelweiss life",
+    "Edelweiss Tokio|edelweiss life"
+   ],
+   [
     "Shriram Life|shriram general|shriram insurance",
     "Aegon Life|bandhan life",
+    "Zuno|edelweiss general",
     "Sahara Life",
     "Pramerica|pramerica life|dhfl pramerica",
     "Ageas Federal|ageas federal life",
@@ -6039,7 +6054,9 @@
     "Cholamandalam MS|chola ms",
     "Universal Sompo",
     "Liberty General|liberty",
-    "Magma HDI|magma|magma general",
+    "Magma HDI|magma|magma general"
+   ],
+   [
     "Raheja QBE|navi general",
     "IFFCO Tokio",
     "Agriculture Insurance Company|aic",
@@ -6049,18 +6066,15 @@
     "Zurich",
     "Allianz",
     "AIG",
-    "Prudential",
+    "Prudential"
+   ],
+   [
     "Sun Life",
     "Tokio Marine",
     "Bupa",
     "Credit Access Life|creditaccess life",
     "Postal Life Insurance|pli"
-   ],
-   [
-    "Zuno|edelweiss general"
-   ],
-   [],
-   []
+   ]
   ],
   "traps": {
    "policybazaar": "A comparison site, not an insurer.",
