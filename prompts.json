@@ -2256,5 +2256,90 @@
    "fi money": "A neobank app. The bank behind it is Federal Bank.",
    "paytm": "The app. Paytm Payments Bank counts if you say it."
   }
+ },
+ {
+  "id": "cars",
+  "q": "Name a car brand sold in India (past or present)",
+  "a": [
+   [
+    "Maruti Suzuki|maruti|suzuki",
+    "Hyundai",
+    "Tata|tata motors",
+    "Mahindra"
+   ],
+   [
+    "Toyota",
+    "Honda",
+    "Kia",
+    "MG|mg motor|morris garages",
+    "Skoda",
+    "Volkswagen|vw",
+    "Renault",
+    "Nissan",
+    "Ford",
+    "Mercedes-Benz|mercedes|benz",
+    "BMW",
+    "Audi"
+   ],
+   [
+    "Jeep",
+    "Citroën|citroen",
+    "Volvo",
+    "Jaguar",
+    "Land Rover|range rover",
+    "Lexus",
+    "Porsche",
+    "Tesla",
+    "BYD",
+    "Chevrolet|chevy",
+    "Fiat",
+    "Mini"
+   ],
+   [
+    "Hindustan Motors|hm",
+    "Premier|premier automobiles",
+    "Lamborghini",
+    "Ferrari",
+    "Rolls-Royce|rolls royce",
+    "Bentley",
+    "Datsun",
+    "Mitsubishi",
+    "Opel",
+    "Daewoo",
+    "VinFast",
+    "Force Motors|force"
+   ],
+   [
+    "Maserati",
+    "Aston Martin",
+    "McLaren",
+    "Isuzu",
+    "Peugeot",
+    "Ssangyong",
+    "Reva|mahindra reva",
+    "Lotus"
+   ],
+   [
+    "San Motors|san storm",
+    "Standard|standard motor products|standard herald",
+    "Sipani",
+    "ICML|international cars and motors"
+   ]
+  ],
+  "traps": {
+   "ambassador": "That's a Hindustan Motors model. HM counts.",
+   "padmini": "That's a Premier model. Premier counts.",
+   "nano": "That's a Tata model. Tata counts.",
+   "swift": "That's a Maruti model. Maruti counts.",
+   "scorpio": "That's a Mahindra model. Mahindra counts.",
+   "innova": "That's a Toyota model. Toyota counts.",
+   "contessa": "That's a Hindustan Motors model. HM counts.",
+   "harley davidson": "Motorcycles, not cars.",
+   "royal enfield": "Bikes only.",
+   "hero": "Two-wheelers only.",
+   "ola": "Cabs and scooters, not cars.",
+   "ashok leyland": "Trucks and buses, not cars.",
+   "eicher": "Trucks, tractors and Royal Enfield, not cars."
+  }
  }
 ]
