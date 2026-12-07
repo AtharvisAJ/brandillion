@@ -1916,5 +1916,62 @@
    "manforce": "That's Mankind Pharma.",
    "raymond": "Raymond kept its textiles. GCPL bought Park Avenue and KamaSutra."
   }
+ },
+ {
+  "id": "emami",
+  "q": "Name a brand from the Emami group",
+  "a": [
+   [
+    "Navratna|navratna oil|navratna cool talc",
+    "Boroplus|boro plus",
+    "Zandu Balm|zandu"
+   ],
+   [
+    "Smart and Handsome|smart & handsome",
+    "Kesh King|keshking",
+    "Mentho Plus|menthoplus",
+    "Sona Chandi|sona chandi chyawanprash"
+   ],
+   [
+    "Dermicool",
+    "7 Oils in One|emami 7 oils in one|seven oils in one",
+    "Fast Relief|zandu fast relief",
+    "The Man Company|man company"
+   ],
+   [
+    "Himani|himani gold",
+    "Healthy & Tasty|healthy and tasty|emami healthy and tasty",
+    "Brillare",
+    "Kesari Jivan|zandu kesari jivan",
+    "Crème 21|creme 21"
+   ],
+   [
+    "Pancharishta|zandu pancharishta",
+    "Vedix",
+    "Himani Best Choice|best choice",
+    "Frank Ross",
+    "AloFrut|alo frut"
+   ],
+   [
+    "Nityam|zandu nityam",
+    "Ortho Vedic|zandu ortho vedic",
+    "SkinKraft|skin kraft",
+    "Vigorex|zandu vigorex",
+    "Emami Paper"
+   ]
+  ],
+  "traps": {
+   "fair and handsome": "Old name. It's Smart and Handsome now.",
+   "moov": "That's Reckitt.",
+   "vicks": "That's P&G.",
+   "amrutanjan": "Independent, from Chennai.",
+   "iodex": "That's Haleon.",
+   "boroline": "That's G.D. Pharmaceuticals.",
+   "dabur amla": "That's Dabur.",
+   "fem": "That's Dabur.",
+   "himalaya": "Himalaya Wellness is independent.",
+   "glow and handsome": "That's HUL's men's cream.",
+   "emami cement": "Sold to Nuvoco in 2020."
+  }
  }
 ]
