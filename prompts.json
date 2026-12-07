@@ -3574,8 +3574,8 @@
     "Heineken|heiniken|heineken silver"
    ],
    [
-    "Tuborg|tuborg strong",
-    "Carlsberg|carlsberg elephant|carlsberg smooth",
+    "Tuborg|tuborg strong|tuborg green",
+    "Carlsberg|carlsberg elephant|carlsberg smooth|elephant",
     "Bira 91|bira|bira white|bira blonde|bira boom",
     "Hoegaarden|hoegarden|hoegaarden white",
     "Corona|corona extra",
@@ -3620,7 +3620,11 @@
     "Effingut",
     "Gateway Brewing|gateway",
     "Toit",
-    "Witlinger"
+    "Witlinger",
+    "Cobra",
+    "Miller",
+    "Castle Lager|castle",
+    "Beck's|becks"
    ],
    []
   ],
