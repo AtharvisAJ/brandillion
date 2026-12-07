@@ -11,7 +11,97 @@ Date: 7 Dec 2026. Scope: expand the 16 existing prompts, add new prompts, add `s
 - I played one full game in a real browser (the built-in browser pane, against `python -m http.server`): a correct rare answer, a typo, a trap, an off-list answer, and the results screen all behaved correctly. The only console errors were the expected `POST /api/answer` failures. Python's static server answers 501, not 404, so the game falls back to curated tiers. There were no JavaScript errors.
 - This folder was not a git repo. I ran `git init`, committed the original files first, then committed once per prompt.
 
-## Brand counts per prompt and tier
+## Round 2: sin goods, defunct brands, spelling, 3x brands
+
+Request: add defunct brands (like Air Deccan), fix spellings so typed answers match, roughly triple the brand count, add cigarette brands and all sin goods.
+
+- **33 → 72 prompts, 2,231 → 6,619 brands (+197%).** `node scripts/validate.js`: 0 errors, 0 warnings.
+- **39 new prompts.** Sin goods: tobacco, whisky, beer, spirits, wine. Defunct: defunct. Open categories: electronics, telecom, tvchannel, newspaper, apparel, snacks, chocolate, teacoffee, footwear, restaurant, retail, pharma, hotel, jewellery, insurance, carmodel, bikemodel, packagedfood, dairy, beauty, personalcare, homecare, juice, app, vehicles, cement, sports, courier, stationery, luggage, toys, eyewear, furniture.
+- **Existing prompts expanded:** airline, softdrink, cars, phones, bikes, biscuit, icecream, renamed.
+- **Spelling and word order.** Added aliases for common misspellings and swaps. Air Deccan now takes "deccan air", "air decan" and "simplifly deccan". Others: thumbs up, miranda, limka, maruthi, hundai, volkswagon, lambo, xiomi, one plus, royal enfeild, crackjack, johnny walker, smirnof, moet. "Air X" airlines also accept "X Air". The game already forgives 1 typo at 5 to 9 letters and 2 at 10 or more, so these aliases cover bigger misspellings and word-order swaps.
+- **No display name or prompt id was renamed or removed** (the validator checks against git HEAD). Tier moves only change starting rarity.
+- **Tiers.** Lists were written most-famous first. For flat lists, a script kept the top 30% in tier 2 and spread the rest to tiers 3, 4 and 5 (30, 25 and 15%). Any prompt where tiers 3 to 5 held under half had its tier 2 tail moved to tier 3. These are starting guesses. Live data takes over at 40 answers.
+- Commits: one per prompt ("Add prompt: id" or "Expand prompt: id"), plus one rebalance commit.
+
+### Defunct prompt decisions
+
+Question: "Name a brand that has shut down or is no longer sold in India".
+- Valid: closed companies (Kingfisher Airlines, Jet Airways, Satyam, Lehman Brothers), dropped products and models (Nano, Maruti 800, RX100, Santro, Polo), merged banks (Vijaya, Dena, SBI associates), old names (Twitter, Grofers, Fair & Lovely, Star News), apps banned in India (TikTok, UC Browser, ShareIt, Club Factory), brands that left India (Ford, Chevrolet, Fiat, Datsun, Uber Eats, eBay India), and closed TV channels, magazines, stores and cinemas.
+- Traps for brands that came back: Campa, Jawa, Yezdi, BSA, Chetak, Luna, Tata Sierra, Kelvinator, Shein, BPL, Nokia, Maggi. Also traps for brands people may think are gone: Air India, Doordarshan, Kodak, Amul, Bisleri.
+
+### Sin goods
+
+- tobacco covers cigarettes, cigars, bidis, gutkha, pan masala and shisha. whisky, beer, spirits (rum, vodka, gin, brandy, tequila, liqueur, feni) and wine cover brands sold in India, mostly "past or present".
+- Company names (ITC, Godfrey Phillips, VST) are traps that ask for the brand.
+
+### Brands left out (not sure enough)
+
+- Liquor: Kumari, Fizzy Rose, Riviera, Seven Peaks, Five Star beer, Zingaro, Bonnie Scot, North Pole.
+- Defunct: Weston, LML, Food Bazaar, Easyday, Jumpin, Cadbury Picnic, Debonair, Hotstar (status unclear, or revived).
+- Electronics: HMV, Leonard. TV: Nimbus Sport, Lashkara.
+- Not clearly sold in India now: Feastables, Godiva, Rolo, Ghirardelli, Trident, Chiclets, Bubbaloo, Danone, Max Factor, Bourjois.
+- App prompt: BGMI (Korean, not Indian).
+- About 600 more draft lines across apparel, snacks, chocolate, tea, footwear, retail, hotel, jewellery and others were marked unsure and dropped rather than guessed.
+
+### Known gaps (round 2)
+
+- **Sources.** Round 1 checked sources per prompt (see Sources below). Round 2 was built from general knowledge, and each brand was not checked against a source. I kept only names I was confident of. Worth a spot check before the event: tier guesses in the new prompts, and "still sold" status for brands near the line (Ford, Chevrolet, Honda Jazz, Mitsubishi).
+- **Few traps** in some new prompts: luggage and furniture have none. personalcare and homecare have one each.
+- **Overlap.** Some brands are valid in several prompts (Nike in apparel, footwear and sports). That is fine, since each prompt counts on its own.
+- Tiers in carmodel, bikemodel, app, restaurant and pharma come from the spread script, not a hand pass.
+
+### Round 2 counts (changed prompts only)
+
+| Prompt | Before | After (t0/t1/t2/t3/t4/t5) | After total | Traps |
+|---|---|---|---|---|
+| bikes | 80 | 4 / 6 / 9 / 15 / 27 / 20 | 81 | 12 |
+| renamed | 103 | 2 / 4 / 23 / 46 / 39 / 9 | 123 | 58 |
+| airline | 41 | 3 / 5 / 5 / 10 / 10 / 14 | 47 | 10 |
+| cars | 52 | 4 / 12 / 10 / 14 / 11 / 7 | 58 | 13 |
+| phones | 59 | 5 / 9 / 15 / 12 / 17 / 14 | 72 | 7 |
+| biscuit | 48 | 4 / 13 / 7 / 17 / 7 / 2 | 50 | 7 |
+| icecream | 43 | 3 / 8 / 8 / 18 / 3 / 4 | 44 | 5 |
+| tobacco | new | 4 / 10 / 15 / 22 / 6 / 2 | 59 | 9 |
+| whisky | new | 5 / 19 / 18 / 28 / 26 / 5 | 101 | 9 |
+| beer | new | 3 / 8 / 10 / 19 / 8 / 0 | 48 | 6 |
+| spirits | new | 4 / 14 / 24 / 29 / 18 / 1 | 90 | 7 |
+| wine | new | 2 / 6 / 11 / 17 / 13 / 0 | 49 | 5 |
+| defunct | new | 4 / 24 / 78 / 123 / 132 / 27 | 388 | 17 |
+| electronics | new | 3 / 13 / 34 / 43 / 28 / 6 | 127 | 5 |
+| telecom | new | 4 / 7 / 10 / 15 / 15 / 2 | 53 | 4 |
+| tvchannel | new | 5 / 24 / 41 / 58 / 15 / 14 | 157 | 7 |
+| newspaper | new | 4 / 21 / 50 / 51 / 42 / 0 | 168 | 7 |
+| apparel | new | 3 / 21 / 59 / 94 / 45 / 11 | 233 | 4 |
+| snacks | new | 3 / 9 / 16 / 18 / 9 / 1 | 56 | 2 |
+| chocolate | new | 3 / 19 / 21 / 32 / 4 / 7 | 86 | 6 |
+| teacoffee | new | 3 / 13 / 29 / 26 / 17 / 3 | 91 | 5 |
+| footwear | new | 3 / 18 / 27 / 47 / 2 / 0 | 97 | 2 |
+| restaurant | new | 3 / 18 / 41 / 41 / 34 / 21 | 158 | 4 |
+| retail | new | 3 / 21 / 47 / 61 / 11 / 0 | 143 | 4 |
+| pharma | new | 3 / 17 / 29 / 29 / 24 / 15 | 117 | 5 |
+| hotel | new | 3 / 21 / 25 / 25 / 21 / 11 | 106 | 4 |
+| jewellery | new | 3 / 13 / 21 / 21 / 18 / 10 | 86 | 3 |
+| insurance | new | 3 / 17 / 10 / 15 / 10 / 5 | 60 | 4 |
+| carmodel | new | 3 / 17 / 77 / 77 / 64 / 38 | 276 | 6 |
+| bikemodel | new | 3 / 17 / 54 / 54 / 45 / 27 | 200 | 6 |
+| packagedfood | new | 3 / 17 / 31 / 31 / 26 / 14 | 122 | 2 |
+| dairy | new | 3 / 17 / 12 / 16 / 12 / 6 | 66 | 2 |
+| beauty | new | 3 / 22 / 33 / 33 / 27 / 16 | 134 | 2 |
+| personalcare | new | 3 / 20 / 23 / 23 / 20 / 12 | 101 | 1 |
+| homecare | new | 3 / 18 / 5 / 14 / 9 / 5 | 54 | 1 |
+| juice | new | 3 / 16 / 8 / 14 / 10 / 5 | 56 | 5 |
+| app | new | 4 / 42 / 52 / 52 / 43 / 25 | 218 | 7 |
+| vehicles | new | 3 / 12 / 19 / 19 / 16 / 10 | 79 | 3 |
+| cement | new | 3 / 24 / 25 / 25 / 21 / 11 | 109 | 2 |
+| sports | new | 3 / 18 / 23 / 23 / 19 / 10 | 96 | 2 |
+| courier | new | 3 / 13 / 12 / 11 / 11 / 6 | 56 | 3 |
+| stationery | new | 3 / 14 / 16 / 16 / 14 / 8 | 71 | 2 |
+| luggage | new | 3 / 14 / 6 / 12 / 7 / 6 | 48 | 0 |
+| toys | new | 3 / 14 / 16 / 16 / 13 / 7 | 69 | 2 |
+| eyewear | new | 3 / 12 / 7 / 11 / 8 / 4 | 45 | 2 |
+| furniture | new | 3 / 13 / 15 / 15 / 13 / 7 | 66 | 0 |
+
+## Brand counts per prompt and tier (round 1)
 
 | Prompt | Before (t0/t1/t2/t3/t4/t5) | Before total | After (t0/t1/t2/t3/t4/t5) | After total | Traps |
 |---|---|---|---|---|---|
