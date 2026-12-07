@@ -2828,14 +2828,9 @@
     "Bounce|sunfeast bounce",
     "Treat|britannia treat",
     "NutriChoice|nutri choice",
-    "Nice Time|nicetime",
-    "Pure Magic",
-    "Marie Light|sunfeast marie light",
     "Milano|parle milano",
     "Happy Happy|parle happy happy",
-    "20-20|parle 20 20|twenty twenty",
-    "McVitie's|mcvities",
-    "Bisk Farm|biskfarm"
+    "20-20|parle 20 20|twenty twenty"
    ],
    [
     "Fab|parle fab|hide and seek fab",
@@ -2849,7 +2844,12 @@
     "Anmol|anmol biscuits",
     "Patanjali|patanjali biscuits",
     "Lotus Biscoff|biscoff",
-    "Karachi Bakery"
+    "Karachi Bakery",
+    "McVitie's|mcvities",
+    "Bisk Farm|biskfarm",
+    "Marie Light|sunfeast marie light",
+    "Pure Magic",
+    "Nice Time|nicetime"
    ],
    [
     "Top|parle top",
