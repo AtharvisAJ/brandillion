@@ -8103,5 +8103,96 @@
    ]
   ],
   "traps": {}
+ },
+ {
+  "id": "toys",
+  "q": "Name a toy or game brand sold in India (past or present)",
+  "a": [
+   [
+    "Funskool",
+    "Lego",
+    "Hot Wheels"
+   ],
+   [
+    "Barbie",
+    "Mattel",
+    "Hasbro",
+    "Nerf",
+    "Scrabble",
+    "Monopoly",
+    "Uno",
+    "Fisher-Price|fisher price",
+    "Play-Doh|play doh|playdoh",
+    "Hamleys",
+    "Chicco",
+    "Leo Toys|leo",
+    "Centy|centy toys",
+    "Smartivity"
+   ],
+   [
+    "Ratna's|ratnas|ratnas business",
+    "Mechanix|mechanix sets",
+    "Skillmatics",
+    "Shumee",
+    "Cocomoco|cocomoco kids",
+    "Frank|frank puzzles",
+    "Toy Kraft|toykraft",
+    "Zephyr|zephyr toys",
+    "Little Tikes",
+    "Transformers",
+    "Beyblade",
+    "Tamagotchi",
+    "Rubik's|rubiks|rubiks cube",
+    "Jenga",
+    "Twister",
+    "Cluedo|clue"
+   ],
+   [
+    "Pictionary",
+    "Synco|synco carrom",
+    "Matchbox",
+    "Maisto",
+    "Bburago",
+    "Majorette",
+    "Tomica",
+    "Siku",
+    "Polly Pocket",
+    "My Little Pony|mlp",
+    "Gi Joe|g i joe|gijoe",
+    "He-Man|he man|masters of the universe",
+    "Thomas & Friends|thomas the tank engine",
+    "Lego Duplo|duplo",
+    "Megabloks|mega bloks",
+    "Melissa & Doug|melissa and doug"
+   ],
+   [
+    "Mideer",
+    "Clementoni",
+    "Ravensburger",
+    "Hexbug",
+    "Spin Master",
+    "Zuru",
+    "Hatchimals",
+    "LOL Surprise|lol",
+    "Paw Patrol",
+    "Bakugan",
+    "Ekta|ekta toys",
+    "Annie|annie toys",
+    "Kiddieland"
+   ],
+   [
+    "Game of Life|the game of life",
+    "Catan|settlers of catan",
+    "Exploding Kittens",
+    "Codenames",
+    "Dobble|spot it",
+    "Desi Toys|desi toys",
+    "Kreeda|kreeda games"
+   ]
+  ],
+  "traps": {
+   "flipkart": "A shop, not a toy brand.",
+   "firstcry": "A shop, not a toy brand."
+  }
  }
 ]
