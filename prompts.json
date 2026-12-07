@@ -3191,5 +3191,68 @@
    "ray ban": "Sunglasses, not watches.",
    "big ben": "A clock tower, not a brand."
   }
+ },
+ {
+  "id": "paint",
+  "q": "Name a paint brand sold in India",
+  "a": [
+   [
+    "Asian Paints|asian paint",
+    "Berger|berger paints",
+    "Nerolac|kansai nerolac|goodlass nerolac"
+   ],
+   [
+    "Birla Opus|opus",
+    "Dulux|akzo nobel",
+    "Indigo Paints|indigo",
+    "JSW Paints|jsw",
+    "Nippon Paint|nippon"
+   ],
+   [
+    "Royale|asian paints royale|royale play",
+    "Apex|asian paints apex|apex ultima",
+    "Shalimar Paints|shalimar",
+    "Tractor Emulsion|tractor"
+   ],
+   [
+    "Weathershield|dulux weathershield",
+    "WeatherCoat|berger weathercoat",
+    "Silk|berger silk",
+    "Apcolite",
+    "Sherwin-Williams|sherwin williams",
+    "Jotun",
+    "British Paints",
+    "Sheenlac",
+    "Kamdhenu Paints|kamdhenu",
+    "ICI|ici paints",
+    "Jenson & Nicholson|jenson and nicholson"
+   ],
+   [
+    "Easy Clean|berger easy clean",
+    "Excel|nerolac excel",
+    "Impressions|nerolac impressions",
+    "Velvet Touch|dulux velvet touch",
+    "Asian Paints Ace|ace emulsion",
+    "Snowcem",
+    "Sirca",
+    "JK Maxx Paints|jk maxx",
+    "Mysore Paints",
+    "Esdee Paints|esdee",
+    "Tikitar"
+   ],
+   [
+    "Berger Luxol|luxol",
+    "Berger Bison|bison",
+    "Berger Rangoli|rangoli",
+    "Astral Paints|gem paints"
+   ]
+  ],
+  "traps": {
+   "fevicol": "Glue, not paint.",
+   "gattu": "Gattu is Asian Paints' mascot.",
+   "ultratech": "Cement. Its group makes Birla Opus paint.",
+   "dr fixit": "Waterproofing, not paint.",
+   "m seal": "A sealant, not paint."
+  }
  }
 ]
