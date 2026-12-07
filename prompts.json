@@ -2341,5 +2341,91 @@
    "ashok leyland": "Trucks and buses, not cars.",
    "eicher": "Trucks, tractors and Royal Enfield, not cars."
   }
+ },
+ {
+  "id": "phones",
+  "q": "Name a mobile phone brand sold in India (past or present)",
+  "a": [
+   [
+    "Samsung",
+    "Apple|iphone",
+    "Xiaomi|mi",
+    "Vivo",
+    "OnePlus|one plus"
+   ],
+   [
+    "Oppo",
+    "Realme|real me",
+    "Nokia",
+    "Redmi",
+    "Poco",
+    "Motorola|moto",
+    "iQOO|iqoo",
+    "Google Pixel|pixel|google",
+    "Nothing|nothing phone"
+   ],
+   [
+    "Micromax",
+    "Lava",
+    "Karbonn",
+    "Intex",
+    "Infinix",
+    "Tecno",
+    "itel",
+    "Honor",
+    "Huawei",
+    "Sony|xperia",
+    "BlackBerry|blackberry",
+    "LG",
+    "HTC",
+    "Lenovo",
+    "Asus",
+    "Jio|jiophone|jio bharat"
+   ],
+   [
+    "Sony Ericsson",
+    "Spice|spice mobile",
+    "Videocon",
+    "Celkon",
+    "Gionee",
+    "Panasonic",
+    "Alcatel",
+    "Lyf",
+    "HMD",
+    "CMF|cmf by nothing"
+   ],
+   [
+    "Siemens",
+    "Ericsson",
+    "Philips",
+    "YU|yu televentures",
+    "Coolpad",
+    "LeEco|letv",
+    "Meizu",
+    "ZTE",
+    "Xolo",
+    "iBall",
+    "Ai+|ai plus|aiplus",
+    "Vertu",
+    "Acer"
+   ],
+   [
+    "Zen Mobile|zen",
+    "Maxx|maxx mobile",
+    "Fly|fly mobile",
+    "Onida",
+    "Swipe",
+    "Obi Worldphone|obi"
+   ]
+  ],
+  "traps": {
+   "airtel": "A network, not a phone brand.",
+   "vodafone": "A network, not a phone brand.",
+   "tata docomo": "A network, not a phone brand.",
+   "bsnl": "A network, not a phone brand.",
+   "android": "An operating system, not a phone brand.",
+   "snapdragon": "A chip, not a phone brand.",
+   "mediatek": "A chip maker, not a phone brand."
+  }
  }
 ]
