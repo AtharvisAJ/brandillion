@@ -7192,5 +7192,85 @@
   "traps": {
    "lux": "A soap. Try personal care."
   }
+ },
+ {
+  "id": "juice",
+  "q": "Name a packaged water, juice or non-fizzy drink brand sold in India (past or present)",
+  "a": [
+   [
+    "Bisleri",
+    "Frooti",
+    "Maaza"
+   ],
+   [
+    "Kinley",
+    "Aquafina",
+    "Real|real juice|dabur real",
+    "Tropicana",
+    "Slice",
+    "Paper Boat|paperboat",
+    "Minute Maid",
+    "Appy",
+    "Rasna",
+    "Tang",
+    "Rooh Afza|roohafza|ruh afza",
+    "Glucon-D|glucon d|glucond",
+    "Bailley|bailey",
+    "Himalayan|himalayan water",
+    "Rail Neer|railneer",
+    "Gatorade"
+   ],
+   [
+    "B Natural|b natural juice",
+    "Raw Pressery",
+    "Del Monte|del monte juice",
+    "Mangola",
+    "Bisleri Vedica|vedica",
+    "Evian",
+    "Perrier",
+    "San Pellegrino|s pellegrino|sanpellegrino"
+   ],
+   [
+    "Voss",
+    "Fiji|fiji water",
+    "Qua",
+    "Aava",
+    "Oxyrich",
+    "Tata Copper Plus|tata water plus|tata copper water",
+    "Tata Gluco Plus|gluco plus",
+    "Nimbooz|7up nimbooz",
+    "Amul Kool|kool",
+    "Cavin's|cavins",
+    "Hershey's Milkshake|hersheys milkshake",
+    "Sofit|sofit soy milk",
+    "Pulpy Orange|minute maid pulpy orange|pulpy",
+    "Real Activ|activ"
+   ],
+   [
+    "Kissan Squash|kissan",
+    "Mapro|mapro squash",
+    "Coca-Cola Honest Tea|honest tea",
+    "Lipton Ice Tea|lipton ice tea|lipton iced tea",
+    "Nestea",
+    "Enerzal",
+    "Electral",
+    "Fast&Up|fast and up",
+    "Powerade"
+   ],
+   [
+    "Cocojal",
+    "Smoodh",
+    "Clear|clear premium water",
+    "Kingfisher Water|kingfisher packaged water",
+    "Rocky Mountain|rocky mountain water"
+   ]
+  ],
+  "traps": {
+   "coca cola": "Fizzy. Try the soft drinks aisle.",
+   "pepsi": "Fizzy. Try the soft drinks aisle.",
+   "thums up": "Fizzy. Try the soft drinks aisle.",
+   "sprite": "Fizzy. Try the soft drinks aisle.",
+   "limca": "Fizzy. Try the soft drinks aisle."
+  }
  }
 ]
