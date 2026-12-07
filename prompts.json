@@ -8038,5 +8038,70 @@
    "pidilite": "A company. Name the brand.",
    "itc": "A company. Name the brand, like Classmate."
   }
+ },
+ {
+  "id": "luggage",
+  "q": "Name a luggage, bag or backpack brand sold in India",
+  "a": [
+   [
+    "VIP",
+    "Samsonite",
+    "American Tourister"
+   ],
+   [
+    "Safari",
+    "Skybags",
+    "Aristocrat",
+    "Wildcraft",
+    "Mokobara",
+    "Uppercase",
+    "Nasher Miles",
+    "Hidesign",
+    "Baggit",
+    "Lavie",
+    "Caprese",
+    "Da Milano",
+    "Tumi",
+    "Delsey"
+   ],
+   [
+    "Carlton|carlton london",
+    "Kamiliant",
+    "Swiss Military|swiss military bags",
+    "Victorinox",
+    "Arctic Fox",
+    "F Gear|fgear"
+   ],
+   [
+    "Gear|gear bags",
+    "Fastrack|fastrack bags",
+    "Zouk",
+    "Teakwood|teakwood leathers",
+    "Urban Forest",
+    "WildHorn|wild horn",
+    "Bagsy Malone",
+    "Lino Perros|lino perros",
+    "Esbeda",
+    "Charles & Keith|charles and keith",
+    "Michael Kors|mk",
+    "Coach"
+   ],
+   [
+    "Kate Spade",
+    "Longchamp",
+    "Accessorize",
+    "Hammonds Flycatcher|hammonds",
+    "The Clownfish|clownfish",
+    "Assembly|assembly bags",
+    "DailyObjects|daily objects"
+   ],
+   [
+    "Osprey",
+    "Deuter",
+    "Novex|novex bags",
+    "Pronto|pronto luggage"
+   ]
+  ],
+  "traps": {}
  }
 ]
