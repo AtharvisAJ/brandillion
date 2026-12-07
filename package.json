@@ -1,0 +1,7 @@
+{
+  "name": "one-in-a-brandillion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Brandholics teaser game by Brainvista, GIM. Rare brand answers score more.",
+  "engines": { "node": ">=18" }
+}

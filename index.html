@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One in a Brandillion · Brandholics</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#120f1f;--panel:#1d1930;--panel2:#262140;--ink:#f6f2ff;--muted:#a59fc0;--accent:#ffcc33;--hot:#ff5a5f;--line:#352f55;
+--t0:#9aa0a6;--t1:#4ea8ff;--t2:#3ddc84;--t3:#ffd23f;--t4:#ff9533;--t5:#ff4d6d;}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;min-height:100%}
+.app{max-width:560px;margin:0 auto;padding:22px 18px 48px;min-height:100vh;display:flex;flex-direction:column}
+.brandbar{display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.brandbar b{color:var(--accent)}
+h1{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:46px;line-height:.98;margin:26px 0 10px;letter-spacing:-.02em}
+h1 span{color:var(--accent)}
+.lead{color:var(--muted);margin:0 0 22px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px}
+.tiers{display:grid;gap:6px;margin:6px 0 0}
+.tier{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;border-radius:10px;background:var(--panel2);font-weight:600;font-size:14px}
+.tier i{font-style:normal;font-weight:700}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;vertical-align:0}
+.btn{appearance:none;border:0;border-radius:14px;padding:15px 20px;font:700 17px Inter,sans-serif;cursor:pointer;width:100%;background:var(--accent);color:#1a1400;transition:transform .08s}
+.btn:active{transform:scale(.98)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.rules{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:8px;color:var(--muted);font-size:14px}
+.rules li::before{content:"▸ ";color:var(--accent)}
+.hidden{display:none!important}
+.progress{display:flex;gap:6px;margin:18px 0 6px}
+.progress div{flex:1;height:6px;border-radius:3px;background:var(--line)}
+.progress div.done{background:var(--accent)}
+.progress div.now{background:var(--ink)}
+.aisle{color:var(--muted);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.prompt{font-family:"Bricolage Grotesque",sans-serif;font-size:30px;font-weight:800;line-height:1.1;margin:10px 0 18px}
+.timer{height:10px;border-radius:5px;background:var(--line);overflow:hidden;margin-bottom:14px}
+.timer div{height:100%;background:linear-gradient(90deg,var(--hot),var(--accent));width:100%}
+.secs{font-variant-numeric:tabular-nums;color:var(--muted);font-size:14px;text-align:right;margin:-8px 0 10px}
+input{width:100%;padding:16px;border-radius:14px;border:2px solid var(--line);background:var(--panel2);color:var(--ink);font:600 19px Inter,sans-serif;outline:none}
+input:focus{border-color:var(--accent)}
+.row{display:flex;gap:10px;margin-top:10px}
+.row .btn{flex:1}
+.reveal{margin-top:16px;text-align:center}
+.badge{display:inline-block;padding:10px 18px;border-radius:99px;font-weight:800;font-size:18px;color:#111}
+.pts{font-family:"Bricolage Grotesque",sans-serif;font-size:56px;font-weight:800;line-height:1;margin:14px 0 4px}
+.why{color:var(--muted);font-size:14px;margin:6px 0 0}
+.rarer{margin-top:16px;text-align:left;font-size:14px;color:var(--muted)}
+.rarer b{color:var(--ink)}
+.score{font-family:"Bricolage Grotesque",sans-serif;font-size:76px;font-weight:800;line-height:1;margin:6px 0}
+.title{font-size:20px;font-weight:700;color:var(--accent)}
+.grid{font-size:30px;letter-spacing:4px;margin:12px 0}
+.summary{display:grid;gap:8px;margin:14px 0}
+.srow{display:flex;justify-content:space-between;gap:10px;background:var(--panel2);border-radius:10px;padding:10px 12px;font-size:14px}
+.srow .q{color:var(--muted)}
+.srow .a{font-weight:700;text-align:right}
+.event{margin-top:18px;background:linear-gradient(135deg,#ffcc33,#ff7a59);color:#1d1200;border-radius:18px;padding:20px}
+.event h3{font-family:"Bricolage Grotesque",sans-serif;font-size:28px;margin:0 0 4px;font-weight:800}
+.event p{margin:4px 0;font-weight:500}
+.event .meta{font-weight:700}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-weight:600;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+textarea{width:100%;margin-top:10px;background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px;font:14px Inter,sans-serif}
+.foot{margin-top:auto;padding-top:28px;text-align:center;color:var(--muted);font-size:12px}
+@keyframes pop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.08)}100%{transform:scale(1);opacity:1}}
+.pop{animation:pop .35s ease-out}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="brandbar"><span><b>Brainvista</b> · GIM Quiz Club</span><span id="best"></span></div>
+
+  <!-- START -->
+  <section id="start">
+    <h1>One in a <span>Brandillion</span></h1>
+    <p class="lead">Anyone can name Colgate. Can you name the brand nobody else thinks of? The rarer your correct answer, the more it scores.</p>
+    <div class="panel">
+      <div class="aisle">How rare is your answer?</div>
+      <div class="tiers" id="tierList"></div>
+    </div>
+    <ul class="rules">
+      <li>7 prompts, 25 seconds each</li>
+      <li>One answer per prompt. Spelling slips are forgiven.</li>
+      <li>Obvious answers score little. Deep cuts score big.</li>
+      <li>Rarity is based on what everyone else answers.</li>
+    </ul>
+    <p class="why" id="stock" style="margin-top:12px"></p>
+    <div style="margin-top:20px"><button class="btn" id="go">Start shopping</button></div>
+  </section>
+
+  <!-- PLAY -->
+  <section id="play" class="hidden">
+    <div class="progress" id="prog"></div>
+    <div class="aisle" id="aisle"></div>
+    <div class="prompt" id="prompt"></div>
+    <div id="askArea">
+      <div class="timer"><div id="bar"></div></div>
+      <div class="secs" id="secs">25s</div>
+      <input id="ans" autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="Type a brand">
+      <div class="row">
+        <button class="btn ghost" id="skip">Skip</button>
+        <button class="btn" id="submit">Lock it in</button>
+      </div>
+    </div>
+    <div id="revealArea" class="reveal hidden">
+      <div id="badge"></div>
+      <div class="pts" id="pts"></div>
+      <p class="why" id="why"></p>
+      <div class="rarer" id="rarer"></div>
+      <div style="margin-top:18px"><button class="btn" id="next">Next aisle</button></div>
+    </div>
+  </section>
+
+  <!-- RESULT -->
+  <section id="result" class="hidden">
+    <div style="text-align:center;margin-top:22px">
+      <div class="aisle">Your basket</div>
+      <div class="score" id="final"></div>
+      <div class="title" id="rank"></div>
+      <div class="grid" id="emoji"></div>
+    </div>
+    <div class="summary" id="summary"></div>
+    <div class="row">
+      <button class="btn" id="share">Copy my score</button>
+      <button class="btn ghost" id="again">Play again</button>
+    </div>
+    <textarea id="manual" class="hidden" rows="4" readonly></textarea>
+
+    <div class="event">
+      <h3 id="evName"></h3>
+      <p id="evPitch"></p>
+      <p class="meta" id="evMeta"></p>
+      <p id="evReg"></p>
+    </div>
+  </section>
+
+  <div class="foot">A teaser game for Brandholics by Brainvista, GIM. Rarity starts from the quiz team's tiers and switches to live player data once enough people have played.</div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ===== EDIT EVENT DETAILS HERE ===== */
+const EVENT = {
+  name: "Brandholics",
+  pitch: "Think you know brands? The real game is live. Teams of 2. Auctions, brand stories and a Monopoly finale.",
+  date: "Date TBA",
+  venue: "Venue TBA, GIM",
+  register: "" // e.g. "Register: forms.gle/xxxx"
+};
+/* =================================== */
+
+const TIERS = [
+  {name:"Mass Market", pts:10, color:"var(--t0)", emo:"⬜"},
+  {name:"Shelf Regular", pts:25, color:"var(--t1)", emo:"🟦"},
+  {name:"Niche", pts:45, color:"var(--t2)", emo:"🟩"},
+  {name:"Premium", pts:65, color:"var(--t3)", emo:"🟨"},
+  {name:"Limited Edition", pts:85, color:"var(--t4)", emo:"🟧"},
+  {name:"One in a Brandillion", pts:100, color:"var(--t5)", emo:"🟥"}
+];
+
+let PROMPTS = [];
+const MIN_LIVE = 40; // answers needed on a prompt before live rarity takes over
+
+/* ---------- helpers ---------- */
+const $ = id => document.getElementById(id);
+const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/&/g," and ").replace(/[^a-z0-9]/g,"");
+function lev(a,b){if(a===b)return 0;const m=a.length,n=b.length;if(!m)return n;if(!n)return m;let p=Array.from({length:n+1},(_,i)=>i);for(let i=1;i<=m;i++){let c=[i];for(let j=1;j<=n;j++){c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));}p=c;}return p[n];}
+function judge(prompt, raw){
+  const g = norm(raw); if(!g) return {tier:-1};
+  for(const k in prompt.traps){ if(norm(k)===g) return {tier:-2, msg:prompt.traps[k]}; }
+  let best=null;
+  prompt.a.forEach((list,t)=>list.forEach(entry=>{
+    const parts=entry.split("|"); const disp=parts[0];
+    parts.forEach(p=>{const n=norm(p); if(!n) return;
+      const d=lev(g,n); const tol=n.length>=10?2:(n.length>=5?1:0);
+      if(d<=tol && (!best||d<best.d||(d===best.d&&t>best.tier))) best={tier:t,disp,d};
+    });
+  }));
+  return best?{tier:best.tier,disp:best.disp}:{tier:-1};
+}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function toast(t){const e=$("toast");e.textContent=t;e.classList.add("on");setTimeout(()=>e.classList.remove("on"),1600);}
+function getBest(){try{return +localStorage.getItem("brandillion_best")||0;}catch(e){return 0;}}
+function setBest(v){try{localStorage.setItem("brandillion_best",v);}catch(e){}}
+function showBest(){const b=getBest();$("best").textContent=b?("Best: "+b):"";}
+
+/* ---------- state ---------- */
+const N=7, SECS=25;
+let round=[], idx=0, results=[], timer=null, left=SECS, locked=false;
+
+$("tierList").innerHTML = TIERS.map(t=>`<div class="tier"><span><span class="dot" style="background:${t.color}"></span>${t.name}</span><i>${t.pts}</i></div>`).join("");
+showBest();
+
+function start(){
+  round = shuffle(PROMPTS.slice()).slice(0,N);
+  idx=0; results=[];
+  $("start").classList.add("hidden"); $("result").classList.add("hidden"); $("play").classList.remove("hidden");
+  ask();
+}
+function ask(){
+  locked=false;
+  const p=round[idx];
+  $("prog").innerHTML = Array.from({length:N},(_,i)=>`<div class="${i<idx?'done':i===idx?'now':''}"></div>`).join("");
+  $("aisle").textContent = `Aisle ${idx+1} of ${N}`;
+  $("prompt").textContent = p.q;
+  $("askArea").classList.remove("hidden"); $("revealArea").classList.add("hidden");
+  $("ans").value=""; setTimeout(()=>$("ans").focus(),50);
+  left=SECS; tick();
+  clearInterval(timer); timer=setInterval(()=>{left-=0.1; tick(); if(left<=0) lock(true);},100);
+}
+function tick(){ const v=Math.max(0,left); $("bar").style.width=(v/SECS*100)+"%"; $("secs").textContent=Math.ceil(v)+"s"; }
+function tierFromShare(share){
+  if(share>=0.20) return 0; if(share>=0.10) return 1; if(share>=0.05) return 2;
+  if(share>=0.02) return 3; if(share>=0.005) return 4; return 5;
+}
+async function liveCheck(pid,key){
+  try{
+    const ctl=new AbortController(); const t=setTimeout(()=>ctl.abort(),1500);
+    const res=await fetch("/api/answer",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({pid,key}),signal:ctl.signal});
+    clearTimeout(t);
+    if(!res.ok) return null;
+    const j=await res.json();
+    return j && j.live ? j : null;
+  }catch(e){ return null; }
+}
+async function lock(timeout){
+  if(locked) return; locked=true; clearInterval(timer);
+  const p=round[idx]; const raw=$("ans").value.trim();
+  const r = timeout && !raw ? {tier:-1, timeout:true} : judge(p, raw);
+  let liveNote="";
+  if(r.tier>=0){
+    $("submit").textContent="Checking the shelves…";
+    const live=await liveCheck(p.id, r.disp);
+    $("submit").textContent="Lock it in";
+    if(live && live.total>=MIN_LIVE){
+      const share=live.count/live.total;
+      r.tier=tierFromShare(share);
+      const pct=share*100;
+      liveNote=` ${pct<1?pct.toFixed(1):Math.round(pct)}% of ${live.total.toLocaleString()} players said this.`;
+    }
+  }
+  const pts = r.tier>=0 ? TIERS[r.tier].pts : 0;
+  results.push({q:p.q, raw, ...r, pts});
+  $("askArea").classList.add("hidden"); $("revealArea").classList.remove("hidden");
+  const b=$("badge"), why=$("why");
+  if(r.tier>=0){
+    b.innerHTML=`<span class="badge pop" style="background:${TIERS[r.tier].color}">${TIERS[r.tier].name}</span>`;
+    why.textContent = `${r.disp} is on our shelf.${liveNote}`;
+  } else if(r.tier===-2){
+    b.innerHTML=`<span class="badge pop" style="background:#555;color:#fff">Not quite</span>`; why.textContent=r.msg;
+  } else if(r.timeout || !raw){
+    b.innerHTML=`<span class="badge pop" style="background:#555;color:#fff">${raw?"Out of stock":"Time's up"}</span>`; why.textContent="No answer locked in.";
+  } else {
+    b.innerHTML=`<span class="badge pop" style="background:#555;color:#fff">Not on our shelf</span>`;
+    why.textContent=`"${raw}" isn't in our list. If you think it should be, bring it up at Brandholics.`;
+  }
+  $("pts").textContent = "+"+pts;
+  // show rarer answers
+  const rare = p.a[5].concat(p.a[4]).map(s=>s.split("|")[0]).filter(x=>x!==r.disp);
+  const pick = shuffle(rare.slice()).slice(0,3);
+  $("rarer").innerHTML = pick.length ? `Rare finds you could have tried: <b>${pick.join("</b>, <b>")}</b>` : "";
+  $("next").textContent = idx===N-1 ? "See my basket" : "Next aisle";
+}
+function next(){ idx++; if(idx<N) ask(); else finish(); }
+function rankFor(s){ if(s>=520) return "Certified Brandholic"; if(s>=400) return "Chief Marketing Officer"; if(s>=280) return "Brand Manager"; if(s>=160) return "Brand Loyalist"; return "Window Shopper"; }
+function finish(){
+  $("play").classList.add("hidden"); $("result").classList.remove("hidden");
+  const total=results.reduce((s,r)=>s+r.pts,0);
+  $("final").textContent=total; $("rank").textContent=rankFor(total);
+  const emo=results.map(r=>r.tier>=0?TIERS[r.tier].emo:"⬛").join("");
+  $("emoji").textContent=emo;
+  $("summary").innerHTML=results.map(r=>`<div class="srow"><span class="q">${r.q.replace(/^Name (a|an) /,"")}</span><span class="a" style="color:${r.tier>=0?TIERS[r.tier].color:'var(--muted)'}">${r.tier>=0?r.disp:(r.raw||"—")} · ${r.pts}</span></div>`).join("");
+  if(total>getBest()){setBest(total); toast("New personal best");}
+  showBest();
+  $("evName").textContent=EVENT.name;
+  $("evPitch").textContent=EVENT.pitch;
+  $("evMeta").textContent=`${EVENT.date} · ${EVENT.venue}`;
+  $("evReg").textContent=EVENT.register||"";
+  $("manual").classList.add("hidden");
+}
+function shareText(){
+  const total=results.reduce((s,r)=>s+r.pts,0);
+  const emo=results.map(r=>r.tier>=0?TIERS[r.tier].emo:"⬛").join("");
+  return `One in a Brandillion 🛒\n${total}/700 · ${rankFor(total)}\n${emo}\nCan you beat me? See you at ${EVENT.name} (${EVENT.date}) by Brainvista, GIM`;
+}
+$("go").disabled=true; $("go").textContent="Stocking the shelves…";
+fetch("prompts.json").then(r=>r.json()).then(d=>{
+  PROMPTS=d; $("go").disabled=false; $("go").textContent="Start shopping";
+  const n=d.reduce((s,p)=>s+p.a.flat().length,0);
+  $("stock").textContent=`${d.length} aisles · ${n.toLocaleString()} brands on the shelves`;
+}).catch(()=>{ $("go").textContent="Couldn't load. Refresh to retry."; });
+$("go").onclick=start;
+$("again").onclick=start;
+$("submit").onclick=()=>lock(false);
+$("skip").onclick=()=>{$("ans").value="";lock(false);};
+$("next").onclick=next;
+$("ans").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();e.stopPropagation();lock(false);}});
+document.addEventListener("keydown",e=>{if(e.key==="Enter" && !$("revealArea").classList.contains("hidden") && !$("play").classList.contains("hidden")){e.preventDefault();next();}});
+$("share").onclick=async()=>{
+  const t=shareText();
+  try{ await navigator.clipboard.writeText(t); toast("Copied. Paste it on WhatsApp."); }
+  catch(e){ const m=$("manual"); m.value=t; m.classList.remove("hidden"); m.select(); toast("Copy the text below"); }
+};
+</script>
+</body>
+</html>

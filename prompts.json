@@ -1,0 +1,1087 @@
+[
+ {
+  "id": "hul",
+  "q": "Name a brand owned by Hindustan Unilever",
+  "a": [
+   [
+    "Surf Excel|surf",
+    "Dove",
+    "Lux",
+    "Lifebuoy"
+   ],
+   [
+    "Lakmé|lakme",
+    "Pond's|ponds",
+    "Brooke Bond Red Label|red label",
+    "Knorr",
+    "Kissan",
+    "Rin",
+    "Wheel|active wheel",
+    "Closeup|close up|close-up",
+    "Vim",
+    "Sunsilk",
+    "Clinic Plus|clinic",
+    "Glow & Lovely|glow and lovely",
+    "Pears",
+    "Horlicks"
+   ],
+   [
+    "Pepsodent",
+    "Bru",
+    "Vaseline",
+    "Axe",
+    "Brooke Bond",
+    "Boost",
+    "Taj Mahal|brooke bond taj mahal|taj mahal tea",
+    "Lipton"
+   ],
+   [
+    "Liril",
+    "Hamam",
+    "Rexona",
+    "Domex",
+    "Comfort",
+    "TRESemmé|tresemme",
+    "Glow & Handsome|glow and handsome",
+    "Taaza|brooke bond taaza",
+    "3 Roses|brooke bond 3 roses|three roses",
+    "Simple"
+   ],
+   [
+    "Breeze",
+    "Sunlight",
+    "Indulekha",
+    "Hellmann's|hellmanns",
+    "Cif",
+    "Minimalist",
+    "OZiva",
+    "Lever Ayush|ayush",
+    "Love Beauty and Planet|love beauty & planet",
+    "ELLE 18|elle18",
+    "Moti"
+   ],
+   [
+    "Dermalogica",
+    "Nexxus",
+    "Novology",
+    "Liquid I.V.|liquid iv"
+   ]
+  ],
+  "traps": {
+   "fair and lovely": "Old name. It's Glow & Lovely now.",
+   "colgate": "That's Colgate-Palmolive, HUL's rival.",
+   "dettol": "Reckitt, not HUL.",
+   "patanjali": "Very much not HUL.",
+   "kwality walls": "HUL's ice cream business was demerged in 2025.",
+   "pureit": "HUL sold Pureit in 2024."
+  }
+ },
+ {
+  "id": "pre47",
+  "q": "Name an Indian brand founded before Independence (1947)",
+  "a": [
+   [
+    "Tata|tata group|tata sons|tata steel",
+    "Godrej",
+    "Parle|parle g|parle-g"
+   ],
+   [
+    "Dabur",
+    "Britannia",
+    "Taj Hotel|taj|taj mahal palace|taj mahal hotel",
+    "Haldiram's|haldiram|haldirams",
+    "Air India|tata airlines"
+   ],
+   [
+    "Asian Paints",
+    "Mahindra|mahindra and mahindra|m&m",
+    "MDH",
+    "Raymond|raymonds",
+    "Bombay Dyeing",
+    "Rooh Afza|roohafza|hamdard",
+    "Bajaj|bajaj auto|bajaj electricals",
+    "Times of India|toi",
+    "Punjab National Bank|pnb"
+   ],
+   [
+    "Wipro",
+    "Boroline",
+    "Mysore Sandal Soap|mysore sandal",
+    "Hindustan Times",
+    "Larsen & Toubro|l&t|larsen and toubro",
+    "Bank of Baroda|bob",
+    "Canara Bank",
+    "Dalda",
+    "Kissan",
+    "The Hindu|hindu"
+   ],
+   [
+    "Cipla",
+    "Kirloskar",
+    "Hindustan Motors",
+    "Amrutanjan",
+    "Vadilal",
+    "Usha",
+    "Indian Express",
+    "Central Bank of India",
+    "Indian Bank",
+    "Nalli"
+   ],
+   [
+    "Shalimar Paints|shalimar",
+    "Mysore Silk",
+    "Bengal Chemicals"
+   ]
+  ],
+  "traps": {
+   "amul": "Close! The Amul brand name came in 1955.",
+   "bisleri": "Bisleri reached India in 1965.",
+   "lakme": "Lakmé launched in 1952.",
+   "nirma": "Nirma is from 1969.",
+   "vicco": "Vicco started in 1952.",
+   "hero": "Hero Cycles began in 1956."
+  }
+ },
+ {
+  "id": "animal",
+  "q": "Name a brand with an animal in its logo",
+  "a": [
+   [
+    "Puma",
+    "Jaguar",
+    "Ferrari"
+   ],
+   [
+    "Lamborghini",
+    "Red Bull|redbull",
+    "Lacoste",
+    "Kingfisher",
+    "Duolingo",
+    "Peugeot"
+   ],
+   [
+    "Porsche",
+    "Mustang|ford mustang",
+    "Firefox|mozilla firefox",
+    "WWF",
+    "Penguin|penguin books",
+    "Dove",
+    "Ralph Lauren|polo ralph lauren"
+   ],
+   [
+    "Bacardi",
+    "Hush Puppies",
+    "Ram|ram trucks",
+    "Lufthansa",
+    "Fevicol",
+    "Boroline",
+    "Tusker",
+    "Nestlé|nestle",
+    "TripAdvisor"
+   ],
+   [
+    "Alfa Romeo",
+    "Evernote",
+    "PostgreSQL|postgres",
+    "Tiger Balm",
+    "Lijjat|lijjat papad",
+    "Mailchimp",
+    "Hootsuite",
+    "Mack|mack trucks",
+    "Greyhound"
+   ],
+   [
+    "Lyle's Golden Syrup|lyles|lyle's",
+    "Pelikan",
+    "Abarth"
+   ]
+  ],
+  "traps": {
+   "twitter": "The bird flew away in 2023. It's X now.",
+   "apple": "Fruit, not fauna.",
+   "shell": "A shell, not an animal.",
+   "amul": "The Amul girl is a person, not an animal."
+  }
+ },
+ {
+  "id": "tata",
+  "q": "Name a brand from the Tata Group",
+  "a": [
+   [
+    "TCS|tata consultancy services",
+    "Tata Motors",
+    "Tata Steel",
+    "Tata Salt",
+    "Tata Tea"
+   ],
+   [
+    "Air India",
+    "Taj|taj hotels",
+    "Titan",
+    "Tanishq",
+    "Westside",
+    "Zudio",
+    "Croma",
+    "BigBasket|big basket",
+    "Tata Play|tata sky",
+    "Jaguar Land Rover|jaguar|land rover|jlr|range rover"
+   ],
+   [
+    "Tata Neu|neu",
+    "Tetley",
+    "Voltas",
+    "Fastrack",
+    "Tata 1mg|1mg",
+    "Starbucks|tata starbucks",
+    "Tata Power",
+    "Tata Capital",
+    "Tata AIG",
+    "Tata CLiQ|tata cliq",
+    "Tata Sampann",
+    "Tata Chemicals"
+   ],
+   [
+    "Himalayan|himalayan water",
+    "Ginger|ginger hotels",
+    "Vivanta",
+    "Tata Elxsi",
+    "Trent",
+    "Star Bazaar|star",
+    "Tata Communications",
+    "Tata AIA",
+    "CaratLane",
+    "Titan Eye+|titan eyeplus|titan eye plus",
+    "Tata Projects",
+    "Tata Housing",
+    "Ching's Secret|chings|chings secret",
+    "Tata Copper+|copper plus|tata copper plus",
+    "Tata Soulfull|soulfull",
+    "Organic India",
+    "Air India Express"
+   ],
+   [
+    "Rallis",
+    "Qmin",
+    "Mia|mia by tanishq",
+    "Zoya",
+    "Taneira",
+    "Skinn|skinn by titan",
+    "Irth",
+    "SeleQtions|selections",
+    "Smith & Jones|smith and jones",
+    "Eight O'Clock|eight o clock|eight oclock",
+    "Good Earth",
+    "Tata Gluco+|gluco plus|tata gluco plus",
+    "Tata Advanced Systems",
+    "Tata Electronics",
+    "Tata Mutual Fund",
+    "Tata Hitachi"
+   ],
+   [
+    "Teapigs",
+    "Vitax",
+    "Joekels",
+    "Kannan Devan",
+    "1868|1868 by tata tea",
+    "Sonnets|sonnets by tata coffee",
+    "ama Stays|ama stays and trails",
+    "Tata Fruski|fruski",
+    "Tata Raasa|raasa"
+   ]
+  ],
+  "traps": {
+   "lakme": "Tata sold Lakmé to HUL in 1998. That money became Westside.",
+   "vistara": "Vistara merged into Air India in 2024.",
+   "bisleri": "Tata's deal for Bisleri fell through in 2023."
+  }
+ },
+ {
+  "id": "coke",
+  "q": "Name a drink brand Coca-Cola sells or has sold in India",
+  "a": [
+   [
+    "Coca-Cola|coca cola|coke",
+    "Thums Up|thumsup",
+    "Sprite",
+    "Fanta"
+   ],
+   [
+    "Limca",
+    "Maaza",
+    "Minute Maid"
+   ],
+   [
+    "Kinley|kinley soda",
+    "Diet Coke",
+    "Coke Zero|coca cola zero|coca-cola zero sugar",
+    "Charged|charged by thums up|thums up charged"
+   ],
+   [
+    "Schweppes",
+    "Smartwater|smart water",
+    "Limca Sportz"
+   ],
+   [
+    "Costa Coffee|costa",
+    "Georgia|georgia coffee",
+    "Rimzim",
+    "Dasani",
+    "Bonaqua",
+    "Honest Tea|honest"
+   ],
+   [
+    "Gold Spot|goldspot",
+    "Citra",
+    "Vio",
+    "Fuze Tea|fuze"
+   ]
+  ],
+  "traps": {
+   "pepsi": "Wrong side of the cola war.",
+   "mountain dew": "That's PepsiCo.",
+   "7up": "That's PepsiCo.",
+   "mirinda": "That's PepsiCo.",
+   "slice": "That's PepsiCo.",
+   "sting": "That's PepsiCo.",
+   "bisleri": "Parle refused to sell Bisleri to Coke.",
+   "frooti": "That's Parle Agro.",
+   "campa": "That's Reliance's cola."
+  }
+ },
+ {
+  "id": "luxury",
+  "q": "Name a luxury fashion house",
+  "a": [
+   [
+    "Louis Vuitton|lv",
+    "Gucci",
+    "Chanel",
+    "Prada"
+   ],
+   [
+    "Dior|christian dior",
+    "Versace",
+    "Armani|giorgio armani",
+    "Hermès|hermes",
+    "Balenciaga",
+    "Burberry"
+   ],
+   [
+    "Fendi",
+    "Givenchy",
+    "Saint Laurent|ysl|yves saint laurent",
+    "Valentino",
+    "Dolce & Gabbana|dolce and gabbana|d&g",
+    "Ralph Lauren",
+    "Michael Kors",
+    "Coach",
+    "Hugo Boss|boss"
+   ],
+   [
+    "Bottega Veneta",
+    "Celine|céline",
+    "Loewe",
+    "Alexander McQueen|mcqueen",
+    "Balmain",
+    "Moschino",
+    "Miu Miu",
+    "Sabyasachi",
+    "Tom Ford",
+    "Kenzo",
+    "Jimmy Choo",
+    "Christian Louboutin|louboutin",
+    "Salvatore Ferragamo|ferragamo",
+    "Marc Jacobs",
+    "Manish Malhotra"
+   ],
+   [
+    "Loro Piana",
+    "Off-White|off white",
+    "Berluti",
+    "Brioni",
+    "Chloé|chloe",
+    "Lanvin",
+    "Etro",
+    "Max Mara|maxmara",
+    "Missoni",
+    "Emilio Pucci|pucci",
+    "Roberto Cavalli|cavalli",
+    "Tod's|tods",
+    "Rick Owens",
+    "Maison Margiela|margiela",
+    "Moncler",
+    "Vivienne Westwood",
+    "Comme des Garçons|comme des garcons",
+    "Tarun Tahiliani",
+    "Anita Dongre",
+    "Rohit Bal",
+    "Manish Arora",
+    "Gaurav Gupta"
+   ],
+   [
+    "Brunello Cucinelli",
+    "Zegna|ermenegildo zegna",
+    "Schiaparelli",
+    "Goyard",
+    "Delvaux",
+    "Moynat",
+    "The Row",
+    "Kiton",
+    "Jil Sander"
+   ]
+  ],
+  "traps": {
+   "zara": "Fast fashion, not a fashion house.",
+   "h&m": "Fast fashion, not a fashion house.",
+   "hm": "Fast fashion, not a fashion house.",
+   "nike": "Sportswear, not luxury.",
+   "uniqlo": "Great basics, not a fashion house."
+  }
+ },
+ {
+  "id": "lvmh",
+  "q": "Name a brand owned by LVMH",
+  "a": [
+   [
+    "Louis Vuitton|lv",
+    "Dior|christian dior"
+   ],
+   [
+    "Moët & Chandon|moet|moet and chandon|moet chandon",
+    "Hennessy",
+    "Sephora",
+    "Tiffany & Co.|tiffany|tiffany and co"
+   ],
+   [
+    "Bvlgari|bulgari",
+    "TAG Heuer|tag|tag heuer",
+    "Fendi",
+    "Givenchy",
+    "Celine|céline",
+    "Dom Pérignon|dom perignon",
+    "Hublot"
+   ],
+   [
+    "Fenty Beauty|fenty",
+    "Kenzo",
+    "Loewe",
+    "Rimowa",
+    "Guerlain",
+    "Veuve Clicquot|veuve",
+    "Krug",
+    "Benefit|benefit cosmetics",
+    "Belvedere",
+    "Glenmorangie"
+   ],
+   [
+    "Loro Piana",
+    "Berluti",
+    "Zenith",
+    "Chandon",
+    "Ruinart",
+    "Ardbeg",
+    "Make Up For Ever|makeupforever",
+    "Acqua di Parma",
+    "Fred",
+    "Chaumet",
+    "Belmond",
+    "Pucci",
+    "Le Bon Marché|le bon marche",
+    "DFS",
+    "Cloudy Bay",
+    "Maison Francis Kurkdjian|mfk|francis kurkdjian",
+    "Les Echos",
+    "Le Parisien"
+   ],
+   [
+    "Moynat",
+    "Vuarnet",
+    "Thélios|thelios",
+    "Barton Perreira",
+    "Fresh",
+    "Ole Henriksen",
+    "Officine Universelle Buly|buly",
+    "Armand de Brignac|ace of spades",
+    "Château d'Yquem|chateau d'yquem|yquem",
+    "Cheval Blanc|chateau cheval blanc",
+    "Ao Yun",
+    "Minuty",
+    "Eminente",
+    "Repossi",
+    "Daniel Roth",
+    "Gérald Genta|gerald genta",
+    "L'Epée 1839|lepee|l'epee",
+    "Samaritaine",
+    "24S",
+    "La Grande Épicerie|la grande epicerie",
+    "Royal Van Lent",
+    "Paris Match",
+    "Radio Classique",
+    "Cova",
+    "Mercier",
+    "Joseph Phelps",
+    "Woodinville",
+    "Colgin Cellars|colgin",
+    "Terrazas de los Andes|terrazas",
+    "Cheval des Andes",
+    "Numanthia|bodega numanthia",
+    "Domaine des Lambrays|lambrays",
+    "Château Galoupet|chateau galoupet|galoupet",
+    "Château d'Esclans|chateau d'esclans|whispering angel",
+    "Volcan de mi Tierra|volcan",
+    "Investir",
+    "Connaissance des Arts",
+    "Jardin d'Acclimatation|le jardin d'acclimatation"
+   ]
+  ],
+  "traps": {
+   "gucci": "That's Kering, LVMH's rival.",
+   "chanel": "Chanel is privately owned.",
+   "hermes": "Hermès famously fought off an LVMH takeover.",
+   "prada": "Prada is independent.",
+   "rolex": "Rolex is owned by a foundation.",
+   "kering": "Kering is LVMH's rival."
+  }
+ },
+ {
+  "id": "reliance",
+  "q": "Name a brand owned or sold by Reliance",
+  "a": [
+   [
+    "Jio|reliance jio",
+    "JioMart|jio mart",
+    "Reliance Digital"
+   ],
+   [
+    "Ajio",
+    "Reliance Trends|trends",
+    "Reliance Fresh",
+    "JioCinema|jio cinema",
+    "JioHotstar|jio hotstar|hotstar",
+    "Smart Bazaar",
+    "Campa|campa cola"
+   ],
+   [
+    "Netmeds",
+    "Tira",
+    "Hamleys",
+    "JioFiber|jio fiber|jio airfiber|airfiber",
+    "Independence",
+    "Jio-bp|jio bp",
+    "JioSaavn|jio saavn|saavn"
+   ],
+   [
+    "Urban Ladder",
+    "Network18|network 18|news18|cnbc tv18|cnbc-tv18",
+    "Metro|metro cash and carry",
+    "Sosyo",
+    "Zivame",
+    "Clovia",
+    "Yousta",
+    "Azorte",
+    "Ajio Luxe",
+    "Reliance Jewels",
+    "Viacom18|viacom 18",
+    "Colors|colors tv"
+   ],
+   [
+    "Raskik",
+    "Toffeeman",
+    "Lotus Chocolate|lotus",
+    "Velvette",
+    "Alan's Bugles|bugles|alans bugles",
+    "Enzo",
+    "SnacTac",
+    "Maliban",
+    "Good Life",
+    "Swadesh",
+    "Freshpik|fresh pik",
+    "Centro",
+    "Jio Financial|jio finance|jio financial services",
+    "John Players"
+   ],
+   [
+    "Ravalgaon",
+    "Sil|sil foods",
+    "Puric",
+    "Glimmer",
+    "Get Real",
+    "Spinner",
+    "Sun Crush",
+    "Elephant House"
+   ]
+  ],
+  "traps": {
+   "reliance capital": "That was the younger brother's empire.",
+   "reliance power": "Anil Ambani's group, a different Reliance.",
+   "dunzo": "Reliance only held a stake in Dunzo."
+  }
+ },
+ {
+  "id": "bikes",
+  "q": "Name a two-wheeler brand sold in India (past or present)",
+  "a": [
+   [
+    "Hero|hero motocorp",
+    "Honda",
+    "Bajaj",
+    "TVS"
+   ],
+   [
+    "Royal Enfield|enfield|re",
+    "Yamaha",
+    "Suzuki",
+    "KTM",
+    "Ola|ola electric",
+    "Ather"
+   ],
+   [
+    "Jawa",
+    "Yezdi",
+    "Harley-Davidson|harley|harley davidson",
+    "Kawasaki",
+    "Triumph",
+    "Vespa",
+    "Chetak|bajaj chetak",
+    "Vida",
+    "BMW Motorrad|bmw"
+   ],
+   [
+    "Ducati",
+    "Benelli",
+    "Revolt",
+    "Ultraviolette",
+    "Aprilia",
+    "Husqvarna",
+    "BSA",
+    "Okinawa",
+    "Simple Energy|simple one",
+    "Hero Electric",
+    "Ampere",
+    "Kinetic Honda|kinetic"
+   ],
+   [
+    "Keeway",
+    "Moto Guzzi",
+    "Indian|indian motorcycle",
+    "Kinetic Green",
+    "Matter",
+    "River|river indie",
+    "Tork|tork motors",
+    "Bounce|bounce infinity",
+    "Pure EV",
+    "Okaya",
+    "Lectrix",
+    "Zontes",
+    "CFMoto|cf moto",
+    "QJ Motor|qj",
+    "Hyosung",
+    "Kabira|kabira mobility",
+    "Oben|oben rorr",
+    "Odysse"
+   ],
+   [
+    "MV Agusta",
+    "Norton",
+    "Brixton",
+    "Moto Morini",
+    "Yulu",
+    "Komaki",
+    "BGauss",
+    "Joy e-bike|joy ebike|wardwizard",
+    "Evolet",
+    "Quantum Energy",
+    "LML",
+    "Rajdoot",
+    "Lambretta"
+   ]
+  ],
+  "traps": {
+   "hero honda": "Hero and Honda split in 2011."
+  }
+ },
+ {
+  "id": "spices",
+  "q": "Name an Indian spice or masala brand",
+  "a": [
+   [
+    "Everest",
+    "MDH"
+   ],
+   [
+    "Catch",
+    "Badshah",
+    "Tata Sampann",
+    "Aashirvaad"
+   ],
+   [
+    "Eastern",
+    "Aachi",
+    "Sakthi|sakthi masala",
+    "Patanjali",
+    "Suhana",
+    "MTR"
+   ],
+   [
+    "Priya",
+    "Ramdev",
+    "Goldiee|goldie",
+    "Pushp",
+    "Ching's Secret|chings|chings secret",
+    "Nilon's|nilons",
+    "Bedekar",
+    "Keya"
+   ],
+   [
+    "Pravin|pravin masale",
+    "Masala-ae-Magic|maggi masala ae magic|masala ae magic",
+    "Double Horse",
+    "Kitchen Treasures",
+    "Orika",
+    "Vasant Masala|vasant"
+   ],
+   [
+    "Melam",
+    "Nirapara",
+    "Sunrise|sunrise spices"
+   ]
+  ],
+  "traps": {}
+ },
+ {
+  "id": "paste",
+  "q": "Name a toothpaste brand sold in India",
+  "a": [
+   [
+    "Colgate"
+   ],
+   [
+    "Pepsodent",
+    "Closeup|close up|close-up",
+    "Sensodyne",
+    "Dabur Red|red"
+   ],
+   [
+    "Patanjali|dant kanti|patanjali dant kanti",
+    "Meswak",
+    "Babool",
+    "Himalaya",
+    "Vicco|vicco vajradanti"
+   ],
+   [
+    "Oral-B|oral b",
+    "Perfora",
+    "Anchor",
+    "Promise"
+   ],
+   [
+    "Cibaca",
+    "Forhans",
+    "Aquafresh",
+    "Parodontax",
+    "Bentodent",
+    "Glister",
+    "Sensodent"
+   ],
+   [
+    "Binaca",
+    "Neem",
+    "Thermoseal"
+   ]
+  ],
+  "traps": {}
+ },
+ {
+  "id": "renamed",
+  "q": "Name a brand that has changed its name (give the current name)",
+  "a": [
+   [
+    "Meta",
+    "X"
+   ],
+   [
+    "Blinkit",
+    "Vi|vodafone idea",
+    "Tata Play",
+    "Glow & Lovely|glow and lovely"
+   ],
+   [
+    "Nike",
+    "Pepsi",
+    "Google",
+    "Hero MotoCorp|hero",
+    "Instagram",
+    "Zomato",
+    "Eternal",
+    "JioHotstar|jio hotstar"
+   ],
+   [
+    "Accenture",
+    "Canon",
+    "Parle-G|parle g",
+    "Sony",
+    "Nissan",
+    "BlackBerry",
+    "Snapchat",
+    "Hindustan Unilever|hul",
+    "ITC",
+    "Maruti Suzuki"
+   ],
+   [
+    "Nintendo",
+    "Panasonic",
+    "Lenovo",
+    "Bharat Petroleum|bpcl",
+    "Sosyo",
+    "Tata Motors"
+   ],
+   [
+    "Wipro",
+    "Mazda",
+    "Tata Consumer Products|tata consumer"
+   ]
+  ],
+  "traps": {
+   "facebook": "That's the old name. Meta is what we needed.",
+   "twitter": "That's the old name. It's X now.",
+   "grofers": "Old name. It's Blinkit now.",
+   "fair and lovely": "Old name. It's Glow & Lovely now.",
+   "tata sky": "Old name. It's Tata Play now.",
+   "foodiebay": "Old name. It's Zomato now.",
+   "backrub": "Old name. It's Google now.",
+   "hindustan lever": "Old name. It's Hindustan Unilever now.",
+   "telco": "Old name. It's Tata Motors now.",
+   "burmah shell": "Old name. It's Bharat Petroleum now."
+  }
+ },
+ {
+  "id": "itc",
+  "q": "Name a brand owned by ITC",
+  "a": [
+   [
+    "Aashirvaad",
+    "Sunfeast",
+    "Bingo!|bingo"
+   ],
+   [
+    "Yippee!|yippee",
+    "Classmate",
+    "Dark Fantasy|sunfeast dark fantasy",
+    "Savlon",
+    "Fiama|fiama di wills",
+    "ITC Hotels|itc hotel"
+   ],
+   [
+    "Vivel",
+    "Engage",
+    "Mangaldeep",
+    "B Natural",
+    "Candyman",
+    "mint-o|mint o|minto",
+    "Kitchens of India"
+   ],
+   [
+    "Aim|aim matches",
+    "Paperkraft",
+    "Superia",
+    "Fabelle",
+    "Sunbean",
+    "ITC Master Chef|master chef",
+    "Gold Flake",
+    "Classic|classic cigarettes",
+    "Wills|wills navy cut",
+    "Yoga Bar|yogabar"
+   ],
+   [
+    "EDW Essenza|essenza|essenza di wills",
+    "Dermafique",
+    "Charmis",
+    "Shower to Shower",
+    "Nimyle",
+    "Nimwash",
+    "Farmland",
+    "Sunrise|sunrise spices",
+    "GumOn",
+    "Jelimals",
+    "Homelites",
+    "Yumitos",
+    "Wills Lifestyle",
+    "Insignia",
+    "24 Mantra|24 mantra organic"
+   ],
+   [
+    "Nimeasy",
+    "Colour Crew",
+    "Mother Sparsh",
+    "Prasuma"
+   ]
+  ],
+  "traps": {
+   "john players": "ITC sold John Players to Reliance in 2019.",
+   "saffola": "That's Marico.",
+   "maggi": "That's Nestlé.",
+   "lays": "That's PepsiCo."
+  }
+ },
+ {
+  "id": "nestle",
+  "q": "Name a brand Nestlé sells in India",
+  "a": [
+   [
+    "Maggi",
+    "KitKat|kit kat",
+    "Nescafé|nescafe"
+   ],
+   [
+    "Munch",
+    "Milkybar|milky bar",
+    "Cerelac",
+    "Milkmaid",
+    "Bar-One|bar one",
+    "Everyday|nestle everyday"
+   ],
+   [
+    "Polo",
+    "Lactogen",
+    "Nestea",
+    "a+|a plus|nestle a+",
+    "NAN|nan pro",
+    "Sunrise|nescafe sunrise",
+    "Koko Krunch",
+    "Ceregrow"
+   ],
+   [
+    "Milo",
+    "Masala-ae-Magic|maggi masala ae magic|masala ae magic",
+    "NesPlus",
+    "Smarties",
+    "Eclairs|nestle eclairs",
+    "Nesquik",
+    "Nestum",
+    "Nestlé Slim|slim"
+   ],
+   [
+    "Purina",
+    "Perrier",
+    "S.Pellegrino|san pellegrino|pellegrino",
+    "Nespresso",
+    "Lactogrow"
+   ],
+   [
+    "Resource|nestle resource",
+    "Peptamen",
+    "Nutren",
+    "Fox's|foxs",
+    "Quality Street"
+   ]
+  ],
+  "traps": {
+   "horlicks": "Horlicks is HUL in India.",
+   "boost": "Boost is HUL in India.",
+   "cadbury": "That's Mondelez.",
+   "dairy milk": "That's Cadbury, owned by Mondelez."
+  }
+ },
+ {
+  "id": "pepsico",
+  "q": "Name a brand PepsiCo sells in India",
+  "a": [
+   [
+    "Pepsi",
+    "Lay's|lays",
+    "Kurkure",
+    "Mountain Dew|dew"
+   ],
+   [
+    "7UP|7 up|seven up",
+    "Mirinda",
+    "Uncle Chipps|uncle chips",
+    "Tropicana",
+    "Slice",
+    "Doritos",
+    "Sting"
+   ],
+   [
+    "Cheetos",
+    "Quaker",
+    "Aquafina",
+    "Gatorade",
+    "Diet Pepsi",
+    "Nimbooz|7up nimbooz",
+    "Pepsi Black"
+   ],
+   [
+    "Lehar",
+    "Red Rock Deli",
+    "Adrenaline Rush",
+    "Duke's|dukes|dukes lemonade",
+    "Evervess|lehar evervess"
+   ],
+   [
+    "Lipton Ice Tea|lipton iced tea",
+    "Tropicana Twister"
+   ],
+   [
+    "Mangola",
+    "Aliva"
+   ]
+  ],
+  "traps": {
+   "coca cola": "Wrong side of the cola war.",
+   "coke": "Wrong side of the cola war.",
+   "thums up": "That's Coca-Cola.",
+   "campa": "That's Reliance.",
+   "bingo": "That's ITC.",
+   "frooti": "That's Parle Agro."
+  }
+ },
+ {
+  "id": "pidilite",
+  "q": "Name a brand owned by Pidilite",
+  "a": [
+   [
+    "Fevicol"
+   ],
+   [
+    "Fevikwik|feviquick|feviquik|fevi kwik",
+    "M-Seal|mseal|m seal",
+    "Dr. Fixit|dr fixit|fixit",
+    "Fevistik"
+   ],
+   [
+    "Fevicryl",
+    "Araldite",
+    "Fevicol MR",
+    "Roff"
+   ],
+   [
+    "Hobby Ideas",
+    "Motomax",
+    "WD-40|wd40|wd 40",
+    "Fevi Gum|fevigum",
+    "Steelgrip",
+    "Ranipal",
+    "Cyclo"
+   ],
+   [
+    "Rangeela",
+    "Terminator",
+    "Wudfin",
+    "Fine Art",
+    "Prime",
+    "Brite-O|brite o",
+    "Acron",
+    "Fevibond",
+    "Zorrik 88|zorrik"
+   ],
+   [
+    "DDL Premium Distemper|ddl",
+    "Upscale|upscale plastic emulsion",
+    "Piditint"
+   ]
+  ],
+  "traps": {
+   "anabond": "Not a Pidilite brand."
+  }
+ }
+]
