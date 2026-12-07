@@ -2782,5 +2782,80 @@
    "peter england": "Named after a made-up Englishman.",
    "louis philippe": "Named after a French king, not a founder."
   }
+ },
+ {
+  "id": "biscuit",
+  "q": "Name a biscuit or cookie brand sold in India",
+  "a": [
+   [
+    "Parle-G|parle g|parle glucose|parle",
+    "Good Day|goodday",
+    "Marie Gold|marie",
+    "Oreo"
+   ],
+   [
+    "Hide & Seek|hide and seek",
+    "Monaco",
+    "Krackjack|krack jack",
+    "Bourbon",
+    "Dark Fantasy",
+    "50-50|fifty fifty",
+    "Tiger",
+    "Milk Bikis|milkbikis",
+    "Jim Jam|jimjam",
+    "Little Hearts",
+    "Unibic",
+    "Sunfeast",
+    "Britannia"
+   ],
+   [
+    "Mom's Magic|moms magic",
+    "Bounce|sunfeast bounce",
+    "Treat|britannia treat",
+    "NutriChoice|nutri choice",
+    "Nice Time|nicetime",
+    "Pure Magic",
+    "Marie Light|sunfeast marie light",
+    "Milano|parle milano",
+    "Happy Happy|parle happy happy",
+    "20-20|parle 20 20|twenty twenty",
+    "McVitie's|mcvities",
+    "Bisk Farm|biskfarm"
+   ],
+   [
+    "Fab|parle fab|hide and seek fab",
+    "Magix|parle magix",
+    "Parle Marie",
+    "Farmlite|sunfeast farmlite",
+    "Chocobakes|cadbury chocobakes",
+    "Bournvita Biscuits",
+    "Priyagold|priya gold",
+    "Cremica",
+    "Anmol|anmol biscuits",
+    "Patanjali|patanjali biscuits",
+    "Lotus Biscoff|biscoff",
+    "Karachi Bakery"
+   ],
+   [
+    "Top|parle top",
+    "Biscafe|britannia biscafe",
+    "Snacky|sunfeast snacky",
+    "All Rounder|sunfeast all rounder",
+    "Dukes Waffy|dukes",
+    "Loacker"
+   ],
+   [
+    "Butter Bite|priyagold butter bite"
+   ]
+  ],
+  "traps": {
+   "kurkure": "A snack, not a biscuit.",
+   "lays": "Chips, not biscuits.",
+   "bingo": "Chips, not biscuits.",
+   "maggi": "Noodles, not biscuits.",
+   "dairy milk": "Chocolate, not a biscuit.",
+   "pringles": "Crisps, not biscuits.",
+   "parle agro": "That's Frooti's maker. Biscuits are Parle Products."
+  }
  }
 ]
