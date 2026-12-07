@@ -1157,22 +1157,25 @@
   "q": "Name an Indian spice or masala brand",
   "a": [
    [
-    "Everest",
-    "MDH"
+    "Everest|everest masala",
+    "MDH|mahashian di hatti"
    ],
    [
-    "Catch",
-    "Badshah",
+    "Catch|catch spices|ds group catch",
+    "Badshah|badshah masala",
     "Tata Sampann",
     "Aashirvaad"
    ],
    [
-    "Eastern",
-    "Aachi",
+    "Eastern|eastern condiments|eastern masala",
+    "Aachi|aachi masala",
     "Sakthi|sakthi masala",
     "Patanjali",
     "Suhana",
-    "MTR"
+    "MTR",
+    "Rajesh Masala|rajesh",
+    "Mother's Recipe|mothers recipe",
+    "LG Hing|lg|laljee godhoo"
    ],
    [
     "Priya",
@@ -1182,7 +1185,14 @@
     "Ching's Secret|chings|chings secret",
     "Nilon's|nilons",
     "Bedekar",
-    "Keya"
+    "Keya",
+    "Annapoorna|annapoorna masala",
+    "Ruchi|ruchi masala",
+    "Rajdhani",
+    "Sri Sri Tattva",
+    "24 Mantra|24 mantra organic",
+    "Smith & Jones|smith and jones",
+    "Lijjat|lijjat masala"
    ],
    [
     "Pravin|pravin masale",
@@ -1190,7 +1200,15 @@
     "Double Horse",
     "Kitchen Treasures",
     "Orika",
-    "Vasant Masala|vasant"
+    "Vasant Masala|vasant",
+    "Cookme",
+    "Organic Tattva",
+    "Conscious Food",
+    "Pro Nature",
+    "Urban Platter",
+    "Vandevi|vandevi hing",
+    "Brahmins|brahmins masala",
+    "bb Royal|bb royal"
    ],
    [
     "Melam",
@@ -1198,7 +1216,14 @@
     "Sunrise|sunrise spices"
    ]
   ],
-  "traps": {}
+  "traps": {
+   "maggi": "Maggi is noodles. Try Masala-ae-Magic.",
+   "saffola": "That's Marico's cooking oil.",
+   "fortune": "Fortune is oil and atta, not masala.",
+   "tata salt": "Salt, not spice. Try Tata Sampann.",
+   "kurkure": "Masala munch is a snack.",
+   "amul": "Dairy, not spices."
+  }
  },
  {
   "id": "paste",
