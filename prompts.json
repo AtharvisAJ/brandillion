@@ -7945,5 +7945,98 @@
    "swiggy": "Food delivery. Name a courier.",
    "uber": "A ride app."
   }
+ },
+ {
+  "id": "stationery",
+  "q": "Name a pen, pencil, notebook or stationery brand sold in India (past or present)",
+  "a": [
+   [
+    "Reynolds|reynolds 045",
+    "Natraj",
+    "Apsara"
+   ],
+   [
+    "Classmate",
+    "Camlin|kokuyo camlin",
+    "Parker",
+    "Cello",
+    "Faber-Castell|faber castell",
+    "Linc|linc pens",
+    "Add Gel|addgel",
+    "Luxor",
+    "Doms",
+    "Pilot",
+    "Rotomac",
+    "Montex",
+    "Hauser",
+    "Uni-ball|uniball|uni ball"
+   ],
+   [
+    "Flair|flair pens",
+    "Stic|stic pens",
+    "Kangaro",
+    "Navneet|navneet youva|youva",
+    "Sundaram|sundaram notebooks",
+    "Oddy",
+    "Solo|solo stationery",
+    "Kores",
+    "Staedtler",
+    "Pentel",
+    "Zebra",
+    "Sheaffer",
+    "Waterman",
+    "Cross|cross pens",
+    "Lamy",
+    "Montblanc"
+   ],
+   [
+    "Pierre Cardin|pierre cardin pens",
+    "Hero|hero pen|hero fountain pen",
+    "Chelpark|chelpark ink",
+    "Camel|camel colours",
+    "Kokuyo",
+    "Maped",
+    "Bic|bic cello",
+    "Papermate|paper mate",
+    "Unomax",
+    "Trimax|reynolds trimax",
+    "Cello Butterflow|butterflow",
+    "Cello Pinpoint|pinpoint",
+    "Cello Gripper|gripper",
+    "Cello Maxriter|maxriter",
+    "Linc Pentonic|pentonic",
+    "Flair Writometer|writometer"
+   ],
+   [
+    "Natraj 621|621",
+    "Apsara Platinum|platinum",
+    "Elkos|elkos pens",
+    "Rorito",
+    "Schneider|schneider pens",
+    "Rotring",
+    "Artline",
+    "Sakura",
+    "Brustro",
+    "Winsor & Newton|winsor and newton",
+    "Fevicryl",
+    "Hobby Ideas|hobby ideas",
+    "Itsy Bitsy|itsy bitsy",
+    "JK Paper|jk copier|jk easy copier"
+   ],
+   [
+    "TNPL",
+    "BILT|bilt paper|bilt matrix",
+    "Double A",
+    "Paperone|paper one",
+    "Moleskine",
+    "Paperkraft|paper kraft|itc paperkraft",
+    "Lexi|lexi pens",
+    "Cello Technotip|technotip"
+   ]
+  ],
+  "traps": {
+   "pidilite": "A company. Name the brand.",
+   "itc": "A company. Name the brand, like Classmate."
+  }
  }
 ]
