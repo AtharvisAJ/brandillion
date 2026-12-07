@@ -3276,5 +3276,92 @@
    "dr fixit": "Waterproofing, not paint.",
    "m seal": "A sealant, not paint."
   }
+ },
+ {
+  "id": "tobacco",
+  "q": "Name a cigarette, cigar, bidi, gutkha or pan masala brand sold in India (past or present)",
+  "a": [
+   [
+    "Gold Flake|goldflake|gold flake kings|gold flake lights|gold flake indie mint",
+    "Classic|itc classic|wills classic|classic milds|classic ice burst",
+    "Marlboro|malboro|marlbro|marlboro red|marlboro advance",
+    "Rajnigandha|rajnigandha pan masala|rajni gandha|rajnigandha silver pearls"
+   ],
+   [
+    "Wills Navy Cut|navy cut|wills|navycut",
+    "Four Square|4 square|foursquare",
+    "Red & White|red and white",
+    "Bristol",
+    "Vimal|vimal pan masala|vimal elaichi|bimal",
+    "Pan Bahar|paan bahar",
+    "Kamla Pasand|kamla pasand pan masala|kamala pasand",
+    "Charminar",
+    "Ganesh Beedi|mangalore ganesh beedi|ganesh bidi",
+    "Pan Parag|paan parag"
+   ],
+   [
+    "India Kings",
+    "Capstan",
+    "Scissors",
+    "Cavanders",
+    "Insignia",
+    "Total|vst total",
+    "Charms",
+    "Manikchand|manikchand gutkha|manikchand gutka|manik chand",
+    "Goa 1000|goa 1000 gutkha|goa gutkha",
+    "RMD|rmd gutkha",
+    "Shikhar|shikhar pan masala",
+    "Tulsi|tulsi mix|tulsi zarda",
+    "Baba|baba zarda|baba 120|baba 160",
+    "Telephone Bidi|telephone beedi",
+    "Davidoff",
+    "Esse",
+    "Hans|hans chhap",
+    "Chaini Khaini|chaini",
+    "Miraj|miraj tobacco|miraaj"
+   ],
+   [
+    "Flake",
+    "American Club",
+    "Stellar",
+    "Editions|vst editions",
+    "Panama|panama cigarettes",
+    "Benson & Hedges|benson and hedges|b&h",
+    "Dunhill",
+    "Gudang Garam",
+    "Djarum|djarum black",
+    "Bharat Beedi|bharat bidi",
+    "Pataka|pataka bidi",
+    "Madhu|madhu gutkha",
+    "Pan Vilas|paan vilas",
+    "Dilbagh|dilbagh pan masala",
+    "Rajshree|rajshree pan masala|rajshri",
+    "Tiranga|tiranga gutkha",
+    "Kuber|kuber khaini"
+   ],
+   [
+    "Cohiba",
+    "Montecristo",
+    "Romeo y Julieta|romeo and julieta",
+    "Al Fakher",
+    "Afzal|afzal hookah",
+    "Soex"
+   ],
+   [
+    "Mazaya",
+    "Starbuzz"
+   ]
+  ],
+  "traps": {
+   "itc": "That's the company. Name a brand like Gold Flake.",
+   "godfrey phillips": "That's the company. Name a brand like Four Square.",
+   "vst": "That's the company. Name a brand like Charminar.",
+   "zippo": "A lighter, not tobacco.",
+   "rizla": "Rolling papers, not tobacco.",
+   "ship": "Matches, not tobacco.",
+   "pass pass": "A mouth freshener, not pan masala.",
+   "nicotex": "A nicotine gum to help you quit.",
+   "juul": "E-cigarettes have been banned in India since 2019."
+  }
  }
 ]
