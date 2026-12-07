@@ -2302,13 +2302,11 @@
     "Volvo",
     "Jaguar",
     "Land Rover|range rover",
-    "Lexus",
     "Porsche",
     "Tesla",
     "BYD",
     "Chevrolet|chevy",
-    "Fiat",
-    "Mini"
+    "Fiat"
    ],
    [
     "Hindustan Motors|hm",
@@ -2322,7 +2320,9 @@
     "Opel",
     "Daewoo",
     "VinFast",
-    "Force Motors|force"
+    "Force Motors|force",
+    "Mini",
+    "Lexus"
    ],
    [
     "Maserati",
