@@ -7868,5 +7868,82 @@
    "myntra": "A shop. Name the sports brand.",
    "ipl": "A league, not a brand."
   }
+ },
+ {
+  "id": "courier",
+  "q": "Name a courier, logistics or delivery company in India (past or present)",
+  "a": [
+   [
+    "Blue Dart|bluedart",
+    "DTDC",
+    "India Post|speed post|indian postal service"
+   ],
+   [
+    "Delhivery",
+    "FedEx",
+    "DHL",
+    "Ekart|ekart logistics",
+    "Shadowfax",
+    "Xpressbees|xpress bees",
+    "Ecom Express|ecom",
+    "Gati|gati kwe|allcargo gati",
+    "Professional Couriers|the professional couriers",
+    "Shiprocket|ship rocket",
+    "Dunzo",
+    "Porter",
+    "VRL|vrl logistics"
+   ],
+   [
+    "Aramex",
+    "UPS",
+    "TNT|tnt express",
+    "Overnite Express|overnite",
+    "First Flight|first flight couriers",
+    "Trackon|trackon couriers",
+    "Shree Maruti|shree maruti courier",
+    "Shree Anjani|shree anjani courier",
+    "Tirupati Courier|tirupati",
+    "Madhur Couriers|madhur",
+    "ST Courier|st couriers"
+   ],
+   [
+    "Franch Express|franch",
+    "Safexpress|safe express",
+    "TCI|transport corporation of india|tci express",
+    "Rivigo",
+    "BlackBuck|black buck",
+    "Allcargo|allcargo logistics",
+    "Spoton|spoton logistics",
+    "Om Logistics",
+    "Agarwal Packers|agarwal packers and movers",
+    "Leo Packers|leo packers",
+    "Borzo|wefast"
+   ],
+   [
+    "Pidge",
+    "Loadshare",
+    "Nimbuspost|nimbus post",
+    "Pickrr",
+    "ClickPost|click post",
+    "Smartr|smartr logistics",
+    "Container Corporation|concor",
+    "Snowman|snowman logistics",
+    "Patel Roadways|patel integrated",
+    "Associated Road Carriers|arc"
+   ],
+   [
+    "Navata|navata road transport",
+    "Elbee|elbee express",
+    "On Dot|on dot couriers",
+    "Desk to Desk|desk to desk courier",
+    "Bombino Express|bombino",
+    "Afl Wiz|afl|afl dhl"
+   ]
+  ],
+  "traps": {
+   "zomato": "Food delivery. Name a courier.",
+   "swiggy": "Food delivery. Name a courier.",
+   "uber": "A ride app."
+  }
  }
 ]
