@@ -8261,5 +8261,90 @@
    "titan": "Name the eyewear brand, like Titan Eye Plus.",
    "luxottica": "A company. Name the brand, like Ray-Ban."
   }
+ },
+ {
+  "id": "furniture",
+  "q": "Name a furniture, mattress or home furnishing brand sold in India",
+  "a": [
+   [
+    "Godrej Interio|godrej",
+    "Ikea",
+    "Nilkamal"
+   ],
+   [
+    "Durian",
+    "Pepperfry",
+    "Urban Ladder",
+    "Home Centre|home center",
+    "HomeTown|home town",
+    "Wakefit",
+    "Sleepwell",
+    "Kurl-on|kurlon|kurl on",
+    "Duroflex",
+    "Peps|peps mattress",
+    "Centuary|centuary mattress",
+    "Supreme|supreme furniture",
+    "Cello Furniture|cello"
+   ],
+   [
+    "Featherlite",
+    "Damro",
+    "Zuari|zuari furniture",
+    "Royaloak|royal oak",
+    "Stanley|stanley lifestyles",
+    "Evok|evok furniture",
+    "@home|at home",
+    "Good Earth",
+    "Nicobar",
+    "Livspace",
+    "HomeLane|home lane",
+    "Wooden Street|woodenstreet",
+    "Furlenco",
+    "Rentomojo|rento mojo",
+    "Spacewood"
+   ],
+   [
+    "Springwel|springwel mattress",
+    "Springfit|springfit mattress",
+    "Sunday|sunday mattress",
+    "The Sleep Company|sleep company",
+    "SleepyCat|sleepycat",
+    "Sleepyhead",
+    "Coirfit|coirfit mattress",
+    "Restolex",
+    "Spring Air|spring air mattress",
+    "Magniflex",
+    "Sealy",
+    "Tempur",
+    "D'Decor|d decor|ddecor",
+    "Spaces|spaces home",
+    "Portico|portico new york"
+   ],
+   [
+    "Welspun|welspun home",
+    "Raymond Home|raymond home",
+    "Story@Home|story at home",
+    "Swayam|swayam india",
+    "Boconcept|bo concept",
+    "Natuzzi",
+    "Roche Bobois|roche bobois",
+    "Herman Miller",
+    "Steelcase",
+    "Green Soul|green soul chairs",
+    "Savya Home|savya",
+    "Wipro Furniture|wipro furniture",
+    "Ashley|ashley furniture"
+   ],
+   [
+    "Ellementry",
+    "Nestasia",
+    "Pure Home + Living|pure home and living",
+    "Address Home|address home",
+    "Zara Home",
+    "H&M Home|hm home|h and m home",
+    "Avro|avro furniture"
+   ]
+  ],
+  "traps": {}
  }
 ]
