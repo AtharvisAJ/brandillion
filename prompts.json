@@ -316,7 +316,10 @@
     "Lacoste",
     "Kingfisher",
     "Duolingo",
-    "Peugeot"
+    "Peugeot",
+    "U.S. Polo Assn.|us polo|us polo assn|uspa",
+    "MGM|metro goldwyn mayer",
+    "Royal Stag"
    ],
    [
     "Porsche",
@@ -325,7 +328,12 @@
     "WWF",
     "Penguin|penguin books",
     "Dove",
-    "Ralph Lauren|polo ralph lauren"
+    "Ralph Lauren|polo ralph lauren",
+    "Bira 91|bira",
+    "American Eagle|american eagle outfitters",
+    "Qantas",
+    "Camlin",
+    "Linux|tux"
    ],
    [
     "Bacardi",
@@ -336,7 +344,17 @@
     "Boroline",
     "Tusker",
     "Nestlé|nestle",
-    "TripAdvisor"
+    "TripAdvisor",
+    "Abercrombie & Fitch|abercrombie|abercrombie and fitch",
+    "Hollister",
+    "Jägermeister|jagermeister",
+    "Black Dog|black dog whisky",
+    "GitHub",
+    "Docker",
+    "Puffin|puffin books",
+    "NBC|peacock",
+    "Mozilla Thunderbird|thunderbird",
+    "Tiger|britannia tiger"
    ],
    [
     "Alfa Romeo",
@@ -347,19 +365,43 @@
     "Mailchimp",
     "Hootsuite",
     "Mack|mack trucks",
-    "Greyhound"
+    "Greyhound",
+    "Glenfiddich",
+    "White Horse|white horse whisky",
+    "Famous Grouse|the famous grouse",
+    "Wild Turkey",
+    "Le Coq Sportif",
+    "Cobra|cobra beer",
+    "Lion Dates|lion",
+    "Garuda Indonesia|garuda",
+    "Elephant House",
+    "Munsingwear"
    ],
    [
     "Lyle's Golden Syrup|lyles|lyle's",
     "Pelikan",
-    "Abarth"
+    "Abarth",
+    "Hadoop|apache hadoop",
+    "MySQL",
+    "Simba|simba beer",
+    "Proton",
+    "Holden",
+    "MAN|man trucks",
+    "Simca",
+    "Chick-fil-A|chick fil a"
    ]
   ],
   "traps": {
    "twitter": "The bird flew away in 2023. It's X now.",
    "apple": "Fruit, not fauna.",
    "shell": "A shell, not an animal.",
-   "amul": "The Amul girl is a person, not an animal."
+   "amul": "The Amul girl is a person, not an animal.",
+   "starbucks": "That's a siren, a mythical figure.",
+   "versace": "That's Medusa, a myth, not an animal.",
+   "old monk": "A monk, not an animal.",
+   "dabur": "A banyan tree, not an animal.",
+   "air india": "The Maharaja is a person, and the new logo has no animal.",
+   "kelloggs": "The rooster lives on the box, not in the logo."
   }
  },
  {
