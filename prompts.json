@@ -1799,5 +1799,61 @@
    "tropicana": "That's PepsiCo.",
    "paper boat": "That's Hector Beverages."
   }
+ },
+ {
+  "id": "marico",
+  "q": "Name a brand owned by Marico",
+  "a": [
+   [
+    "Parachute|parachute advansed|parachute advanced",
+    "Saffola|saffola oats|saffola masala oats|saffola gold|saffola honey"
+   ],
+   [
+    "Nihar|nihar naturals|nihar shanti amla|shanti amla",
+    "Set Wet|setwet",
+    "Livon|livon serum",
+    "Hair & Care|hair and care"
+   ],
+   [
+    "Beardo",
+    "Mediker",
+    "Revive",
+    "Coco Soul|cocosoul"
+   ],
+   [
+    "True Elements",
+    "Plix",
+    "Just Herbs",
+    "4700BC|4700 bc",
+    "Saffola Oodles|oodles"
+   ],
+   [
+    "Pure Sense|puresense",
+    "Studio X|studiox",
+    "Silk-n-Shine|silk n shine",
+    "Cosmix",
+    "X-Men|xmen"
+   ],
+   [
+    "Code 10|code10",
+    "Fiancée|fiancee",
+    "Isoplus",
+    "Ingram's|ingrams",
+    "Caivil"
+   ]
+  ],
+  "traps": {
+   "kaya": "Kaya was demerged from Marico in 2013.",
+   "sweekar": "Marico sold Sweekar to Cargill in 2012.",
+   "dabur amla": "That's Dabur.",
+   "vatika": "That's Dabur.",
+   "bajaj almond drops": "That's Bajaj Consumer Care.",
+   "navratna": "That's Emami.",
+   "fortune": "That's AWL Agri Business.",
+   "clinic plus": "That's HUL.",
+   "indulekha": "That's HUL.",
+   "keo karpin": "That's Dey's Medical.",
+   "gold winner": "That's Kaleesuwari."
+  }
  }
 ]
