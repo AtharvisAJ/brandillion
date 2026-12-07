@@ -3644,7 +3644,7 @@
    [
     "Old Monk|oldmonk|old monk rum",
     "Bacardi|bacardi white|bacardi black|bacardi carta blanca",
-    "Smirnoff|smirnof|smirnoff vodka",
+    "Smirnoff|smirnof|smirnoff vodka|smirnov",
     "Magic Moments|magic moment"
    ],
    [
@@ -3659,7 +3659,7 @@
     "Bombay Sapphire|bombay saphire",
     "Hennessy|hennesy|hennessey",
     "Baileys|bailey's|baileys irish cream",
-    "Jägermeister|jagermeister|jager",
+    "Jägermeister|jagermeister|jager|jaeger",
     "Jose Cuervo|jose cuervo tequila|cuervo",
     "Contessa|contessa rum"
    ],
@@ -3717,7 +3717,8 @@
     "Desmondji",
     "Pistola|pistola agave",
     "Sambuca|molinari sambuca",
-    "Southern Comfort"
+    "Southern Comfort",
+    "Emperador"
    ],
    [
     "Pumori",
@@ -3733,9 +3734,15 @@
     "Aperol",
     "Campari",
     "Bols",
-    "De Kuyper|dekuyper"
+    "De Kuyper|dekuyper",
+    "Kraken",
+    "The Botanist|botanist",
+    "Sierra Tequila|sierra",
+    "John Exshaw|exshaw"
    ],
-   []
+   [
+    "Zacapa|ron zacapa"
+   ]
   ],
   "traps": {
    "royal stag": "That's a whisky.",
