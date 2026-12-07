@@ -4923,5 +4923,117 @@
    "maggi": "Noodles, not a snack brand.",
    "parle g": "A biscuit. Try the biscuit aisle."
   }
+ },
+ {
+  "id": "chocolate",
+  "q": "Name a chocolate, candy or chewing gum brand sold in India",
+  "a": [
+   [
+    "Dairy Milk|cadbury dairy milk|cdm",
+    "KitKat|kit kat",
+    "5 Star|five star|cadbury 5 star"
+   ],
+   [
+    "Munch|nestle munch",
+    "Perk|cadbury perk",
+    "Gems|cadbury gems",
+    "Eclairs|cadbury eclairs|chocolate eclairs",
+    "Melody",
+    "Alpenliebe|alpen liebe",
+    "Pulse|pulse candy",
+    "Kinder Joy|kinder|kinder bueno",
+    "Ferrero Rocher|ferrero",
+    "Snickers",
+    "Bournville|cadbury bournville",
+    "Silk|dairy milk silk",
+    "Center Fresh|centre fresh",
+    "Mango Bite",
+    "Kismi|kismi toffee",
+    "Poppins",
+    "Mentos",
+    "Hershey's|hersheys",
+    "Toblerone"
+   ],
+   [
+    "Fuse|cadbury fuse",
+    "Amul Dark Chocolate|amul chocolate",
+    "Galaxy",
+    "Bounty",
+    "Mars|mars bar",
+    "Twix",
+    "M&M's|m and ms|mms",
+    "Milky Bar|milkybar",
+    "Bar One|barone",
+    "Polo",
+    "Lindt",
+    "Cadbury Celebrations|celebrations",
+    "Choclairs|choclairs gold",
+    "Orbit",
+    "Boomer",
+    "Big Babol|big babool",
+    "Happydent",
+    "Chupa Chups",
+    "Hajmola Candy|hajmola",
+    "Pan Pasand",
+    "Coffy Bite|coffee bite",
+    "Kaccha Mango Bite|kacha mango bite",
+    "Candyman",
+    "Lacto King|lacto",
+    "Halls",
+    "Smoor",
+    "Morde",
+    "Nutella",
+    "Ferrero Raffaello|raffaello",
+    "Mars Maltesers|maltesers"
+   ],
+   [
+    "Guylian",
+    "Ritter Sport",
+    "Milka",
+    "Kinder Schoko-Bons|schoko bons",
+    "Paul and Mike|paul & mike",
+    "Mason & Co|mason and co",
+    "Pascati",
+    "Choki Choki",
+    "Cadbury Lickables|lickables",
+    "Fruit-tella|fruittella",
+    "Lotte Choco Pie|choco pie|chocopie",
+    "Hershey's Kisses|kisses",
+    "Hershey's Exotic Dark|exotic dark",
+    "Fabelle|fabelle chocolates",
+    "Ravalgaon",
+    "Parry's|parrys",
+    "Nutrine",
+    "Nutrine Maha Lacto|maha lacto",
+    "Kopiko",
+    "Tic Tac|tictac",
+    "Doublemint",
+    "Juicy Fruit",
+    "Wrigley's|wrigleys"
+   ],
+   [
+    "Mango Mood|mango mood",
+    "Cadbury Nutties|nutties",
+    "Cadbury Crackle|crackle",
+    "Cadbury Dairy Milk Fruit & Nut|fruit and nut|fruit & nut"
+   ],
+   [
+    "Pod Chocolates|pod",
+    "Naviluna",
+    "Manam|manam chocolate",
+    "Kocoatrait",
+    "Soklet",
+    "Entisi",
+    "Earth Loaf"
+   ]
+  ],
+  "traps": {
+   "parle g": "A biscuit, not a chocolate.",
+   "oreo": "A biscuit, not a chocolate.",
+   "bourbon": "A biscuit, not a chocolate.",
+   "cadbury": "Name the bar. Cadbury makes many.",
+   "nestle": "Name the bar. Nestlé makes many.",
+   "amul": "Name the bar. Amul makes Dark Chocolate and more."
+  }
  }
 ]
