@@ -17,7 +17,8 @@ Teaser game for **Brandholics** by Brainvista, GIM. Players get 7 random prompts
 1. Push this folder to a new GitHub repo, or run `npx vercel` inside it.
 2. In Vercel, **Add New → Project → Import** the repo. Framework preset: **Other**. No build command.
 3. **Turn on live rarity (recommended):** in the project, go to **Storage → Create Database → Upstash for Redis** (free tier) and connect it to the project. Vercel adds the `KV_REST_API_URL` and `KV_REST_API_TOKEN` variables automatically. Redeploy once.
-4. Share the link.
+4. **Page views (optional):** in the project, open **Analytics** and click **Enable**. The script tags are already in `index.html`, so no package is needed. Redeploy once.
+5. Share the link.
 
 Without step 3 the game still works: it uses the curated tiers in `prompts.json`.
 
