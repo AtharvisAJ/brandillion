@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Stats · One in a Brandillion</title>
+<style>
+:root{--bg:#120f1c;--panel:#1d1830;--panel2:#272040;--ink:#f3efe6;--muted:#a59fb8;--acc:#ffcc33}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:980px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:26px;margin:0 0 4px}
+h2{font-size:18px;margin:28px 0 10px}
+.muted{color:var(--muted);font-size:13px}
+.login{display:flex;gap:8px;margin:16px 0}
+input{flex:1;max-width:280px;background:var(--panel2);color:var(--ink);border:1px solid #3a3157;border-radius:10px;padding:10px 12px;font-size:15px}
+button{background:var(--acc);color:#1d1200;border:0;border-radius:10px;padding:10px 16px;font-weight:700;cursor:pointer}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.card{background:var(--panel);border-radius:14px;padding:14px}
+.card b{display:block;font-size:26px}
+.card span{color:var(--muted);font-size:12px}
+table{width:100%;border-collapse:collapse;background:var(--panel);border-radius:14px;overflow:hidden}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid #2c2545;vertical-align:top;font-size:14px}
+th{color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+td.n{text-align:right;white-space:nowrap}
+.bar{height:10px;background:var(--acc);border-radius:5px;min-width:2px}
+details{background:var(--panel);border-radius:14px;margin:8px 0;padding:10px 14px}
+summary{cursor:pointer;font-weight:600}
+summary small{color:var(--muted);font-weight:400}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:10px}
+.cols ol{margin:4px 0 0;padding-left:20px;font-size:14px}
+.err{color:#ff8a7a;margin:12px 0}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<main>
+  <h1>One in a Brandillion · Stats</h1>
+  <div class="muted">Private. For the Brainvista quiz team.</div>
+  <form class="login" id="login">
+    <input id="key" type="password" placeholder="Stats password" autocomplete="current-password">
+    <button>Show stats</button>
+  </form>
+  <div class="err" id="err"></div>
+  <div id="out" class="hidden"></div>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const num = n => (n || 0).toLocaleString("en-IN");
+const pct = (a, b) => b ? Math.round(a / b * 100) + "%" : "–";
+
+async function load(key) {
+  $("err").textContent = "";
+  let res;
+  try { res = await fetch("/api/stats", { headers: { "x-stats-key": key }, cache: "no-store" }); }
+  catch (e) { $("err").textContent = "Could not reach the stats API."; return; }
+  const j = await res.json().catch(() => ({}));
+  if (!res.ok) { $("err").textContent = j.error || "Error " + res.status; return; }
+  if (!j.live) { $("err").textContent = "Redis is not connected, so there is nothing to show yet."; return; }
+  try { sessionStorage.setItem("bh_stats_key", key); } catch (e) {}
+  render(j);
+}
+
+function list(rows, empty) {
+  return rows.length ? "<ol>" + rows.map(([k, v]) => `<li>${esc(k)} <span class="muted">${num(v)}</span></li>`).join("") + "</ol>" : `<div class="muted">${empty}</div>`;
+}
+
+function render(j) {
+  const s = j.stats, st = s.started || 0, fin = s.finished || 0;
+  const avg = fin ? Math.round((s.score_sum || 0) / fin) : 0;
+  const ps = j.prompts.slice().sort((a, b) => b.rounds - a.rounds);
+  const valid = ps.reduce((t, p) => t + (p.kinds.valid || 0), 0);
+  const rounds = ps.reduce((t, p) => t + p.rounds, 0);
+
+  const days = [...new Set([...Object.keys(j.days.started), ...Object.keys(j.days.finished)])].sort().reverse();
+  const maxDay = Math.max(1, ...days.map(d => j.days.started[d] || 0));
+  const buckets = ["0", "100", "200", "300", "400", "500", "600"];
+  const maxB = Math.max(1, ...buckets.map(b => j.scores[b] || 0));
+  const offAll = {};
+  ps.forEach(p => p.off.forEach(([k, v]) => { offAll[`${k}  (${p.id})`] = v; }));
+  const topOff = Object.entries(offAll).sort((a, b) => b[1] - a[1]).slice(0, 30);
+
+  $("out").innerHTML = `
+  <h2>Overview</h2>
+  <div class="cards">
+    <div class="card"><b>${num(st)}</b><span>Games started</span></div>
+    <div class="card"><b>${num(fin)}</b><span>Games finished (${pct(fin, st)})</span></div>
+    <div class="card"><b>${num(avg)}</b><span>Average score out of 700</span></div>
+    <div class="card"><b>${pct(valid, rounds)}</b><span>Rounds with a valid answer</span></div>
+    <div class="card"><b>${num(s.shares)}</b><span>Scores copied to share</span></div>
+    <div class="card"><b>${num(s.register_clicks)}</b><span>Registration link taps</span></div>
+  </div>
+
+  <h2>By day (IST)</h2>
+  <table><tr><th>Day</th><th>Started</th><th>Finished</th><th style="width:40%"></th></tr>
+  ${days.map(d => `<tr><td>${d}</td><td class="n">${num(j.days.started[d])}</td><td class="n">${num(j.days.finished[d])}</td><td><div class="bar" style="width:${(j.days.started[d] || 0) / maxDay * 100}%"></div></td></tr>`).join("") || `<tr><td colspan="4" class="muted">No games yet.</td></tr>`}
+  </table>
+
+  <h2>Scores</h2>
+  <table><tr><th>Range</th><th>Games</th><th style="width:60%"></th></tr>
+  ${buckets.map(b => `<tr><td>${b === "600" ? "600 to 700" : b + " to " + (+b + 99)}</td><td class="n">${num(j.scores[b])}</td><td><div class="bar" style="width:${(j.scores[b] || 0) / maxB * 100}%"></div></td></tr>`).join("")}
+  </table>
+
+  <h2>Off-list answers worth a look</h2>
+  <div class="muted">What players typed that is not on our shelf. Real brands here are candidates for prompts.json.</div>
+  <div class="card" style="margin-top:8px">${list(topOff, "None yet.")}</div>
+
+  <h2>Prompts</h2>
+  <div class="muted">Most played first. Valid, trap, off-list, skip and time-up counts per round.</div>
+  ${ps.map(p => `<details><summary>${esc(p.id)} <small>· ${num(p.rounds)} rounds · ${pct(p.kinds.valid || 0, p.rounds)} valid · ${esc(p.q)}</small></summary>
+    <div class="muted" style="margin-top:6px">valid ${num(p.kinds.valid)} · trap ${num(p.kinds.trap)} · off-list ${num(p.kinds.off)} · skipped ${num(p.kinds.skip)} · time up ${num(p.kinds.time)}</div>
+    <div class="cols">
+      <div><b>Top answers</b>${list(p.top, "None yet.")}</div>
+      <div><b>Off-list</b>${list(p.off, "None yet.")}</div>
+      <div><b>Traps hit</b>${list(p.trap, "None yet.")}</div>
+    </div></details>`).join("")}
+  <p class="muted">Live rarity counts valid answers only (${num(ps.reduce((t, p) => t + p.answers, 0))} so far).</p>`;
+  $("out").classList.remove("hidden");
+  $("login").classList.add("hidden");
+}
+
+$("login").onsubmit = e => { e.preventDefault(); const k = $("key").value.trim(); if (k) load(k); };
+try { const k = sessionStorage.getItem("bh_stats_key"); if (k) load(k); } catch (e) {}
+</script>
+</body>
+</html>

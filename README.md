@@ -9,6 +9,8 @@ Teaser game for **Brandholics** by Brainvista, GIM. Players get 7 random prompts
 | `index.html` | The game (no build step) |
 | `prompts.json` | 72 prompts, ~6,600 brands, each with a starting rarity tier (0 = obvious, 5 = One in a Brandillion), plus "trap" answers with one-line comebacks |
 | `api/answer.js` | Serverless function that counts every valid answer so rarity comes from real players |
+| `api/track.js` | Records anonymous game events (started, finished, score, how each round ended) for the stats page |
+| `api/stats.js` + `stats.html` | Private stats page at `/stats`, behind a password |
 | `vercel.json` | Clean URLs and caching |
 | `scripts/validate.js` | Data checks. Run `node scripts/validate.js` before committing changes to `prompts.json` |
 
@@ -18,7 +20,8 @@ Teaser game for **Brandholics** by Brainvista, GIM. Players get 7 random prompts
 2. In Vercel, **Add New → Project → Import** the repo. Framework preset: **Other**. No build command.
 3. **Turn on live rarity (recommended):** in the project, go to **Storage → Create Database → Upstash for Redis** (free tier) and connect it to the project. Vercel adds the `KV_REST_API_URL` and `KV_REST_API_TOKEN` variables automatically. Redeploy once.
 4. **Page views (optional):** in the project, open **Analytics** and click **Enable**. The script tags are already in `index.html`, so no package is needed. Redeploy once.
-5. Share the link.
+5. **Stats page (optional, needs step 3):** in **Settings → Environment Variables**, add `STATS_KEY` with a password of your choice. Redeploy, then open `/stats` and enter it. Without `STATS_KEY` the page stays off.
+6. Share the link.
 
 Without step 3 the game still works: it uses the curated tiers in `prompts.json`.
 
@@ -47,4 +50,12 @@ Without step 3 the game still works: it uses the curated tiers in `prompts.json`
 
 ## Resetting the counts
 
-In the Upstash console, delete the keys `bh:totals` and `bh:counts:*`.
+In the Upstash console, delete the keys `bh:totals` and `bh:counts:*` to reset live rarity.
+
+To reset the stats page, delete `bh:stats`, `bh:day:*`, `bh:scores`, `bh:kinds:*`, `bh:off:*` and `bh:trap:*`.
+
+## Stats page
+
+`/stats` shows games started and finished, average score, a score spread, games per day (IST), share and registration-link taps, and for each prompt: valid, trap, off-list, skip and time-up counts, top answers, traps hit and off-list answers. Off-list answers are what players typed that is not on our shelf, so real brands there are candidates for `prompts.json`.
+
+Nothing personal is stored: no names, IPs or device data. Typed text is kept only for trap and off-list answers, lowercased and cut to 40 characters.

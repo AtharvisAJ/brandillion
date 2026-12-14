@@ -90,6 +90,19 @@ const call = (body) => new Promise((resolve) => {
   }
   const [s] = await call({ pid: P[0].id, key: "not a brand at all" });
   if (s !== 400) err("api accepted an unknown answer");
+  // 7: api/track.js takes every prompt id without Redis, and rejects bad events.
+  const track = require(path.join(root, "api", "track.js"));
+  const tcall = (body) => new Promise((resolve) => {
+    const res = { status(s) { this.s = s; return this; }, json(j) { resolve([this.s, j]); }, setHeader() {} };
+    track({ method: "POST", body }, res);
+  });
+  for (const p of P) {
+    const [ts, tj] = await tcall({ t: "round", pid: p.id, kind: "off", text: "x" });
+    if (ts !== 200 || tj.live !== false) err(`track rejected prompt id ${p.id}`);
+  }
+  for (const bad of [{ t: "nope" }, { t: "round", pid: "nope", kind: "off" }, { t: "finish", score: 701 }]) {
+    if ((await tcall(bad))[0] !== 400) err(`track accepted a bad event ${JSON.stringify(bad)}`);
+  }
   const brands = P.reduce((s, p) => s + p.a.flat().length, 0);
   console.log(`\n${P.length} prompts, ${brands} brands, api checked ${checked} keys. ${errors} errors, ${warns} warnings.`);
   process.exit(errors ? 1 : 0);

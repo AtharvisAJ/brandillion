@@ -227,3 +227,12 @@ Pulls `norm`, `lev` and `judge` straight out of `index.html`, so the checks alwa
 4. **Log "Not on our shelf" answers** (in Redis, separately from valid counts) so the quiz team can review misses and add brands. Right now misses are invisible.
 5. `README.md` still says "16 prompts, ~700 brands". Update to 33 and ~2,200.
 6. Local `python -m http.server` returns 501 for the API POST, not 404 as `CLAUDE.md` says. Harmless, but worth correcting in the docs.
+
+## Stats page (added 14 Dec 2026)
+
+- New `api/track.js` records anonymous game events in the same Upstash Redis: games started and finished, score, shares, registration-link taps, and per prompt how each round ended (valid, trap, off-list, skip, time up). Typed text is stored only for trap and off-list answers, lowercased and cut to 40 characters. Nothing personal is stored.
+- New `api/stats.js` and `stats.html` serve a private page at `/stats`. It needs a `STATS_KEY` env var in Vercel and is off without one. The password is checked on the server, and the page is marked noindex.
+- The game calls `/api/track` fire-and-forget, so a slow or missing API never blocks play. Scoring, tiers, `MIN_LIVE` and `api/answer.js` are unchanged.
+- `scripts/validate.js` now also checks that `api/track.js` accepts every prompt id without Redis and rejects bad events.
+- Tested locally with an in-memory fake of Upstash's REST pipeline: two full games in the browser, the wrong-password path, and the "no STATS_KEY" and "no Redis" paths.
+- Known limit: `/api/track` has no rate limit, so someone could inflate counts or fill the off-list lists with junk. Text is capped at 40 characters, so the storage risk is small. If it happens, reset the stats keys (see README).

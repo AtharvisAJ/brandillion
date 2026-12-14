@@ -187,6 +187,8 @@ function toast(t){const e=$("toast");e.textContent=t;e.classList.add("on");setTi
 function getBest(){try{return +localStorage.getItem("brandillion_best")||0;}catch(e){return 0;}}
 function setBest(v){try{localStorage.setItem("brandillion_best",v);}catch(e){}}
 function showBest(){const b=getBest();$("best").textContent=b?("Best: "+b):"";}
+// Anonymous game events for the private /stats page. Fire and forget: never blocks or breaks the game.
+function track(ev){try{fetch("/api/track",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(ev),keepalive:true}).catch(()=>{});}catch(e){}}
 
 /* ---------- state ---------- */
 const N=7, SECS=25;
@@ -197,7 +199,7 @@ showBest();
 
 function start(){
   round = shuffle(PROMPTS.slice()).slice(0,N);
-  idx=0; results=[];
+  idx=0; results=[]; track({t:"start"});
   $("start").classList.add("hidden"); $("result").classList.add("hidden"); $("play").classList.remove("hidden");
   ask();
 }
@@ -245,6 +247,7 @@ async function lock(timeout){
   }
   const pts = r.tier>=0 ? TIERS[r.tier].pts : 0;
   results.push({q:p.q, raw, ...r, pts});
+  track({t:"round", pid:p.id, kind: r.tier>=0?"valid": r.tier===-2?"trap": !raw?(timeout?"time":"skip"):"off", text:raw});
   $("askArea").classList.add("hidden"); $("revealArea").classList.remove("hidden");
   const b=$("badge"), why=$("why");
   if(r.tier>=0){
@@ -270,7 +273,7 @@ function rankFor(s){ if(s>=520) return "Certified Brandholic"; if(s>=400) return
 function finish(){
   $("play").classList.add("hidden"); $("result").classList.remove("hidden");
   const total=results.reduce((s,r)=>s+r.pts,0);
-  $("final").textContent=total; $("rank").textContent=rankFor(total);
+  $("final").textContent=total; $("rank").textContent=rankFor(total); track({t:"finish", score:total});
   const emo=results.map(r=>r.tier>=0?TIERS[r.tier].emo:"⬛").join("");
   $("emoji").textContent=emo;
   $("summary").innerHTML=results.map(r=>`<div class="srow"><span class="q">${r.q.replace(/^Name (a|an) /,"")}</span><span class="a" style="color:${r.tier>=0?TIERS[r.tier].color:'var(--muted)'}">${r.tier>=0?r.disp:(r.raw||"—")} · ${r.pts}</span></div>`).join("");
@@ -280,7 +283,7 @@ function finish(){
   $("evPitch").textContent=EVENT.pitch;
   $("evMeta").textContent=`${EVENT.date} · ${EVENT.venue}`;
   $("evReg").textContent=EVENT.register||"";
-  if(EVENT.link){const a=document.createElement("a");a.href=EVENT.link;a.target="_blank";a.rel="noopener";a.textContent=EVENT.link.replace(/^https?:\/\//,"");$("evReg").append(" ",a);}
+  if(EVENT.link){const a=document.createElement("a");a.href=EVENT.link;a.target="_blank";a.rel="noopener";a.textContent=EVENT.link.replace(/^https?:\/\//,"");a.onclick=()=>track({t:"register"});$("evReg").append(" ",a);}
   $("manual").classList.add("hidden");
 }
 function shareText(){
@@ -302,7 +305,7 @@ $("next").onclick=next;
 $("ans").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();e.stopPropagation();lock(false);}});
 document.addEventListener("keydown",e=>{if(e.key==="Enter" && !$("revealArea").classList.contains("hidden") && !$("play").classList.contains("hidden")){e.preventDefault();next();}});
 $("share").onclick=async()=>{
-  const t=shareText();
+  const t=shareText(); track({t:"share"});
   try{ await navigator.clipboard.writeText(t); toast("Copied. Paste it on WhatsApp."); }
   catch(e){ const m=$("manual"); m.value=t; m.classList.remove("hidden"); m.select(); toast("Copy the text below"); }
 };

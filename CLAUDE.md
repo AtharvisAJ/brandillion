@@ -7,6 +7,7 @@ Krillion-style brand trivia game. It's the PR teaser for Brandholics, the brand 
 - `index.html`: the whole game. Plain HTML, CSS and JS in one file. No build step, no framework.
 - `prompts.json`: all game data. Loaded by the page and by the API.
 - `api/answer.js`: Vercel serverless function. Counts valid answers in Upstash Redis for live rarity.
+- `api/track.js`, `api/stats.js`, `stats.html`: anonymous game events and the private `/stats` page (needs `STATS_KEY`).
 - `scripts/validate.js`: data checks. Must pass before any commit that touches `prompts.json`.
 - `REPORT.md`: research log, sources and open questions.
 - `README.md`: deploy steps for humans.
